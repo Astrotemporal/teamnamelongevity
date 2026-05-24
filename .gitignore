@@ -1,0 +1,69 @@
+# --- Rust ---
+/target/
+**/*.rs.bk
+*.pdb
+
+# --- Node / Bun / Vite ---
+node_modules/
+.vite/
+.turbo/
+dist/
+.wrangler/
+.cache/
+
+# --- Pipeline intermediates ---
+# Raw upstream downloads + parsed caches live here. The published snapshots
+# land under src/data/ and ARE committed.
+/data/raw/
+/data/cache/
+/data/tmp/
+
+# --- Python (ml/ training scripts) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# --- Editor / OS ---
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Secrets ---
+.env
+.env.local
+.env.*.local
+
+# --- Submission / distribution artifacts ---
+# Anything you generate for hackathon zips, demo recordings, deploy bundles,
+# or out-of-band shared links lives at the repo root for convenience but
+# should never land in git.
+/*.zip
+/*.tar
+/*.tar.gz
+/*.tgz
+/*.7z
+/dist-zip/
+/build/
+REPOLINK
+*.repolink
+
+# --- Generated docs (PDFs/exports) ---
+# Source markdown / .typ in docs/ IS committed; rendered binaries are not.
+# Add specific PDFs back with `git add -f` if intentional.
+docs/*.pdf
+docs/*.pptx
+docs/*.key
+
+# --- Editor scratch + recordings ---
+*.mp4
+*.mov
+*.gif
+!docs/screenshots/*.gif
+*.log
+.log/
+scratch/
+tmp/
