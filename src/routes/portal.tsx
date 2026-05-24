@@ -22,9 +22,9 @@ export const Route = createFileRoute("/portal")({
 });
 
 const DATASETS = [
-  { name: "Longevity snapshot v2024-06 (train) + v2024-12 (eval)", size: "49 proteins · 67 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=longevity" },
-  { name: "Cancer snapshot v2024-06 (train) + v2024-12 (eval)", size: "34 proteins · 44 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=cancer" },
-  { name: "Rare-disease snapshot v2024-06 (train) + v2024-12 (eval)", size: "27 proteins · 22 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=rare-disease" },
+  { name: "Longevity snapshot v2024-06 (train) + v2024-12 (eval)", size: "49 proteins · 55 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=longevity" },
+  { name: "Cancer snapshot v2024-06 (train) + v2024-12 (eval)", size: "34 proteins · 38 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=cancer" },
+  { name: "Rare-disease snapshot v2024-06 (train) + v2024-12 (eval)", size: "27 proteins · 20 edges · 5 recipes · ML scores live", status: "available", href: "/explorer?domain=rare-disease" },
   { name: "Proof bundles (sha256 audit trails)", size: "1 per domain · verify + reproduce scripts ship in repo", status: "available", href: "#" },
   { name: "HuRI HI-union mirror (Y2H reference)", size: "63,242 Ensembl-gene edges · merged via HGNC", status: "available", href: "https://interactome-atlas.org/download" },
   { name: "Cancer COSMIC overlay (driver / CGC tier1+2)", size: "Pending COSMIC parser", status: "pending", href: "#" },

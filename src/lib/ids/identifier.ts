@@ -30,6 +30,7 @@ export interface ResolvedIdentifier {
   kind: IdKind;
   canonicalSymbol: string;
   uniprot?: string;
+  ensg?: string;
   orfIds: string[];
   selectedOrf?: string;
   ambiguous?: { candidates: ResolvedIdentifier[]; reason: string };
@@ -89,6 +90,7 @@ export function resolveIdentifier(
           kind: "symbol",
           canonicalSymbol: upper,
           uniprot: entry.uniprot,
+          ensg: entry.ensg,
           orfIds: entry.orfIds ?? [],
         };
       }
@@ -99,6 +101,7 @@ export function resolveIdentifier(
           kind: "symbol",
           canonicalSymbol: aliased,
           uniprot: e2?.uniprot,
+          ensg: e2?.ensg,
           orfIds: e2?.orfIds ?? [],
         };
       }
@@ -114,6 +117,7 @@ export function resolveIdentifier(
         kind: "orf",
         canonicalSymbol: sym,
         uniprot: entry?.uniprot,
+        ensg: entry?.ensg,
         orfIds: entry?.orfIds ?? [norm],
         selectedOrf: norm,
       };
@@ -128,6 +132,7 @@ export function resolveIdentifier(
         kind: "uniprot",
         canonicalSymbol: sym,
         uniprot: acc,
+        ensg: entry?.ensg,
         orfIds: entry?.orfIds ?? [],
       };
     }
@@ -146,6 +151,7 @@ export function resolveIdentifier(
         kind,
         canonicalSymbol: sym,
         uniprot: entry?.uniprot,
+        ensg: entry?.ensg ?? e,
         orfIds: entry?.orfIds ?? [],
       };
     }

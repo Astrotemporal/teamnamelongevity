@@ -178,7 +178,7 @@ const CARDS: MethodCard[] = [
     family: "Ensemble — logistic + NN gate",
     status: "shipped",
     blurb:
-      "Two-layer: (a) logistic regression over component scores fitted on train snapshot — current longevity weights L3=1.39, ESM=1.17, AF3=1.05, AA=0.17, RA=0.13, GFlowNet=0.08, CN=0.05, RLM≈0; (b) NN gating mixture-of-experts (~1,600 params) — picks per-(target, candidate) which scorer to trust. Train AUC ≈ 1.0 indicates overfit at current scale; meaningful eval awaits STRING-scale snapshots.",
+      "Two-layer: (a) logistic regression over component scores fitted on train snapshot — current longevity weights L3=1.39, ESM=1.17, AF3=1.05, AA=0.17, RA=0.13, GFlowNet=0.08, CN=0.05, GNRE≈0; (b) NN gating mixture-of-experts (~1,600 params) — picks per-(target, candidate) which scorer to trust. Train AUC ≈ 1.0 indicates overfit at current scale; meaningful eval awaits STRING-scale snapshots.",
     io: "in:  {l3, cn, aa, ra, af3, esm, rlm, gflownet} · out: p(interact)",
     iface: ENSEMBLE_IFACE,
     link: { href: "/explorer", label: "Ensemble pick on /explorer" },

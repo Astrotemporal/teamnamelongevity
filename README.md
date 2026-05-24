@@ -100,7 +100,7 @@ network access since it just re-hashes what's on disk.
 
 ## Re-training the experimental scorers
 
-The three exploratory scorers (RLM, GFlowNet, NN-gated Ensemble) ship
+The three exploratory scorers (GNRE, GFlowNet, NN-gated Ensemble) ship
 with trained artifacts under `data/models/`. To retrain everything from
 scratch:
 
@@ -113,10 +113,10 @@ make train-all-domains       # all 3 domains × 3 models, sequential
 
 | Target | What it produces | Notes |
 |---|---|---|
-| `make train-rlm`       | `data/models/rlm/<version>.pt`       | Recursive LM (GRU + sigmoid dot head, ~145k params) |
+| `make train-rlm`       | `data/models/rlm/<version>.pt`       | GNRE — graph-neighborhood recursive encoder (GRU + sigmoid dot head, ~145k params; internal filesystem path stays `rlm/` for compat) |
 | `make train-gflownet`  | `data/models/gflownet/<version>.pt`  | Trajectory-balance MLP, ~11k params, ~17 min/domain |
 | `make train-ensemble`  | `data/models/ensemble/<version>.json` | Logistic + NN-gating fit — **requires** rlm + gflownet artifacts |
-| `make train-overnight` | All three for the default `VERSION` (`longevity@2024-06`) | Sequential RLM → GFN → Ensemble |
+| `make train-overnight` | All three for the default `VERSION` (`longevity@2024-06`) | Sequential GNRE → GFN → Ensemble |
 | `make train-all-domains` | All three, all three domains | What the demo ships |
 | `make ship-all`        | Aggregate every domain → train every model → re-splice scores into snapshots → re-verify proof bundle | Full end-to-end |
 
@@ -134,7 +134,7 @@ RLM_LR=1e-4 GFLOWNET_LR=3e-4 make train-overnight
 
 Wall-clock on a single M-series Mac (measured 2026-05-24):
 
-| Domain        | RLM  | GFlowNet | Ensemble | Total      |
+| Domain        | GNRE  | GFlowNet | Ensemble | Total      |
 |---------------|------|----------|----------|------------|
 | longevity     | 28s  | 17m 10s  | 3s       | ~17m 41s   |
 | cancer        | 24s  | 14m 31s  | 3s       | ~14m 58s   |

@@ -2,7 +2,7 @@
  * Tiny per-row sparkline showing which offline-trained scorers agree on a
  * (target, candidate) pair. Reads from src/data/predictions.<domain>.<version>.json.
  *
- * Three cells in order: RLM · GFlowNet · Ensemble (NN gating). Colour
+ * Three cells in order: GNRE · GFlowNet · Ensemble (NN gating). Colour
  * intensity scales with the score value [0, 1]. Dim cells indicate "no
  * prediction" — happens when the model hasn't been trained for this version,
  * or the (target, candidate) pair wasn't in scoring scope.

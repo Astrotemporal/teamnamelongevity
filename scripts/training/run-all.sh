@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Sequentially train RLM → GFlowNet → Ensemble against the current snapshot.
+# Sequentially train GNRE → GFlowNet → Ensemble against the current snapshot.
 # Designed to be `nohup`-able for an unattended overnight run. Auto-detects
 # hardware (MPS on Apple Silicon → CUDA → CPU) via scripts/training/common.py.
 #
@@ -74,7 +74,7 @@ for DOMAIN in $DOMAINS; do
   (
     cd scripts/training
 
-    stage "[$DOMAIN] RLM" python3 rlm.py \
+    stage "[$DOMAIN] GNRE" python3 rlm.py \
       --train "../../$TRAIN" \
       --eval "../../$EVAL" \
       --recipes "../../$RECIPES" \

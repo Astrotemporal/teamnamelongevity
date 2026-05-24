@@ -36,12 +36,12 @@ function ClinicalPage() {
       </h1>
       <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl text-pretty mb-3">
         Two parallel pilots use the same five-scorer pipeline (L3-topology · GFlowNet ·
-        recursive-LM · AlphaFold-3 · ESM-2) fused by the NN-gated ensemble: filter the human
+        GNRE · AlphaFold-3 · ESM-2) fused by the NN-gated ensemble: filter the human
         interactome to a disease-relevant subnetwork, score every non-edge candidate, hand the
         novelty-ranked list to clinical and bench partners.
       </p>
       <p className="text-base text-muted-foreground/80 leading-relaxed max-w-3xl text-pretty mb-16">
-        The longevity domain is the pipeline's flagship snapshot (49 proteins, 67 edges across
+        The longevity domain is the pipeline's flagship snapshot (49 proteins, 55 edges across
         SIRT1/FOXO3/MTOR neighborhoods); rare-disease covers four classical axes (lysosomal,
         ciliopathy, channelopathy, mitochondrial). Every ranked candidate carries a sha256
         provenance trail — the proof bundle records the exact upstream blobs that produced it.
@@ -58,7 +58,7 @@ function ClinicalPage() {
           points={[
             "Focal proteins: SIRT1, FOXO3, MTOR, AKT1, PRKAA1",
             "Recipes (5): mtor-autophagy · sirtuin-axis · insulin-igf · senescence-sasp · mitochondrial-quality",
-            "Sources merged: seed + HuRI HI-union + HGNC alias map",
+            "Sources: seed + HuRI HI-union + HGNC alias map",
             "GFlowNet recovery@10: 25% (~11 held-out edges) — strongest single ML signal at this scale",
           ]}
         />
@@ -66,7 +66,7 @@ function ClinicalPage() {
           n="Pilot 02"
           status="Cancer snapshot live"
           title="Rare bladder adenocarcinoma — FGFR3 + TP53"
-          summary="Two cancer subnetworks: FGFR3 (RTK-MAPK pilot — 75% of low-grade urothelial tumours carry FGFR3 mutations or FGFR3-TACC3 fusion; erdafitinib is the only FGFR-pathway inhibitor approved for urothelial cancer and resistance via PI3K-AKT / STAT3 emerges quickly), and TP53 (CGC tier-1, most-mutated cancer gene). Recovers both the canonical RTK → MAPK pipeline and the DDR module."
+          summary="Two cancer subnetworks: FGFR3 (RTK-MAPK pilot — 75% of low-grade urothelial tumours carry FGFR3 mutations or FGFR3-TACC3 fusion; erdafitinib is the only FGFR-pathway inhibitor approved for urothelial cancer and resistance via PI3K-AKT/STAT3 emerges quickly), and TP53 (CGC tier-1, most-mutated cancer gene). Recovers both the canonical RTK→MAPK pipeline and the DDR module."
           points={[
             "Focal proteins: FGFR3, TP53, BRCA1, AKT1, MYC",
             "Recipes (5): dna-damage-response · rtk-mapk · pi3k-akt · cell-cycle-checkpoint · apoptosis-bcl2",
@@ -78,9 +78,9 @@ function ClinicalPage() {
           n="Pilot 03"
           status="Rare-disease v1 live"
           title="Mendelian disorders — 4 canonical axes"
-          summary="Lysosomal storage (Gaucher / Tay-Sachs / Fabry / Hunter), ciliopathies (Bardet-Biedl, Joubert, ADPKD), channelopathies (Dravet, Brugada, cystic fibrosis, long-QT), mitochondrial disease (DOA, CMT2A, mtDNA depletion), DNA-repair syndromes (Bloom / Werner / Fanconi). 27 hand-curated symbols × 22 literature-cited edges; will regenerate from Orphanet / OMIM / ClinVar parsers when those land."
+          summary="Lysosomal storage (Gaucher, Tay-Sachs, Fabry, Hunter), ciliopathies (Bardet-Biedl, Joubert, ADPKD), channelopathies (Dravet, Brugada, cystic fibrosis, long-QT), mitochondrial disease (DOA, CMT2A, mtDNA depletion), DNA-repair syndromes (Bloom, Werner, Fanconi). 27 hand-curated proteins × 20 edges; regeneration from Orphanet/OMIM/ClinVar parsers pending."
           points={[
-            "Focal proteins: LAMP1/LAMP2, IFT88, PKD1/PKD2, OPA1/MFN2, BLM/FANCA",
+            "Focal proteins: LAMP1, LAMP2, IFT88, PKD1, PKD2, OPA1, MFN2, BLM, FANCA",
             "Recipes (5): lysosomal-storage · ciliopathies · channelopathies · mitochondrial-disease · dna-repair-syndromes",
             "Sources: hand-curated v1 with HGNC-validated UniProt + Ensembl IDs",
             "Pending: Orphanet ORPHApackets · OMIM morbidmap · ClinVar variant_summary · REPO4EU dumps",
@@ -90,11 +90,11 @@ function ClinicalPage() {
           n="Pilot 04"
           status="Roadmap"
           title="Multi-domain ensemble study"
-          summary="Once all three domain snapshots cross the size threshold (~500 proteins / ~5k edges each, blocked on STRING + BioGRID + IntAct parsers), the cross-axis recovery matrix becomes the headline number — per-recipe recall@K across L3 / CN / AA / RA / AF3 / ESM / RLM / GFlowNet / Ensemble. NN-gated ensemble is already trained but currently overfits at the v1 scale (train AUC ≈ 1.0). Real lift expected once edge count grows ~50×."
+          summary="Once all three domain snapshots cross the size threshold (~500 proteins / ~5k edges each, blocked on STRING + BioGRID + IntAct parsers), the cross-axis recovery matrix becomes the headline number — per-recipe recall@K across L3 / CN / AA / RA / AF3 / ESM / GNRE / GFlowNet / Ensemble. NN-gated ensemble is already trained but currently overfits at the v1 scale (train AUC ≈ 1.0). Real lift expected once edge count grows ~50×."
           points={[
             "Blocker: STRING v12.0 parser (cached, 81 MB) — adds ~1M scored edges, filtered to recipe universes",
             "Blocker: BioGRID + IntAct downloads + parsers — replace literature curation",
-            "Blocker: UniProt sprot human (.dat.gz) — unlocks RLM's sequence-aware features",
+            "Blocker: UniProt sprot human (.dat.gz) — unlocks GNRE's sequence-aware features",
             "Once unblocked: recipe × metric × domain matrix ships on /benchmarks",
           ]}
         />

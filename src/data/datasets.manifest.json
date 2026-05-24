@@ -12,7 +12,7 @@
       "evalVersion": "longevity@2024-12",
       "evalPath": "src/data/proteins.longevity.v2024-12-eval.json",
       "idmapPath": "src/data/idmap.longevity.v2024-06.json",
-      "generatedAt": "2026-05-24T18:45:20.787061+00:00"
+      "generatedAt": "2026-05-24T20:40:57.261933+00:00"
     },
     {
       "domain": "cancer",
@@ -21,7 +21,7 @@
       "evalVersion": "cancer@2024-12",
       "evalPath": "src/data/proteins.cancer.v2024-12-eval.json",
       "idmapPath": "src/data/idmap.cancer.v2024-06.json",
-      "generatedAt": "2026-05-24T18:45:22.059247+00:00"
+      "generatedAt": "2026-05-24T20:40:57.755799+00:00"
     },
     {
       "domain": "rare-disease",
@@ -30,7 +30,7 @@
       "evalVersion": "rare-disease@2024-12",
       "evalPath": "src/data/proteins.rare-disease.v2024-12-eval.json",
       "idmapPath": "src/data/idmap.rare-disease.v2024-06.json",
-      "generatedAt": "2026-05-24T18:45:22.427987+00:00"
+      "generatedAt": "2026-05-24T20:40:58.133055+00:00"
     }
   ],
   "recipes": [

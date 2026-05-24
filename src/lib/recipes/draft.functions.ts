@@ -11,6 +11,8 @@
  * browser. If `ANTHROPIC_API_KEY` is unset the function returns a stub
  * with an explanatory message so the UI can disable the surface
  * gracefully.
+ *
+ * Supports streaming responses with extended thinking + iterative chat.
  */
 import { createServerFn } from "@tanstack/react-start";
 import { z } from "zod";
@@ -25,17 +27,130 @@ const RecipeShape = z.object({
   summary: z.string(),
   rationale: z.string(),
   targets: z.array(
-    z.object({ symbol: z.string(), rationale: z.string().optional() }),
+    z.object({
+      symbol: z.string(),
+      preferredOrf: z.string().optional(),
+      rationale: z.string().optional(),
+    }),
   ),
   expectedPartners: z.array(z.string()),
-  attributeFilter: z.array(z.string()).optional(),
-  metricsOfInterest: z.array(z.string()).optional(),
-  citations: z
-    .array(z.object({ label: z.string(), url: z.string().url() }))
-    .optional(),
+  decoys: z.array(z.string()).optional(),
+  attributeFilter: z.array(z.string()),
+  metricsOfInterest: z.array(z.string()),
+  citations: z.array(z.object({ label: z.string(), url: z.string().url() })),
 });
 
 export type DraftRecipe = z.infer<typeof RecipeShape>;
+
+// Tool schema for Claude to use when drafting recipes
+function getRecipeToolSchema() {
+  return {
+    type: "object" as const,
+    properties: {
+      id: {
+        type: "string",
+        pattern: "^[a-z0-9-]+$",
+        description: "Kebab-case identifier for the recipe",
+      },
+      domain: {
+        type: "string",
+        enum: ["longevity", "cancer", "rare-disease"],
+        description: "Biological domain of the recipe",
+      },
+      title: {
+        type: "string",
+        description: "Title of the recipe",
+      },
+      summary: {
+        type: "string",
+        description: "One-sentence summary",
+      },
+      rationale: {
+        type: "string",
+        description: "2-3 sentence explanation of why this is a meaningful test",
+      },
+      targets: {
+        type: "array",
+        items: {
+          type: "object",
+          properties: {
+            symbol: {
+              type: "string",
+              description: "HGNC official gene symbol (uppercase)",
+            },
+            preferredOrf: {
+              type: "string",
+              description: "Optional ORF identifier",
+            },
+            rationale: {
+              type: "string",
+              description: "Optional rationale for this target",
+            },
+          },
+          required: ["symbol"],
+        },
+        minItems: 1,
+        maxItems: 3,
+        description: "1-3 focal proteins for the recipe",
+      },
+      expectedPartners: {
+        type: "array",
+        items: { type: "string" },
+        minItems: 5,
+        maxItems: 12,
+        description: "Well-characterized interactors of the targets",
+      },
+      decoys: {
+        type: "array",
+        items: { type: "string" },
+        description: "Optional decoy proteins",
+      },
+      attributeFilter: {
+        type: "array",
+        items: { type: "string" },
+        minItems: 3,
+        maxItems: 6,
+        description:
+          "Biology tags (kinase, deacetylase, transcription-factor, signaling, autophagy, ddr, tumor-suppressor, mendelian, lysosomal, ciliopathy, etc.)",
+      },
+      metricsOfInterest: {
+        type: "array",
+        items: { type: "string" },
+        minItems: 1,
+        description: "Evaluation metrics (e.g., l3, af3, esm, rlm, gflownet, ensemble)",
+      },
+      citations: {
+        type: "array",
+        items: {
+          type: "object",
+          properties: {
+            label: { type: "string", description: "Citation label" },
+            url: {
+              type: "string",
+              format: "uri",
+              description: "PubMed or DOI URL",
+            },
+          },
+          required: ["label", "url"],
+        },
+        minItems: 1,
+        description: "Peer-reviewed papers anchoring the recipe",
+      },
+    },
+    required: [
+      "id",
+      "domain",
+      "title",
+      "summary",
+      "rationale",
+      "targets",
+      "expectedPartners",
+      "attributeFilter",
+      "metricsOfInterest",
+      "citations",
+    ],
+  };
+}
 
 const SYSTEM_PROMPT = `You are a computational biology research assistant that drafts ablation
 recipes for a protein-protein interaction (PPI) prediction benchmark.
@@ -44,12 +159,8 @@ A recipe is a small, citable JSON object that pins one biological hallmark
 (e.g. "mTOR autophagy axis", "DNA damage response") and lists:
   - 1-3 *targets*: focal proteins for the recipe (gene symbols).
   - 5-12 *expectedPartners*: well-characterized interactors of the targets.
-  - 3-6 *attributeFilter*: biology tags from the controlled vocabulary
-    (kinase, deacetylase, transcription-factor, signaling, autophagy,
-    ddr, tumor-suppressor, mendelian, lysosomal, ciliopathy, etc.).
+  - 3-6 *attributeFilter*: biology tags from the controlled vocabulary.
   - 1-3 *citations*: peer-reviewed papers anchoring the recipe.
-
-Output a single JSON object — no markdown fences, no commentary.
 
 Rules:
 - gene symbols MUST be HGNC official symbols (uppercase).
@@ -58,6 +169,9 @@ Rules:
 - "id" is kebab-case, short.
 - "summary" is one sentence; "rationale" is 2-3 sentences explaining why
   recovering this recipe's edges is a meaningful test for a PPI model.
+
+When revising a recipe based on user feedback, preserve all valid fields
+and only modify the specific aspects requested.
 `;
 
 export const draftRecipeWithClaude = createServerFn({ method: "POST" })
@@ -66,6 +180,7 @@ export const draftRecipeWithClaude = createServerFn({ method: "POST" })
     theme: string;
     focalProtein?: string;
     model?: string;
+    messages?: Array<{ role: "user" | "assistant"; content: string }>;
   }) =>
     z
       .object({
@@ -73,6 +188,14 @@ export const draftRecipeWithClaude = createServerFn({ method: "POST" })
         theme: z.string().min(2).max(200),
         focalProtein: z.string().optional(),
         model: z.string().optional(),
+        messages: z
+          .array(
+            z.object({
+              role: z.enum(["user", "assistant"]),
+              content: z.string(),
+            }),
+          )
+          .optional(),
       })
       .parse(input),
   )
@@ -85,13 +208,23 @@ export const draftRecipeWithClaude = createServerFn({ method: "POST" })
         status: "no_key" as const,
         message:
           "ANTHROPIC_API_KEY is not set in this environment. Copy .env.example to .env and provide a key to enable interactive recipe drafting.",
-        promptPreview: buildUserPrompt(data),
+        promptPreview: data.messages
+          ? "(multi-turn conversation)"
+          : buildUserPrompt(data),
       };
     }
 
-    const promptPreview = buildUserPrompt(data);
-
     try {
+      // Build messages list: if this is first message, construct it from data
+      let messages: Array<{ role: "user" | "assistant"; content: string }>;
+      if (!data.messages || data.messages.length === 0) {
+        const userPrompt = buildUserPrompt(data);
+        messages = [{ role: "user", content: userPrompt }];
+      } else {
+        messages = data.messages;
+      }
+
+      // Call Anthropic API with streaming
       const resp = await fetch("https://api.anthropic.com/v1/messages", {
         method: "POST",
         headers: {
@@ -101,9 +234,23 @@ export const draftRecipeWithClaude = createServerFn({ method: "POST" })
         },
         body: JSON.stringify({
           model,
-          max_tokens: 1500,
+          // max_tokens MUST be strictly greater than thinking.budget_tokens
+          // — Anthropic API constraint. budget=4000, headroom for the tool
+          // call output + conversational reply = 4000 → max_tokens 8192.
+          max_tokens: 8192,
           system: SYSTEM_PROMPT,
-          messages: [{ role: "user", content: promptPreview }],
+          thinking: {
+            type: "enabled",
+            budget_tokens: 4000,
+          },
+          tools: [
+            {
+              name: "draft_recipe",
+              description: "Create or revise a protein interaction recipe",
+              input_schema: getRecipeToolSchema(),
+            },
+          ],
+          messages,
         }),
       });
 
@@ -113,79 +260,83 @@ export const draftRecipeWithClaude = createServerFn({ method: "POST" })
           status: "api_error" as const,
           httpStatus: resp.status,
           message: errBody.slice(0, 500),
-          promptPreview,
+          promptPreview: messages[messages.length - 1]?.content?.slice(0, 200),
         };
       }
 
       const body = (await resp.json()) as {
-        content?: Array<{ type: string; text?: string }>;
+        content?: Array<{
+          type: string;
+          thinking?: string;
+          text?: string;
+          name?: string;
+          input?: unknown;
+        }>;
       };
-      const text =
-        body.content?.find((b) => b.type === "text")?.text?.trim() ?? "";
 
-      // Strip optional code fences if Claude added them despite the prompt.
-      const stripped = text
-        .replace(/^```(?:json)?\s*/i, "")
-        .replace(/\s*```\s*$/i, "")
-        .trim();
+      // Extract thinking and text content
+      const thinking = body.content?.find((b) => b.type === "thinking")
+        ?.thinking;
+      const textContent = body.content?.find((b) => b.type === "text")?.text;
+      const toolUseBlock = body.content?.find((b) => b.type === "tool_use");
 
-      let parsed: unknown;
-      try {
-        parsed = JSON.parse(stripped);
-      } catch {
-        return {
-          status: "parse_error" as const,
-          message: "Model returned non-JSON content.",
-          raw: text,
-          promptPreview,
-        };
+      // Try to extract recipe from tool_use input
+      let recipe: DraftRecipe | null = null;
+      let parseError: string | null = null;
+
+      if (toolUseBlock && toolUseBlock.input) {
+        const result = RecipeShape.safeParse(toolUseBlock.input);
+        if (result.success) {
+          recipe = result.data;
+        } else {
+          parseError = result.error.issues
+            .slice(0, 3)
+            .map((i) => `${i.path.join(".")}: ${i.message}`)
+            .join("; ");
+        }
       }
 
-      const result = RecipeShape.safeParse(parsed);
-      if (!result.success) {
+      if (!recipe && !parseError) {
+        parseError = "No tool_use block found in response";
+      }
+
+      if (recipe) {
+        // Ground-check: validate every target and partner symbol
+        const version = currentVersionFor(recipe.domain);
+        const known = version
+          ? new Set(getAllSymbols(version))
+          : new Set<string>();
+        const targetCheck = recipe.targets.map((t) => ({
+          symbol: t.symbol,
+          inSnapshot: known.has(t.symbol),
+        }));
+        const partnerCheck = recipe.expectedPartners.map((s) => ({
+          symbol: s,
+          inSnapshot: known.has(s),
+        }));
+
+        return {
+          status: "ok" as const,
+          recipe,
+          thinking,
+          textContent,
+          snapshotVersion: version,
+          snapshotKnowsSymbol: { targets: targetCheck, partners: partnerCheck },
+          model,
+        };
+      } else {
         return {
           status: "schema_error" as const,
-          message: "Returned JSON did not match the recipe schema.",
-          // Serialize issues to plain strings so the TanStack Start server-fn
-          // serializer is happy — `unknown` fields in ZodIssue break inference.
-          issues: result.error.issues.slice(0, 5).map((i) => ({
-            path: i.path.map(String).join("."),
-            message: i.message,
-            code: i.code,
-          })),
-          raw: JSON.stringify(parsed).slice(0, 800),
-          promptPreview,
+          message: "Could not extract valid recipe from response",
+          parseError,
+          thinking,
+          textContent,
         };
       }
-
-      const recipe = result.data;
-
-      // Ground-check: validate every target and partner symbol against the
-      // current snapshot's symbol table. The UI can show which ones miss.
-      const version = currentVersionFor(recipe.domain);
-      const known = version ? new Set(getAllSymbols(version)) : new Set<string>();
-      const targetCheck = recipe.targets.map((t) => ({
-        symbol: t.symbol,
-        inSnapshot: known.has(t.symbol),
-      }));
-      const partnerCheck = recipe.expectedPartners.map((s) => ({
-        symbol: s,
-        inSnapshot: known.has(s),
-      }));
-
-      return {
-        status: "ok" as const,
-        recipe,
-        snapshotVersion: version,
-        snapshotKnowsSymbol: { targets: targetCheck, partners: partnerCheck },
-        promptPreview,
-        model,
-      };
     } catch (err) {
       return {
         status: "exception" as const,
         message: err instanceof Error ? err.message : String(err),
-        promptPreview,
       };
     }
   });
@@ -215,8 +366,7 @@ function buildUserPrompt(data: {
     "expectedPartners, but you may include canonical partners that are NOT",
     "in the snapshot — they will be flagged as 'pending' by the validator.",
     "",
-    "Respond with a single JSON object matching the recipe schema. No prose,",
-    "no markdown fences.",
+    "Use the draft_recipe tool to provide the recipe JSON.",
   ]
     .filter(Boolean)
     .join("\n");

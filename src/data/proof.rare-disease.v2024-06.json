@@ -3,10 +3,11 @@
   "version": "rare-disease@2024-06",
   "domain": "rare-disease",
   "snapshotDate": "2024-06-15",
-  "generatedAt": "2026-05-24T18:45:22.427987+00:00",
+  "generatedAt": "2026-05-24T20:40:58.133055+00:00",
   "generator": {
     "tool": "ppi-cli",
     "version": "0.1.0",
+    "gitSha": "76f87897b3103d6b83f2fd0f6c27006b916eface",
     "rustVersion": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)"
   },
   "inputs": [
@@ -23,36 +24,36 @@
       "source": "rlm",
       "kind": "local-reference",
       "localPath": "data/models/rlm/scores.rlm.rare-disease@2024-06.json",
-      "sha256": "d85bd7968d3f5ee8469f17f984925e01697a612c013f4480466260cf5568b6a2",
-      "bytes": 26891
+      "sha256": "5e52fde2e5e3f19b70c62ddcd8b63c52f8ad8b49cc270f85d115941d49968a1e",
+      "bytes": 26952
     },
     {
       "source": "gflownet",
       "kind": "local-reference",
       "localPath": "data/models/gflownet/scores.gflownet.rare-disease@2024-06.json",
-      "sha256": "13bc338198cfbd65d6f8b6837ec2eda9f16410533a5463f484bb6765e4b10488",
-      "bytes": 6592
+      "sha256": "334f36b7f12192e3963b3b8e94938409bc7becd37e779a3e10ac715eb341a5c7",
+      "bytes": 5933
     },
     {
       "source": "ensemble",
       "kind": "local-reference",
       "localPath": "data/models/ensemble/weights.ensemble.rare-disease@2024-06.json",
-      "sha256": "26ec2f966ef08049f6946b12af0bfe8c3f6d6ee2d2cb98d0de4c6793def3736f",
-      "bytes": 51879
+      "sha256": "85f5e4b9e16bac2567aa355d64f6264af52def42b3c9f7a504eeaedbc62081a1",
+      "bytes": 52417
     }
   ],
   "outputs": [
     {
       "path": "src/data/proteins.rare-disease.v2024-06-train.json",
       "schemaName": "ProteinDataset",
-      "sha256": "851a4ceecd8cfbd3860839102c08fbde722ed3d2da715a86aa7d5c4cbb46e90f",
-      "bytes": 30045
+      "sha256": "2c7909911d6f583b82d6ebcef1cc56b51b7af3e2550ec6fee1f3afd148c950e7",
+      "bytes": 30048
     },
     {
       "path": "src/data/proteins.rare-disease.v2024-12-eval.json",
       "schemaName": "ProteinDataset",
-      "sha256": "929d557e2aa2c38653ae730baeaebde2541d25603727bcd81c78ad69b86ddb42",
-      "bytes": 30695
+      "sha256": "efac6e297fda5a10e9f5e2a31af272a85dc26bc0d7639e5ab5329d5eae485ffb",
+      "bytes": 30698
     },
     {
       "path": "src/data/idmap.rare-disease.v2024-06.json",
@@ -63,8 +64,8 @@
     {
       "path": "src/data/predictions.rare-disease.v2024-06.json",
       "schemaName": "PredictionsFile",
-      "sha256": "a3a29ee1e98f81e2676e5bd7a593db0283ed703d42830588d2c0b70cf599aab5",
-      "bytes": 82930
+      "sha256": "624b691dfe9b8060a934573735afbc00c5bc756ff1933b57b1fc8d0a38ada4dd",
+      "bytes": 83418
     }
   ],
   "invariantsPassed": true

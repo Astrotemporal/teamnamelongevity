@@ -1943,8 +1943,8 @@
       "a": "AKT1",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -1958,15 +1958,15 @@
         "l3": 0.97,
         "af3": 0.88,
         "esm": 0.79,
-        "gflownet": 0.07967693558909654
+        "gflownet": 0.10401634700743742
       }
     },
     {
       "a": "AKT1",
       "b": "IRS1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -1980,15 +1980,15 @@
         "l3": 0.88,
         "af3": 0.71,
         "esm": 0.66,
-        "gflownet": 0.03463743007852254
+        "gflownet": 0.051992322872820504
       }
     },
     {
       "a": "AKT1",
       "b": "MTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2002,15 +2002,15 @@
         "l3": 0.91,
         "af3": 0.77,
         "esm": 0.71,
-        "gflownet": 0.07253484754538164
+        "gflownet": 0.08008840844359616
       }
     },
     {
       "a": "AKT1",
       "b": "PI3K",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2024,15 +2024,15 @@
         "l3": 0.96,
         "af3": 0.91,
         "esm": 0.85,
-        "gflownet": 0.04555423746419704
+        "gflownet": 0.020214654872868144
       }
     },
     {
       "a": "AKT1",
       "b": "PTEN",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2046,15 +2046,15 @@
         "l3": 0.91,
         "af3": 0.74,
         "esm": 0.68,
-        "gflownet": 0.03637959490246947
+        "gflownet": 0.03596932828844379
       }
     },
     {
       "a": "AKT1",
       "b": "TSC2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2068,15 +2068,15 @@
         "l3": 0.84,
         "af3": 0.64,
         "esm": 0.59,
-        "gflownet": 0.02030112303146912
+        "gflownet": 0.06325817473730272
       }
     },
     {
       "a": "AMPK",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2096,8 +2096,8 @@
       "a": "AMPK",
       "b": "LKB1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2117,8 +2117,8 @@
       "a": "AMPK",
       "b": "MTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2132,15 +2132,15 @@
         "l3": 0.93,
         "af3": 0.58,
         "esm": 0.71,
-        "gflownet": 0.05711788977744234
+        "gflownet": 0.05042164621732154
       }
     },
     {
       "a": "ATG12",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2154,15 +2154,15 @@
         "l3": 0.79,
         "af3": 0.25,
         "esm": 0.51,
-        "gflownet": 0.04756841285188016
+        "gflownet": 0.039571745445518614
       }
     },
     {
       "a": "ATG13",
       "b": "ULK1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2176,15 +2176,15 @@
         "l3": 0.92,
         "af3": 0.79,
         "esm": 0.69,
-        "gflownet": 0.0665340863344937
+        "gflownet": 0.05995962575970653
       }
     },
     {
       "a": "ATM",
       "b": "BRCA1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2198,15 +2198,15 @@
         "l3": 0.86,
         "af3": 0.74,
         "esm": 0.68,
-        "gflownet": 0.12116640812084167
+        "gflownet": 0.07299663935668496
       }
     },
     {
       "a": "ATM",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2220,15 +2220,15 @@
         "l3": 0.78,
         "af3": 0.61,
         "esm": 0.55,
-        "gflownet": 0.08615206649287108
+        "gflownet": 0.06930476285233458
       }
     },
     {
       "a": "ATM",
       "b": "TP53",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2242,15 +2242,15 @@
         "l3": 0.91,
         "af3": 0.79,
         "esm": 0.71,
-        "gflownet": 0.0905376410195907
+        "gflownet": 0.07377406170958659
       }
     },
     {
       "a": "BCL2L11",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2264,15 +2264,15 @@
         "l3": 0.89,
         "af3": 0.71,
         "esm": 0.62,
-        "gflownet": 0.03674814217916864
+        "gflownet": 0.046361597820169326
       }
     },
     {
       "a": "BMAL1",
       "b": "CLOCK",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2290,18 +2290,10 @@
     },
     {
       "a": "BMAL1",
-      "b": "HIF1A",
-      "sources": [
-        "huri"
-      ],
-      "firstSeen": "2024-12-01"
-    },
-    {
-      "a": "BMAL1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2315,15 +2307,15 @@
         "l3": 0.84,
         "af3": 0.33,
         "esm": 0.66,
-        "gflownet": 0.05527902077260314
+        "gflownet": 0.043083852035967554
       }
     },
     {
       "a": "BNIP3",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2337,15 +2329,15 @@
         "l3": 0.84,
         "af3": 0.28,
         "esm": 0.58,
-        "gflownet": 0.04922211643711978
+        "gflownet": 0.05500317054989478
       }
     },
     {
       "a": "BRCA1",
       "b": "TP53",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2359,15 +2351,15 @@
         "l3": 0.88,
         "af3": 0.72,
         "esm": 0.65,
-        "gflownet": 0.04838362552794695
+        "gflownet": 0.03735413670171629
       }
     },
     {
       "a": "CAT",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2381,15 +2373,15 @@
         "l3": 0.88,
         "af3": 0.31,
         "esm": 0.61,
-        "gflownet": 0.05218944592583815
+        "gflownet": 0.04113532567357627
       }
     },
     {
       "a": "CDKN1B",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2403,15 +2395,15 @@
         "l3": 0.83,
         "af3": 0.58,
         "esm": 0.49,
-        "gflownet": 0.04686325084380114
+        "gflownet": 0.048408065568518066
       }
     },
     {
       "a": "CLOCK",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2425,15 +2417,15 @@
         "l3": 0.81,
         "af3": 0.29,
         "esm": 0.63,
-        "gflownet": 0.037574013570546946
+        "gflownet": 0.03330413705861592
       }
     },
     {
       "a": "DEPTOR",
       "b": "MTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2447,15 +2439,15 @@
         "l3": 0.85,
         "af3": 0.71,
         "esm": 0.61,
-        "gflownet": 0.06348200030266932
+        "gflownet": 0.0729321948537397
       }
     },
     {
       "a": "EIF4E",
       "b": "EIF4EBP1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2475,8 +2467,8 @@
       "a": "EIF4EBP1",
       "b": "MTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2490,15 +2482,15 @@
         "l3": 0.92,
         "af3": 0.81,
         "esm": 0.73,
-        "gflownet": 0.06676161836582262
+        "gflownet": 0.03808606985215217
       }
     },
     {
       "a": "EIF4EBP1",
       "b": "S6K1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2518,8 +2510,8 @@
       "a": "EP300",
       "b": "FOXO3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2533,15 +2525,15 @@
         "l3": 0.77,
         "af3": 0.52,
         "esm": 0.64,
-        "gflownet": 0.01975276101889149
+        "gflownet": 0.002448909651751575
       }
     },
     {
       "a": "EP300",
       "b": "HDAC1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2561,8 +2553,8 @@
       "a": "EP300",
       "b": "MYC",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2582,8 +2574,8 @@
       "a": "EP300",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2597,15 +2589,15 @@
         "l3": 0.92,
         "af3": 0.61,
         "esm": 0.69,
-        "gflownet": 0.052903231134008445
+        "gflownet": 0.029732677273805568
       }
     },
     {
       "a": "FOXO1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2619,15 +2611,15 @@
         "l3": 0.88,
         "af3": 0.49,
         "esm": 0.74,
-        "gflownet": 0.051505434706027066
+        "gflownet": 0.02759411594989686
       }
     },
     {
       "a": "FOXO3",
       "b": "GADD45A",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2641,15 +2633,15 @@
         "l3": 0.81,
         "af3": 0.46,
         "esm": 0.53,
-        "gflownet": 0.03816596195610654
+        "gflownet": 0.03973150144675099
       }
     },
     {
       "a": "FOXO3",
       "b": "PRKAA1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2662,16 +2654,15 @@
       "scores": {
         "l3": 0.71,
         "af3": 0.42,
-        "esm": 0.48,
-        "gflownet": 0.0018019050749973923
+        "esm": 0.48
       }
     },
     {
       "a": "FOXO3",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2685,15 +2676,15 @@
         "l3": 0.94,
         "af3": 0.55,
         "esm": 0.81,
-        "gflownet": 0.13735064087829257
+        "gflownet": 0.1415973301422036
       }
     },
     {
       "a": "FOXO3",
       "b": "SIRT3",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2707,15 +2698,15 @@
         "l3": 0.86,
         "af3": 0.42,
         "esm": 0.71,
-        "gflownet": 0.16080341838860676
+        "gflownet": 0.1660911437069042
       }
     },
     {
       "a": "FOXO3",
       "b": "SOD2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2729,15 +2720,15 @@
         "l3": 0.92,
         "af3": 0.34,
         "esm": 0.66,
-        "gflownet": 0.04299673352672288
+        "gflownet": 0.04140168950143769
       }
     },
     {
       "a": "HDAC1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2757,8 +2748,8 @@
       "a": "HIF1A",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2772,15 +2763,15 @@
         "l3": 0.79,
         "af3": 0.34,
         "esm": 0.58,
-        "gflownet": 0.055293414162298785
+        "gflownet": 0.05813537319467395
       }
     },
     {
       "a": "IGF1R",
       "b": "IRS1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2800,8 +2791,8 @@
       "a": "IRS1",
       "b": "PI3K",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2821,8 +2812,8 @@
       "a": "KAT2B",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2842,8 +2833,8 @@
       "a": "KU70",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2857,15 +2848,15 @@
         "l3": 0.89,
         "af3": 0.43,
         "esm": 0.51,
-        "gflownet": 0.0405891825737055
+        "gflownet": 0.04779188477963822
       }
     },
     {
       "a": "LKB1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2885,8 +2876,8 @@
       "a": "MLST8",
       "b": "MTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2900,15 +2891,15 @@
         "l3": 0.96,
         "af3": 0.92,
         "esm": 0.86,
-        "gflownet": 0.06612474021144352
+        "gflownet": 0.06174545193395948
       }
     },
     {
       "a": "MTOR",
       "b": "PRKAA1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2922,15 +2913,15 @@
         "l3": 0.93,
         "af3": 0.58,
         "esm": 0.71,
-        "gflownet": 0.07909929046940205
+        "gflownet": 0.07965729192070334
       }
     },
     {
       "a": "MTOR",
       "b": "RAGA",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2944,15 +2935,15 @@
         "l3": 0.88,
         "af3": 0.66,
         "esm": 0.59,
-        "gflownet": 0.06298468842251818
+        "gflownet": 0.06593842592071904
       }
     },
     {
       "a": "MTOR",
       "b": "RHEB",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2966,15 +2957,15 @@
         "l3": 0.94,
         "af3": 0.83,
         "esm": 0.74,
-        "gflownet": 0.05499957015426498
+        "gflownet": 0.08799102874957909
       }
     },
     {
       "a": "MTOR",
       "b": "RICTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -2988,15 +2979,15 @@
         "l3": 0.97,
         "af3": 0.91,
         "esm": 0.84,
-        "gflownet": 0.07337879004883133
+        "gflownet": 0.07570395398830965
       }
     },
     {
       "a": "MTOR",
       "b": "RPTOR",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3010,15 +3001,15 @@
         "l3": 0.98,
         "af3": 0.94,
         "esm": 0.87,
-        "gflownet": 0.07673833926385755
+        "gflownet": 0.07903989093364559
       }
     },
     {
       "a": "MTOR",
       "b": "S6K1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3032,15 +3023,15 @@
         "l3": 0.95,
         "af3": 0.86,
         "esm": 0.79,
-        "gflownet": 0.06996611753178207
+        "gflownet": 0.06646580073542739
       }
     },
     {
       "a": "MTOR",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3054,15 +3045,15 @@
         "l3": 0.72,
         "af3": 0.31,
         "esm": 0.55,
-        "gflownet": 0.008311550457713346
+        "gflownet": 0.005194865412059411
       }
     },
     {
       "a": "MTOR",
       "b": "TSC2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3076,15 +3067,15 @@
         "l3": 0.88,
         "af3": 0.69,
         "esm": 0.61,
-        "gflownet": 0.03739258469147591
+        "gflownet": 0.07824423498691163
       }
     },
     {
       "a": "MTOR",
       "b": "ULK1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3098,15 +3089,15 @@
         "l3": 0.86,
         "af3": 0.59,
         "esm": 0.64,
-        "gflownet": 0.16533657168698557
+        "gflownet": 0.16075078007884006
       }
     },
     {
       "a": "MYC",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3126,8 +3117,8 @@
       "a": "NCOR1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3141,15 +3132,15 @@
         "l3": 0.82,
         "af3": 0.27,
         "esm": 0.46,
-        "gflownet": 0.03786508071875536
+        "gflownet": 0.05414638556405086
       }
     },
     {
       "a": "NFKB1",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3163,15 +3154,15 @@
         "l3": 0.83,
         "af3": 0.41,
         "esm": 0.65,
-        "gflownet": 0.04766509263017063
+        "gflownet": 0.055747135293434134
       }
     },
     {
       "a": "NFKB1",
       "b": "TP53",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3185,15 +3176,15 @@
         "l3": 0.72,
         "af3": 0.46,
         "esm": 0.51,
-        "gflownet": 0.043916347762962285
+        "gflownet": 0.0443678904739953
       }
     },
     {
       "a": "PGC1A",
       "b": "PPARGC",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3207,15 +3198,15 @@
         "l3": 0.81,
         "af3": 0.55,
         "esm": 0.52,
-        "gflownet": 0.05628202770200562
+        "gflownet": 0.07277931217712329
       }
     },
     {
       "a": "PGC1A",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3229,15 +3220,15 @@
         "l3": 0.97,
         "af3": 0.68,
         "esm": 0.59,
-        "gflownet": 0.03617186155898515
+        "gflownet": 0.04089430330324788
       }
     },
     {
       "a": "PPARGC",
       "b": "SIRT1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3251,15 +3242,15 @@
         "l3": 0.86,
         "af3": 0.52,
         "esm": 0.61,
-        "gflownet": 0.04229475986210252
+        "gflownet": 0.048072866808529215
       }
     },
     {
       "a": "PRKAA1",
       "b": "TSC2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3279,8 +3270,8 @@
       "a": "RHEB",
       "b": "TSC2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3300,8 +3291,8 @@
       "a": "SIRT1",
       "b": "SREBF1",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3315,15 +3306,15 @@
         "l3": 0.77,
         "af3": 0.18,
         "esm": 0.39,
-        "gflownet": 0.05164006669305812
+        "gflownet": 0.05023304412900392
       }
     },
     {
       "a": "SIRT1",
       "b": "TP53",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3337,15 +3328,15 @@
         "l3": 0.96,
         "af3": 0.71,
         "esm": 0.62,
-        "gflownet": 0.1487072881096835
+        "gflownet": 0.1478795565786105
       }
     },
     {
       "a": "SIRT3",
       "b": "SOD2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3359,15 +3350,15 @@
         "l3": 0.89,
         "af3": 0.44,
         "esm": 0.62,
-        "gflownet": 0.02534901014375305
+        "gflownet": 0.0339100702943194
       }
     },
     {
       "a": "TSC1",
       "b": "TSC2",
       "sources": [
-        "biogrid",
         "huri",
+        "biogrid",
         "intact"
       ],
       "firstSeen": "2024-12-01",
@@ -3405,5 +3396,5 @@
     "tumor-suppressor"
   ],
   "proteinCount": 49,
-  "generatedAt": "2026-05-24T18:45:20.787061+00:00"
+  "generatedAt": "2026-05-24T20:40:57.261933+00:00"
 }

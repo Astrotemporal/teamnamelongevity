@@ -9,7 +9,7 @@ import { Loader2 } from "lucide-react";
 import { discoverCandidates } from "@/lib/discovery/discovery.functions";
 import { fetchBatchNovelty } from "@/lib/novelty/europepmc.functions";
 import { getRecipes } from "@/data/recipes";
-import { detectIdKind } from "@/lib/ids/identifier";
+import { detectIdKind, resolveIdentifier } from "@/lib/ids/identifier";
 import { listScorers } from "@/lib/models/registry";
 import { currentVersionFor, loadDataset } from "@/data/proteins";
 import { MolStarViewer } from "@/components/MolStarViewer";
@@ -64,7 +64,7 @@ export const Route = createFileRoute("/explorer")({
       {
         name: "description",
         content:
-          "Versioned interactome explorer: pick any protein by gene symbol, ORF ID, or UniProt accession, rank candidate partners with L3/AF3/ESM/RLM/GFlowNet/Ensemble, and bind to disease recipes.",
+          "Versioned interactome explorer: pick any protein by gene symbol, ORF ID, or UniProt accession, rank candidate partners with L3/AF3/ESM/GNRE/GFlowNet/Ensemble, and bind to disease recipes.",
       },
       { property: "og:title", content: "Team Name Pending Explorer — score any protein" },
       {
@@ -203,6 +203,48 @@ function ExplorerPage() {
             {busy ? "Scoring…" : "Score"}
           </button>
         </form>
+
+        {/* Live resolution preview — shows what the entered ID maps to
+            before the user clicks Score. Especially load-bearing for
+            ENSG / UniProt input where the user can't eyeball the result. */}
+        {draftId.trim() && (() => {
+          const trimmed = draftId.trim();
+          const kind = detectIdKind(trimmed);
+          if (kind === "symbol" || kind === "unknown") return null;
+          const version = currentVersionFor(search.domain);
+          if (!version) return null;
+          try {
+            const r = resolveIdentifier(trimmed, { version });
+            const resolved = r.canonicalSymbol;
+            if (!resolved || resolved === trimmed.toUpperCase()) {
+              return (
+                <div className="text-[11px] font-mono text-muted-foreground mb-3">
+                  ⊘ {trimmed} not mapped to any gene symbol — try the universal
+                  ENSG map via <code className="text-foreground">make patch-ensembl</code>.
+                </div>
+              );
+            }
+            const ds = loadDataset(version);
+            const inSnapshot = ds.proteins.some((p) => p.symbol === resolved);
+            return (
+              <div className="text-[11px] font-mono text-muted-foreground mb-3">
+                <span className="text-foreground">{trimmed}</span> →{" "}
+                <span className="text-foreground">{resolved}</span>
+                {inSnapshot ? (
+                  <span className="ml-2 text-emerald-700">
+                    ✓ in {search.domain}@{version.split("@")[1] ?? version}
+                  </span>
+                ) : (
+                  <span className="ml-2 text-amber-700">
+                    ⚠ not in {search.domain} snapshot — click Score to cross-check siblings
+                  </span>
+                )}
+              </div>
+            );
+          } catch {
+            return null;
+          }
+        })()}
 
         <div className="flex flex-wrap items-center gap-2 mb-3">
           <span className="text-[10px] font-mono uppercase tracking-widest text-muted-foreground">

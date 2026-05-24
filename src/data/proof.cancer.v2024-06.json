@@ -3,10 +3,11 @@
   "version": "cancer@2024-06",
   "domain": "cancer",
   "snapshotDate": "2024-06-15",
-  "generatedAt": "2026-05-24T18:45:22.059247+00:00",
+  "generatedAt": "2026-05-24T20:40:57.755799+00:00",
   "generator": {
     "tool": "ppi-cli",
     "version": "0.1.0",
+    "gitSha": "76f87897b3103d6b83f2fd0f6c27006b916eface",
     "rustVersion": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)"
   },
   "inputs": [
@@ -23,36 +24,36 @@
       "source": "rlm",
       "kind": "local-reference",
       "localPath": "data/models/rlm/scores.rlm.cancer@2024-06.json",
-      "sha256": "1058f78a4bd113dc34385b23b278891398a477352fa6ea0a893a168f846119cc",
-      "bytes": 42087
+      "sha256": "9f9f9f5169b808bcc9f73f34bc35a9c1c7bc55f3f45129ddb2f8076807c4cee8",
+      "bytes": 42096
     },
     {
       "source": "gflownet",
       "kind": "local-reference",
       "localPath": "data/models/gflownet/scores.gflownet.cancer@2024-06.json",
-      "sha256": "b0d95d3f9e2927de6e0ab7cedc09d4a8f17db0c6788b42cac01bda97c40c1c4f",
-      "bytes": 39590
+      "sha256": "23caf6949791949ed0ad44a9efaa8eeccdd90c79ff014904e83674c6ec3efe17",
+      "bytes": 38295
     },
     {
       "source": "ensemble",
       "kind": "local-reference",
       "localPath": "data/models/ensemble/weights.ensemble.cancer@2024-06.json",
-      "sha256": "0bb2b115d1c83d5667c3947503bf8bc54e3b825ef06e7499645740989d4146ba",
-      "bytes": 82026
+      "sha256": "c8e6e1dc2540662bbb7cc40382459da09cf20a23d923104ab8f24d67dedf1caa",
+      "bytes": 81916
     }
   ],
   "outputs": [
     {
       "path": "src/data/proteins.cancer.v2024-06-train.json",
       "schemaName": "ProteinDataset",
-      "sha256": "65de14f201c9d6f231711f228473263143e37ff1b7a0ed16bc0f567d0808c317",
-      "bytes": 42144
+      "sha256": "1bcefe713b0282fd6f0d0e1de9ee12df3a1f30c8ffd8b91b769448ea511269e4",
+      "bytes": 42105
     },
     {
       "path": "src/data/proteins.cancer.v2024-12-eval.json",
       "schemaName": "ProteinDataset",
-      "sha256": "3f3adbbbe65e1d3c3ab1891a199958db69a27b1b11190769432d4e8ef9ad0adc",
-      "bytes": 44265
+      "sha256": "20c4ba7ee5d3c9bb641c46712d076c20b85f815583fc627b444ef6587ed26766",
+      "bytes": 44268
     },
     {
       "path": "src/data/idmap.cancer.v2024-06.json",
@@ -63,8 +64,8 @@
     {
       "path": "src/data/predictions.cancer.v2024-06.json",
       "schemaName": "PredictionsFile",
-      "sha256": "a396db96e34a5621497b633eab7b778b1dbf8431729caa1884e7d939ff32a6a4",
-      "bytes": 136331
+      "sha256": "7e4fab528fbe9e0f7b261fcc136190cee2ac12bf93f24a9285752d1063748e83",
+      "bytes": 135888
     }
   ],
   "invariantsPassed": true

@@ -1,12 +1,13 @@
 /**
- * Predictions accessor — surfaces RLM / GFlowNet / Ensemble scores produced
- * by the offline training pipeline (`scripts/training/run-all.sh`) and
- * baked into `src/data/predictions.<domain>.v<version>.json` by
- * `ppi aggregate --with-models`.
+ * Predictions accessor — surfaces GNRE / GFlowNet / Ensemble scores
+ * produced by the offline training pipeline (`scripts/training/run-all.sh`)
+ * and baked into `src/data/predictions.<domain>.v<version>.json` by
+ * `ppi aggregate --with-models`. Internal JSON key for GNRE stays `rlm`
+ * for backwards compat with already-spliced predictions + model artifacts.
  *
  * Vite picks up whichever predictions files happen to be present at build
  * time. If none exist (no model training has been run), the maps are empty
- * and the RLM/GFlowNet/Ensemble scorers cleanly report `no-scores-in-snapshot`.
+ * and the scorers cleanly report `no-scores-in-snapshot`.
  */
 import type { Metric } from "./proteins.schema";
 

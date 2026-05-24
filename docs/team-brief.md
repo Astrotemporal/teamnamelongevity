@@ -96,7 +96,7 @@ The deck shows L3 + ESM + Gated NN. The site additionally registers:
 - **RA** — Resource Allocation
 - **AF3** — AlphaFold-3 ipTM baseline (snapshot-baked)
 - **ESM-2** contact maps (partner's core scorer)
-- **RLM** — Recursive composition LM (non-transformer, GRU-fold) — exploratory
+- **GNRE** — Recursive composition LM (non-transformer, GRU-fold) — exploratory
 - **GFlowNet** — trajectory-balance over k=8–12 subgraphs — exploratory
 - **Ensemble (NN gate)** — mixture-of-experts gate over all of the above
   (sibling concept to the production model's sparsity-aware gate, applied
@@ -134,7 +134,7 @@ protein ID, with explicit ambiguity surfacing.
 | `/approach` Pipeline DAG | Every box names a real file path or crate — sources → crates → pipeline → outputs → consumers |
 | `/methods` Heatmap | Mean recall@25 per (domain × scorer) — instant cross-axis read |
 | `/recipes` Coverage stripes | Per-recipe horizontal bar — edge-connected / in-universe / out-of-universe split against current snapshot |
-| `/explorer` Provenance sparkline | Per-row mini RLM·GFN·Ens cells, color-graded by score |
+| `/explorer` Provenance sparkline | Per-row mini GNRE·GFN·Ens cells, color-graded by score |
 | `/benchmarks` 3D viewer | Three.js neighborhood graph with hover-pin Mol* preview + ML-predicted dashed edges color-coded by source scorer |
 | `/explorer` Novelty column | Europe PMC publication co-mention count + novelty score per candidate (3-tier cache: baked / runtime / live) |
 | `/benchmarks` Temporal matrix | Recipe × scorer recall@K with held-out denominators visible per row |
@@ -166,13 +166,13 @@ ML inference, auth + rate-limiting.
 ### 1.9 Hardware-accelerated training pipeline
 
 Apple Silicon MPS / CUDA / CPU autodetect. Three models trained per
-domain (RLM, GFlowNet, NN-gated Ensemble — sibling to partner's gate).
+domain (GNRE, GFlowNet, NN-gated Ensemble — sibling to partner's gate).
 `scripts/training/run-all.sh` orchestrates `DOMAINS="longevity cancer
 rare-disease"` × 3 models. Architectures swappable via `--arch <name>`.
 
 **Scaling profile on consumer hardware (single M-series Mac):**
 
-| Mode | RLM ep | GFN ep × traj × k | Ens ep | All 3 domains wall-clock |
+| Mode | GNRE ep | GFN ep × traj × k | Ens ep | All 3 domains wall-clock |
 |---|---|---|---|---|
 | Fast (sanity) | 300 | 200 × 32 × 6  | 300 | ~5 min sequential |
 | Safe-medium (shipped) | 800 | 500 × 96 × 8 | 600 | **38.5 min sequential** (measured 2026-05-24) |
@@ -180,7 +180,7 @@ rare-disease"` × 3 models. Architectures swappable via `--arch <name>`.
 
 **Measured per-domain wall-clocks (safe-medium · sequential):**
 
-| Domain | RLM | GFlowNet | Ensemble | Total |
+| Domain | GNRE | GFlowNet | Ensemble | Total |
 |---|---|---|---|---|
 | longevity | 28s | 17m 10s | 3s | ~17m 41s |
 | cancer | 24s | 14m 31s | 3s | ~14m 58s |
@@ -275,7 +275,7 @@ shipped longevity / cancer separately."
 - Each recipe carries: targets · expected partners · attribute filter ·
   metrics-of-interest · PubMed citations
 - Scorer registry (9 families): **L3** · CN · AA · RA · AF3 · ESM-2 ·
-  RLM · GFlowNet · NN-gated Ensemble
+  GNRE · GFlowNet · NN-gated Ensemble
 - Recall@K of held-out edges per `(recipe × scorer)` cell — fine-grained
   read of where each model earns its keep
 - Recipes are bound to the snapshot version they were authored against —
@@ -300,7 +300,7 @@ screenshot of `/methods` scorer cards.
 - Every scorer implements one `EdgeScorer` trait — `scoreEdges({target,
   candidates, snapshot})` returns ranked candidates
 - Two exploratory families beyond L3 / ESM / Gated: **GFlowNet**
-  (trajectory-balance over k=8–12 subgraphs) and **RLM** (recursive
+  (trajectory-balance over k=8–12 subgraphs) and **GNRE** (recursive
   composition LM — GRU-folded neighborhood encoder)
 - Ensemble fits an NN-gated mixture-of-experts (sibling concept to the
   production model's sparsity-aware gate, applied across more families)
@@ -407,7 +407,7 @@ this is the answer — point them at `make serve` and the OpenAPI-ish surface.
 
 **Title:** Interactive neighborhood with ML-predicted edge overlay
 
-**Visual:** screenshot of `/benchmarks` 3D view with RLM (amber) / GFN
+**Visual:** screenshot of `/benchmarks` 3D view with GNRE (amber) / GFN
 (sky) / Ensemble (emerald) dashed edges overlaid on the focal
 neighborhood. Physics-based floating labels make a nice screenshot.
 

@@ -41,4 +41,4 @@ on a side table for the meta-model overlay.
 ## Output
 
 Snapshot bump with `scores.gflownet` populated; `gflownetScorer` reads directly.
-Optional live endpoint mirrors RLM: `GFLOWNET_INFERENCE_URL`, `GFLOWNET_API_KEY`.
+Optional live endpoint mirrors GNRE: `GFLOWNET_INFERENCE_URL`, `GFLOWNET_API_KEY`.

@@ -3,7 +3,7 @@
  * edges of the current snapshot. When no snapshot scores exist, status
  * flips to `"no-scores-in-snapshot"` and the UI shows a `pending` pill.
  *
- * RLM / GFlowNet additionally consult `src/data/predictions.*.json` for
+ * GNRE / GFlowNet additionally consult `src/data/predictions.*.json` for
  * (target, candidate) scores on NON-edge pairs — the offline ML pipeline's
  * primary output. The snapshot edge.scores layer covers the overlap case
  * (e.g., GFlowNet sampling existing edges); predictions covers everything else.

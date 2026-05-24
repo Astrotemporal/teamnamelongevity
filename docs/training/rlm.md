@@ -1,4 +1,4 @@
-# RLM — Recursive (non-transformer) edge model
+# GNRE — Recursive (non-transformer) edge model
 
 Tiny composition-based scorer. Trained offline; scores are baked into each
 snapshot under `edges[].scores.rlm` and `proteins[].scores.rlm`. The app
@@ -41,7 +41,7 @@ snapshot directly.
 
 ## Live-inference fallback (optional)
 
-If the snapshot doesn't carry RLM scores for a target, the app can call out:
+If the snapshot doesn't carry GNRE scores for a target, the app can call out:
 
 - `RLM_INFERENCE_URL` — `POST { target, candidates[], snapshotVersion }` → `EdgeScore[]`.
 - `RLM_API_KEY` — bearer token.

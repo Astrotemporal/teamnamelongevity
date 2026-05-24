@@ -494,13 +494,28 @@ export function ProteinExplorer({
                   <span className="text-foreground">{result.resolved.uniprot ?? "—"}</span>
                 </div>
                 <div>
-                  ORFs: <span className="text-foreground">{result.resolved.orfIds.length || "—"}</span>
+                  ORF:{" "}
+                  <span className="text-foreground">
+                    {result.resolved.orfIds[0] ?? "—"}
+                    {result.resolved.orfIds.length > 1 && (
+                      <span className="text-muted-foreground">
+                        {" "}(+{result.resolved.orfIds.length - 1})
+                      </span>
+                    )}
+                  </span>
+                </div>
+                <div>
+                  ensg:{" "}
+                  <span className="text-foreground">{result.resolved.ensg ?? "—"}</span>
                 </div>
                 <div>
                   known partners excluded: <span className="text-foreground">{result.knownPartnerCount}</span>
                 </div>
                 <div>
-                  scorer: <span className="text-foreground">{result.metric}</span>
+                  scorer:{" "}
+                  <span className="text-foreground">
+                    {SCORER_LABEL[result.metric] ?? result.metric}
+                  </span>
                 </div>
                 <div>
                   version: <span className="text-foreground">{result.version}</span>

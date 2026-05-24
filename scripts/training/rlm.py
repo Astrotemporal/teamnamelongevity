@@ -1,4 +1,10 @@
-"""Train an edge-scoring model from the RLM family.
+"""Train an edge-scoring model from the GNRE family.
+
+GNRE = graph-neighborhood recursive encoder (renamed from "RLM" / "recursive
+LM" to disambiguate from the unrelated Zhang/Kraska/Khattab 2025 long-
+context decomposition paper that shares the acronym). Filename + internal
+class name + Makefile target stay as `rlm` for backwards compat with
+shipped checkpoints and predictions JSONs.
 
 The model architecture is pluggable — pass `--arch <name>` where `<name>` is
 the filename (without `.py`) of a module under `architectures/`. The default

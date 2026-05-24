@@ -104,6 +104,10 @@ verify-all: ## Verify proof bundles for all 3 domains
 	  ./scripts/verify-snapshot.sh "$$d@2024-06" || exit 1; \
 	done
 
+.PHONY: verify-partner-parity
+verify-partner-parity: ## Compare our Production-NN scores against the partner reference fixture for ENSG00000165370. Requires `make dev` running on :5173 (override with PPI_DEV_URL).
+	node scripts/verify-partner-parity.mjs
+
 .PHONY: reproduce
 reproduce: ## Re-run aggregator + prove byte-identical to the proof bundle (default: VERSION)
 	./scripts/reproduce-snapshot.sh $(VERSION)

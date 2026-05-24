@@ -9,7 +9,7 @@ Two stages — both shippable, with the simpler one as the headline:
 2. **NN gate** (PyTorch, MPS-accelerated): tiny MLP that, conditioned on
    pairwise meta-features (degrees, attribute jaccard, etc.), outputs
    per-scorer gating weights. The final score is `Σ gate_k · score_k`. This
-   is the "heuristic-OR-NN that chooses between L3/ESM/AlphaFold/RLM/GFN"
+   is the "heuristic-OR-NN that chooses between L3/ESM/AlphaFold/GNRE/GFN"
    that the user asked for.
 
 The output JSON has both: `weights` (logistic) + `gating_model` checkpoint

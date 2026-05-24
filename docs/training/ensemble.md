@@ -1,7 +1,7 @@
 # Ensemble — logistic combination of component scorers
 
 The shipped ensemble is a linear-in-logit combination of every registered
-component (L3, CN, AA, RA, AF3, ESM, RLM, GFlowNet). NN gating is reserved
+component (L3, CN, AA, RA, AF3, ESM, GNRE, GFlowNet). NN gating is reserved
 for v2 — we want the headline number to be a single transparent formula.
 
 ## Training pipeline (~50 lines)
@@ -26,5 +26,5 @@ headline strip on `/benchmarks` is the mean ensemble rank across all recipes.
 ## Honest caveat (must appear in UI)
 
 > Ensemble weights are fit on the train snapshot; recovery is measured on the
-> held-out eval snapshot. RLM and GFlowNet contribute only on recipes where
+> held-out eval snapshot. GNRE and GFlowNet contribute only on recipes where
 > their snapshot scores are present.
