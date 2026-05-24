@@ -1,0 +1,16 @@
+[package]
+name = "ppi-topology"
+description = "Topological link-prediction scorers (L3, CN, AA, RA) on CSR adjacency. Byte-identical results to the TS reference implementation."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+ppi-schema = { workspace = true }
+serde = { workspace = true }
+rayon = { workspace = true }
+indexmap = { workspace = true }
+thiserror = { workspace = true }

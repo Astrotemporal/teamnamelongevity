@@ -1,0 +1,22 @@
+{
+  "source": "partner reference UI screenshot, 2026-05-24",
+  "query": {
+    "input": "ENSG00000165370",
+    "resolves_to_symbol": "GPR101",
+    "note": "Not in any of the curated 110-protein snapshots (longevity/cancer/rare-disease). Parity reproduction requires extending the snapshot universe."
+  },
+  "columns": ["candidate_ensg", "interaction_probability", "l3_path_value", "candidate_degree"],
+  "top_partners": [
+    { "rank": 0,  "candidate_ensg": "ENSG00000135211", "interaction_probability": 0.6308, "l3_path_value": 3.76, "candidate_degree": 78 },
+    { "rank": 1,  "candidate_ensg": "ENSG00000204979", "interaction_probability": 0.6041, "l3_path_value": 3.18, "candidate_degree": 54 },
+    { "rank": 2,  "candidate_ensg": "ENSG00000165474", "interaction_probability": 0.5849, "l3_path_value": 2.66, "candidate_degree": 33 },
+    { "rank": 3,  "candidate_ensg": "ENSG00000109084", "interaction_probability": 0.5831, "l3_path_value": 3.02, "candidate_degree": 54 },
+    { "rank": 4,  "candidate_ensg": "ENSG00000171840", "interaction_probability": 0.5702, "l3_path_value": 3.10, "candidate_degree": 67 },
+    { "rank": 5,  "candidate_ensg": "ENSG00000140688", "interaction_probability": 0.5657, "l3_path_value": 2.76, "candidate_degree": 46 },
+    { "rank": 6,  "candidate_ensg": "ENSG00000198937", "interaction_probability": 0.5640, "l3_path_value": 2.59, "candidate_degree": 37 },
+    { "rank": 7,  "candidate_ensg": "ENSG00000184811", "interaction_probability": 0.5627, "l3_path_value": 3.27, "candidate_degree": 85 },
+    { "rank": 8,  "candidate_ensg": "ENSG00000187021", "interaction_probability": 0.5547, "l3_path_value": 2.49, "candidate_degree": 35 },
+    { "rank": 9,  "candidate_ensg": "ENSG00000125629", "interaction_probability": 0.5545, "l3_path_value": 2.52, "candidate_degree": 37 }
+  ],
+  "test_intent": "When ENSG00000165370 → GPR101 is in-snapshot, /api/score (Production NN) should return these candidates in this rank order with these values (±tolerance). Today: GPR101 is not in the 110-protein curated snapshots; reproduce gate is gated on snapshot extension. Treat this file as the locked-in ground truth for the partner-reference parity assertion."
+}

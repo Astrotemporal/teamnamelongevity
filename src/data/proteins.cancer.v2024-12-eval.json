@@ -1,0 +1,2385 @@
+{
+  "domain": "cancer",
+  "datasetVersion": {
+    "label": "cancer@2024-12",
+    "snapshotDate": "2024-12-01",
+    "sources": [
+      "huri",
+      "biogrid",
+      "intact",
+      "uniprot",
+      "alphafold"
+    ]
+  },
+  "proteins": [
+    {
+      "symbol": "AKT1",
+      "uniprot": "P31749",
+      "name": "AKT1",
+      "aliases": [],
+      "orfIds": [
+        "hORF94006"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P31749"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "ATM",
+      "uniprot": "Q13315",
+      "name": "ATM",
+      "aliases": [],
+      "orfIds": [
+        "hORF50631"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "ddr"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q13315"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "ATR",
+      "uniprot": "Q13535",
+      "name": "ATR",
+      "aliases": [],
+      "orfIds": [
+        "hORF50636"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "ddr"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q13535"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BAX",
+      "uniprot": "Q07812",
+      "name": "BAX",
+      "aliases": [],
+      "orfIds": [
+        "hORF51104"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "apoptosis"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q07812"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BBC3",
+      "uniprot": "Q9BXH1",
+      "name": "BBC3",
+      "aliases": [],
+      "orfIds": [
+        "hORF29583"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "apoptosis"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q9BXH1"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BRCA1",
+      "uniprot": "P38398",
+      "name": "BRCA1",
+      "aliases": [],
+      "orfIds": [
+        "hORF85006"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ddr",
+        "tumor-suppressor",
+        "cgc-tier1"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P38398"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CCND1",
+      "uniprot": "P24385",
+      "name": "CCND1",
+      "aliases": [],
+      "orfIds": [
+        "hORF23950"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "oncogene",
+        "senescence"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P24385"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CDKN1A",
+      "uniprot": "P38936",
+      "name": "CDKN1A",
+      "aliases": [],
+      "orfIds": [
+        "hORF42119"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "senescence"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P38936"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CHEK1",
+      "uniprot": "O14757",
+      "name": "CHEK1",
+      "aliases": [],
+      "orfIds": [
+        "hORF14065"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "ddr"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O14757"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CHEK2",
+      "uniprot": "O96017",
+      "name": "CHEK2",
+      "aliases": [],
+      "orfIds": [
+        "hORF14066"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "ddr"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O96017"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "EP300",
+      "uniprot": "Q09472",
+      "name": "EP300",
+      "aliases": [],
+      "orfIds": [
+        "hORF42909"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "acetyltransferase",
+        "coactivator"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q09472"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FGF1",
+      "uniprot": "P05230",
+      "name": "FGF1",
+      "aliases": [],
+      "orfIds": [
+        "hORF88873"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P05230"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FGF2",
+      "uniprot": "P09038",
+      "name": "FGF2",
+      "aliases": [],
+      "orfIds": [
+        "hORF88874"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P09038"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FGF9",
+      "uniprot": "P31371",
+      "name": "FGF9",
+      "aliases": [],
+      "orfIds": [
+        "hORF88881"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P31371"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FGFR3",
+      "uniprot": "P22607",
+      "name": "FGFR3",
+      "aliases": [],
+      "orfIds": [
+        "hORF27213"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "receptor",
+        "kinase",
+        "driver",
+        "oncogene"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P22607"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FRS2",
+      "uniprot": "Q8WU20",
+      "name": "FRS2",
+      "aliases": [],
+      "orfIds": [
+        "hORF11282"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q8WU20"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "GRB2",
+      "uniprot": "P62993",
+      "name": "GRB2",
+      "aliases": [],
+      "orfIds": [
+        "hORF46658"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P62993"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "HRAS",
+      "uniprot": "P01112",
+      "name": "HRAS",
+      "aliases": [],
+      "orfIds": [
+        "hORF82595"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling",
+        "oncogene"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P01112"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MAP2K1",
+      "uniprot": "Q02750",
+      "name": "MAP2K1",
+      "aliases": [],
+      "orfIds": [
+        "hORF88321"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q02750"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MAPK1",
+      "uniprot": "P28482",
+      "name": "MAPK1",
+      "aliases": [],
+      "orfIds": [
+        "hORF23695"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P28482"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MDM2",
+      "uniprot": "Q00987",
+      "name": "MDM2",
+      "aliases": [],
+      "orfIds": [
+        "hORF67397"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "e3-ligase",
+        "oncogene"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q00987"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MDM4",
+      "uniprot": "O15151",
+      "name": "MDM4",
+      "aliases": [],
+      "orfIds": [
+        "hORF67399"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "e3-ligase"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O15151"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MTOR",
+      "uniprot": "P42345",
+      "name": "MTOR",
+      "aliases": [],
+      "orfIds": [
+        "hORF84919"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "signaling",
+        "longevity-associated"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P42345"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MYC",
+      "uniprot": "P01106",
+      "name": "MYC",
+      "aliases": [],
+      "orfIds": [
+        "hORF63854"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "transcription-factor",
+        "oncogene",
+        "cgc-tier1"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P01106"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "PIK3CA",
+      "uniprot": "P42336",
+      "name": "PIK3CA",
+      "aliases": [],
+      "orfIds": [
+        "hORF83024"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "kinase",
+        "signaling",
+        "driver",
+        "oncogene"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P42336"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "PLCG1",
+      "uniprot": "P19174",
+      "name": "PLCG1",
+      "aliases": [],
+      "orfIds": [
+        "hORF92476"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P19174"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "RB1",
+      "uniprot": "P06400",
+      "name": "RB1",
+      "aliases": [],
+      "orfIds": [
+        "hORF68522"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "tumor-suppressor",
+        "cgc-tier1"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P06400"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "SIRT1",
+      "uniprot": "Q96EB6",
+      "name": "SIRT1",
+      "aliases": [],
+      "orfIds": [
+        "hORF49192"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "deacetylase",
+        "longevity-associated",
+        "metabolic"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q96EB6"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "SOS1",
+      "uniprot": "Q07889",
+      "name": "SOS1",
+      "aliases": [],
+      "orfIds": [
+        "hORF25195"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q07889"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "STAT1",
+      "uniprot": "P42224",
+      "name": "STAT1",
+      "aliases": [],
+      "orfIds": [
+        "hORF65986"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "transcription-factor",
+        "signaling"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P42224"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "STAT3",
+      "uniprot": "P40763",
+      "name": "STAT3",
+      "aliases": [],
+      "orfIds": [
+        "hORF65988"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "transcription-factor",
+        "signaling",
+        "oncogene"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P40763"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "TACC3",
+      "uniprot": "Q9Y6A5",
+      "name": "TACC3",
+      "aliases": [],
+      "orfIds": [
+        "hORF30723"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "scaffold"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q9Y6A5"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "TP53",
+      "uniprot": "P04637",
+      "name": "TP53",
+      "aliases": [],
+      "orfIds": [
+        "hORF61233"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "transcription-factor",
+        "tumor-suppressor",
+        "ddr",
+        "cgc-tier1"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P04637"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "USP7",
+      "uniprot": "Q93009",
+      "name": "USP7",
+      "aliases": [],
+      "orfIds": [
+        "hORF11332"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "e3-ligase"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q93009"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    }
+  ],
+  "edges": [
+    {
+      "a": "AKT1",
+      "b": "MTOR",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF94006",
+          "hORF84919"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.77,
+        "esm": 0.71,
+        "gflownet": 0.18357306472185497
+      }
+    },
+    {
+      "a": "AKT1",
+      "b": "PIK3CA",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF94006",
+          "hORF83024"
+        ]
+      ],
+      "scores": {
+        "l3": 0.96,
+        "af3": 0.91,
+        "esm": 0.85,
+        "gflownet": 0.17588583680159797
+      }
+    },
+    {
+      "a": "ATM",
+      "b": "BRCA1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF50631",
+          "hORF85006"
+        ]
+      ],
+      "scores": {
+        "l3": 0.86,
+        "af3": 0.74,
+        "esm": 0.68,
+        "gflownet": 0.08246898596434561
+      }
+    },
+    {
+      "a": "ATM",
+      "b": "CHEK2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF50631",
+          "hORF14066"
+        ]
+      ],
+      "scores": {
+        "l3": 0.93,
+        "af3": 0.81,
+        "esm": 0.71
+      }
+    },
+    {
+      "a": "ATM",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF50631",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.79,
+        "esm": 0.71,
+        "gflownet": 0.07675574192609307
+      }
+    },
+    {
+      "a": "ATR",
+      "b": "CHEK1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF50636",
+          "hORF14065"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.83,
+        "esm": 0.73
+      }
+    },
+    {
+      "a": "ATR",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF50636",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.86,
+        "af3": 0.71,
+        "esm": 0.64,
+        "gflownet": 0.08652051473511133
+      }
+    },
+    {
+      "a": "BAX",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF51104",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.93,
+        "af3": 0.71,
+        "esm": 0.66,
+        "gflownet": 0.07936182801837183
+      }
+    },
+    {
+      "a": "BBC3",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF29583",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.68,
+        "esm": 0.62,
+        "gflownet": 0.07248446253641108
+      }
+    },
+    {
+      "a": "BRCA1",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF85006",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.88,
+        "af3": 0.72,
+        "esm": 0.65,
+        "gflownet": 0.07475920287444296
+      }
+    },
+    {
+      "a": "CCND1",
+      "b": "MAPK1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF23950",
+          "hORF23695"
+        ]
+      ],
+      "scores": {
+        "l3": 0.81,
+        "af3": 0.59,
+        "esm": 0.55,
+        "gflownet": 0.06513113948361941
+      }
+    },
+    {
+      "a": "CCND1",
+      "b": "RB1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF23950",
+          "hORF68522"
+        ]
+      ],
+      "scores": {
+        "l3": 0.89,
+        "af3": 0.76,
+        "esm": 0.68,
+        "gflownet": 0.06196678104810388
+      }
+    },
+    {
+      "a": "CCND1",
+      "b": "TACC3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF23950",
+          "hORF30723"
+        ]
+      ],
+      "scores": {
+        "l3": 0.66,
+        "af3": 0.14,
+        "esm": 0.31
+      }
+    },
+    {
+      "a": "CDKN1A",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF42119",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.97,
+        "af3": 0.81,
+        "esm": 0.74,
+        "gflownet": 0.08330279915070132
+      }
+    },
+    {
+      "a": "CHEK2",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF14066",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.88,
+        "af3": 0.74,
+        "esm": 0.66,
+        "gflownet": 0.06831377444033983
+      }
+    },
+    {
+      "a": "EP300",
+      "b": "MYC",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF42909",
+          "hORF63854"
+        ]
+      ],
+      "scores": {
+        "l3": 0.74,
+        "af3": 0.48,
+        "esm": 0.56
+      }
+    },
+    {
+      "a": "EP300",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF42909",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.92,
+        "af3": 0.81,
+        "esm": 0.71,
+        "gflownet": 0.06841514109878115
+      }
+    },
+    {
+      "a": "FGF1",
+      "b": "FGFR3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF88873",
+          "hORF27213"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.91,
+        "esm": 0.86,
+        "gflownet": 0.0914192399479824
+      }
+    },
+    {
+      "a": "FGF2",
+      "b": "FGFR3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF88874",
+          "hORF27213"
+        ]
+      ],
+      "scores": {
+        "l3": 0.95,
+        "af3": 0.89,
+        "esm": 0.84,
+        "gflownet": 0.10888859944723536
+      }
+    },
+    {
+      "a": "FGF9",
+      "b": "FGFR3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF88881",
+          "hORF27213"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.82,
+        "esm": 0.78,
+        "gflownet": 0.0979332925498526
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "FRS2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF11282"
+        ]
+      ],
+      "scores": {
+        "l3": 0.93,
+        "af3": 0.74,
+        "esm": 0.69,
+        "gflownet": 0.1018604710117256
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "GRB2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF46658"
+        ]
+      ],
+      "scores": {
+        "l3": 0.85,
+        "af3": 0.61,
+        "esm": 0.56,
+        "gflownet": 0.13145915754681897
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "MTOR",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF84919"
+        ]
+      ],
+      "scores": {
+        "l3": 0.72,
+        "af3": 0.18,
+        "esm": 0.34,
+        "gflownet": 0.17837582097176896
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "MYC",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF63854"
+        ]
+      ],
+      "scores": {
+        "l3": 0.68,
+        "af3": 0.21,
+        "esm": 0.39,
+        "gflownet": 0.0035529256565201444
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "PIK3CA",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF83024"
+        ]
+      ],
+      "scores": {
+        "l3": 0.83,
+        "af3": 0.51,
+        "esm": 0.66,
+        "gflownet": 0.1180743077207822
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "PLCG1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF92476"
+        ]
+      ],
+      "scores": {
+        "l3": 0.78,
+        "af3": 0.52,
+        "esm": 0.61,
+        "gflownet": 0.09783735599122464
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "STAT1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF65986"
+        ]
+      ],
+      "scores": {
+        "l3": 0.74,
+        "af3": 0.39,
+        "esm": 0.55
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "STAT3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF65988"
+        ]
+      ],
+      "scores": {
+        "l3": 0.81,
+        "af3": 0.44,
+        "esm": 0.62,
+        "gflownet": 0.10539567022818684
+      }
+    },
+    {
+      "a": "FGFR3",
+      "b": "TACC3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27213",
+          "hORF30723"
+        ]
+      ],
+      "scores": {
+        "l3": 0.97,
+        "af3": 0.83,
+        "esm": 0.78,
+        "gflownet": 0.08326942379836956
+      }
+    },
+    {
+      "a": "FRS2",
+      "b": "GRB2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF11282",
+          "hORF46658"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.82,
+        "esm": 0.74
+      }
+    },
+    {
+      "a": "GRB2",
+      "b": "SOS1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF46658",
+          "hORF25195"
+        ]
+      ],
+      "scores": {
+        "l3": 0.96,
+        "af3": 0.89,
+        "esm": 0.81
+      }
+    },
+    {
+      "a": "HRAS",
+      "b": "MAP2K1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF82595",
+          "hORF88321"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.78,
+        "esm": 0.72
+      }
+    },
+    {
+      "a": "HRAS",
+      "b": "SOS1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF82595",
+          "hORF25195"
+        ]
+      ],
+      "scores": {
+        "l3": 0.95,
+        "af3": 0.87,
+        "esm": 0.79
+      }
+    },
+    {
+      "a": "MAP2K1",
+      "b": "MAPK1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF88321",
+          "hORF23695"
+        ]
+      ],
+      "scores": {
+        "l3": 0.97,
+        "af3": 0.91,
+        "esm": 0.85
+      }
+    },
+    {
+      "a": "MAPK1",
+      "b": "MYC",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF23695",
+          "hORF63854"
+        ]
+      ],
+      "scores": {
+        "l3": 0.83,
+        "af3": 0.62,
+        "esm": 0.58
+      }
+    },
+    {
+      "a": "MDM2",
+      "b": "MDM4",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF67397",
+          "hORF67399"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.86,
+        "esm": 0.78
+      }
+    },
+    {
+      "a": "MDM2",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF67397",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.99,
+        "af3": 0.96,
+        "esm": 0.91,
+        "gflownet": 0.07373439919243108
+      }
+    },
+    {
+      "a": "MDM2",
+      "b": "USP7",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF67397",
+          "hORF11332"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.74,
+        "esm": 0.66
+      }
+    },
+    {
+      "a": "MDM4",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF67399",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.88,
+        "esm": 0.79,
+        "gflownet": 0.06905736207164966
+      }
+    },
+    {
+      "a": "MYC",
+      "b": "STAT3",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF63854",
+          "hORF65988"
+        ]
+      ],
+      "scores": {
+        "l3": 0.78,
+        "af3": 0.49,
+        "esm": 0.61
+      }
+    },
+    {
+      "a": "MYC",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF63854",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.74,
+        "af3": 0.51,
+        "esm": 0.58
+      }
+    },
+    {
+      "a": "RB1",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF68522",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.86,
+        "af3": 0.72,
+        "esm": 0.65,
+        "gflownet": 0.07722175533936068
+      }
+    },
+    {
+      "a": "SIRT1",
+      "b": "TP53",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF49192",
+          "hORF61233"
+        ]
+      ],
+      "scores": {
+        "l3": 0.96,
+        "af3": 0.71,
+        "esm": 0.62,
+        "gflownet": 0.07164769250065654
+      }
+    },
+    {
+      "a": "TP53",
+      "b": "USP7",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF61233",
+          "hORF11332"
+        ]
+      ],
+      "scores": {
+        "l3": 0.89,
+        "af3": 0.66,
+        "esm": 0.58,
+        "gflownet": 0.06581090130098503
+      }
+    }
+  ],
+  "attributesVocabulary": [
+    "acetyltransferase",
+    "apoptosis",
+    "cgc-tier1",
+    "coactivator",
+    "ddr",
+    "deacetylase",
+    "driver",
+    "e3-ligase",
+    "kinase",
+    "longevity-associated",
+    "metabolic",
+    "oncogene",
+    "receptor",
+    "scaffold",
+    "senescence",
+    "signaling",
+    "transcription-factor",
+    "tumor-suppressor"
+  ],
+  "proteinCount": 34,
+  "generatedAt": "2026-05-24T18:45:22.059247+00:00"
+}

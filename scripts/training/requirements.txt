@@ -1,0 +1,8 @@
+# Pinned-ish ML deps. Wide-version-range so the same file works for macOS MPS,
+# CUDA, and CPU-only environments. Drift between machines is OK — replicability
+# of the snapshot artifacts comes from the proof bundle, not from the model
+# checkpoints (those are downstream + re-runnable any time).
+torch>=2.5
+numpy>=1.26
+scikit-learn>=1.4
+tqdm>=4.66

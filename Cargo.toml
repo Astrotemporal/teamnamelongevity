@@ -1,0 +1,58 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/ppi-schema",
+    "crates/ppi-ids",
+    "crates/ppi-sources",
+    "crates/ppi-topology",
+    "crates/ppi-recipes",
+    "crates/ppi-invariants",
+    "crates/ppi-cli",
+    "crates/ppi-server",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/Astrotemporal/teamnamelongevity"
+authors = ["Gregory Sinaga"]
+
+[workspace.dependencies]
+ppi-schema     = { path = "crates/ppi-schema",     version = "0.1.0" }
+ppi-ids        = { path = "crates/ppi-ids",        version = "0.1.0" }
+ppi-sources    = { path = "crates/ppi-sources",    version = "0.1.0" }
+ppi-topology   = { path = "crates/ppi-topology",   version = "0.1.0" }
+ppi-recipes    = { path = "crates/ppi-recipes",    version = "0.1.0" }
+ppi-invariants = { path = "crates/ppi-invariants", version = "0.1.0" }
+
+serde              = { version = "1",     features = ["derive"] }
+serde_json         = { version = "1",     features = ["preserve_order"] }
+tokio              = { version = "1",     features = ["macros", "rt-multi-thread", "fs", "io-util", "sync", "time"] }
+reqwest            = { version = "0.12",  default-features = false, features = ["rustls-tls", "gzip", "stream"] }
+rayon              = "1"
+clap               = { version = "4",     features = ["derive"] }
+anyhow             = "1"
+thiserror          = "2"
+tracing            = "0.1"
+tracing-subscriber = { version = "0.3",   features = ["env-filter", "fmt"] }
+sha2               = "0.10"
+regex              = "1"
+flate2             = "1"
+csv                = "1"
+quick-xml          = { version = "0.36",  features = ["serialize"] }
+chrono             = { version = "0.4",   features = ["serde"] }
+indexmap           = { version = "2",     features = ["serde"] }
+once_cell          = "1"
+url                = { version = "2",     features = ["serde"] }
+hex                = "0.4"
+
+[profile.release]
+lto             = "thin"
+codegen-units   = 1
+opt-level       = 3
+debug           = "line-tables-only"
+
+[profile.dev]
+debug = "line-tables-only"

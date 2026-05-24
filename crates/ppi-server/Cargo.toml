@@ -1,0 +1,33 @@
+[package]
+name = "ppi-server"
+description = "Thin HTTP service exposing the published snapshots + computed neighborhoods + CSV exports. No database — state lives in committed JSON. Pathway: DB-back custom snapshots, live ML inference, auth + rate-limiting (see crate docs)."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "ppi-server"
+path = "src/main.rs"
+
+[dependencies]
+ppi-schema = { workspace = true }
+ppi-ids = { workspace = true }
+ppi-topology = { workspace = true }
+ppi-recipes = { workspace = true }
+ppi-invariants = { workspace = true }
+
+axum = "0.8"
+tower-http = { version = "0.6", features = ["cors", "trace", "compression-gzip"] }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+clap = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+indexmap = { workspace = true }
+csv = { workspace = true }

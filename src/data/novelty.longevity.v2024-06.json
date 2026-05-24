@@ -1,0 +1,284 @@
+{
+  "version": "longevity@2024-06",
+  "domain": "longevity",
+  "fetchedAt": "2026-05-24T16:44:57.356Z",
+  "source": "europepmc",
+  "pairs": {
+    "MTOR__SIRT1": {
+      "hits": 17654,
+      "novelty": 0.09277492703638585
+    },
+    "FOXO3__MTOR": {
+      "hits": 7377,
+      "novelty": 0.10094629196005568
+    },
+    "ATM__MTOR": {
+      "hits": 13563,
+      "novelty": 0.09510065664543638
+    },
+    "IRS1__MTOR": {
+      "hits": 5362,
+      "novelty": 0.10430488368671263
+    },
+    "MTOR__TP53": {
+      "hits": 26563,
+      "novelty": 0.08938697540569865
+    },
+    "BMAL1__MTOR": {
+      "hits": 1704,
+      "novelty": 0.11846487916962627
+    },
+    "BRCA1__MTOR": {
+      "hits": 11645,
+      "novelty": 0.09649977881707239
+    },
+    "CLOCK__MTOR": {
+      "hits": 4903,
+      "novelty": 0.1052874684651398
+    },
+    "SIRT1__ULK1": {
+      "hits": 3344,
+      "novelty": 0.10970659880912319
+    },
+    "FOXO3__ULK1": {
+      "hits": 1713,
+      "novelty": 0.11839104067035537
+    },
+    "AKT1__ULK1": {
+      "hits": 1630,
+      "novelty": 0.11909088019043743
+    },
+    "TSC2__ULK1": {
+      "hits": 2565,
+      "novelty": 0.11299302826181346
+    },
+    "ATM__ULK1": {
+      "hits": 1395,
+      "novelty": 0.12133910393276112
+    },
+    "EIF4EBP1__ULK1": {
+      "hits": 1095,
+      "novelty": 0.12500902459668783
+    },
+    "IRS1__ULK1": {
+      "hits": 600,
+      "novelty": 0.13516079861761235
+    },
+    "TP53__ULK1": {
+      "hits": 1633,
+      "novelty": 0.11906482284548894
+    },
+    "AKT1__SIRT1": {
+      "hits": 3348,
+      "novelty": 0.10969221702068283
+    },
+    "SIRT1__TSC2": {
+      "hits": 1488,
+      "novelty": 0.12039692410719008
+    },
+    "ATM__SIRT1": {
+      "hits": 3930,
+      "novelty": 0.10779754483325082
+    },
+    "EIF4EBP1__SIRT1": {
+      "hits": 456,
+      "novelty": 0.14035711415303914
+    },
+    "IRS1__SIRT1": {
+      "hits": 1737,
+      "novelty": 0.11819645952569269
+    },
+    "AMPK__SIRT1": {
+      "hits": 21569,
+      "novelty": 0.09108248928597858
+    },
+    "BRCA1__SIRT1": {
+      "hits": 2604,
+      "novelty": 0.11280076690620536
+    },
+    "FOXO3__TSC2": {
+      "hits": 1193,
+      "novelty": 0.12368485439849602
+    },
+    "EIF4EBP1__FOXO3": {
+      "hits": 553,
+      "novelty": 0.13666495737224307
+    },
+    "FOXO3__IRS1": {
+      "hits": 864,
+      "novelty": 0.12882066792447563
+    },
+    "FOXO3__TP53": {
+      "hits": 2294,
+      "novelty": 0.11443627158178503
+    },
+    "AMPK__FOXO3": {
+      "hits": 5121,
+      "novelty": 0.10480751805745568
+    },
+    "BMAL1__FOXO3": {
+      "hits": 323,
+      "novelty": 0.14747645264431597
+    },
+    "BRCA1__FOXO3": {
+      "hits": 1204,
+      "novelty": 0.12354472276072825
+    },
+    "AKT1__ATM": {
+      "hits": 4552,
+      "novelty": 0.10611721566023238
+    },
+    "AKT1__EIF4EBP1": {
+      "hits": 2107,
+      "novelty": 0.1155602459398853
+    },
+    "AKT1__TP53": {
+      "hits": 10870,
+      "novelty": 0.09714534543624301
+    },
+    "AKT1__AMPK": {
+      "hits": 7207,
+      "novelty": 0.10118439573832631
+    },
+    "AKT1__BMAL1": {
+      "hits": 310,
+      "novelty": 0.14837251129673976
+    },
+    "AKT1__BRCA1": {
+      "hits": 4098,
+      "novelty": 0.10731342815178807
+    },
+    "AKT1__CLOCK": {
+      "hits": 977,
+      "novelty": 0.12681488474993965
+    },
+    "CDKN1A__MTOR": {
+      "hits": 5466,
+      "novelty": 0.1040963441764728
+    },
+    "CDKN1A__SIRT1": {
+      "hits": 2158,
+      "novelty": 0.11524188701531117
+    },
+    "CDKN1A__FOXO3": {
+      "hits": 1218,
+      "novelty": 0.12336866332593394
+    },
+    "AKT1__CDKN1A": {
+      "hits": 2297,
+      "novelty": 0.11441916680750809
+    },
+    "CDKN1A__TSC2": {
+      "hits": 671,
+      "novelty": 0.13315121193691748
+    },
+    "ATM__CDKN1A": {
+      "hits": 3886,
+      "novelty": 0.1079285042159589
+    },
+    "CDKN1A__EIF4EBP1": {
+      "hits": 435,
+      "novelty": 0.14128998974760484
+    },
+    "CDKN1A__IRS1": {
+      "hits": 611,
+      "novelty": 0.1348302678199492
+    },
+    "CDKN1B__MTOR": {
+      "hits": 3543,
+      "novelty": 0.10901545479637606
+    },
+    "CDKN1B__SIRT1": {
+      "hits": 976,
+      "novelty": 0.12683133907531077
+    },
+    "AKT1__CDKN1B": {
+      "hits": 1709,
+      "novelty": 0.1184237984346425
+    },
+    "CDKN1B__TSC2": {
+      "hits": 720,
+      "novelty": 0.13191499844406998
+    },
+    "ATM__CDKN1B": {
+      "hits": 1972,
+      "novelty": 0.11645089569064274
+    },
+    "CDKN1B__EIF4EBP1": {
+      "hits": 366,
+      "novelty": 0.1448150034717916
+    },
+    "CDKN1B__IRS1": {
+      "hits": 383,
+      "novelty": 0.14387159063843669
+    },
+    "CDKN1B__TP53": {
+      "hits": 3847,
+      "novelty": 0.10804609768683378
+    },
+    "MTOR__PGC1A": {
+      "hits": 2461,
+      "novelty": 0.11352375185764312
+    },
+    "FOXO3__PGC1A": {
+      "hits": 557,
+      "novelty": 0.13653071963513896
+    },
+    "AKT1__PGC1A": {
+      "hits": 591,
+      "novelty": 0.1354370016105105
+    },
+    "PGC1A__TSC2": {
+      "hits": 250,
+      "novelty": 0.15324606725813744
+    },
+    "ATM__PGC1A": {
+      "hits": 351,
+      "novelty": 0.1456954743657041
+    },
+    "EIF4EBP1__PGC1A": {
+      "hits": 194,
+      "novelty": 0.15941337005752285
+    },
+    "IRS1__PGC1A": {
+      "hits": 597,
+      "novelty": 0.13525227907233953
+    },
+    "PGC1A__TP53": {
+      "hits": 623,
+      "novelty": 0.13447818433764086
+    },
+    "MTOR__SIRT3": {
+      "hits": 4878,
+      "novelty": 0.10534415579839794
+    },
+    "SIRT1__SIRT3": {
+      "hits": 8790,
+      "novelty": 0.09919174843829529
+    },
+    "AKT1__SIRT3": {
+      "hits": 793,
+      "novelty": 0.13025779972926735
+    },
+    "SIRT3__TSC2": {
+      "hits": 429,
+      "novelty": 0.1415671584648582
+    },
+    "ATM__SIRT3": {
+      "hits": 976,
+      "novelty": 0.12683133907531077
+    },
+    "EIF4EBP1__SIRT3": {
+      "hits": 108,
+      "novelty": 0.1757053022751313
+    },
+    "IRS1__SIRT3": {
+      "hits": 390,
+      "novelty": 0.14349863176093733
+    },
+    "SIRT3__TP53": {
+      "hits": 1039,
+      "novelty": 0.1258340280616969
+    }
+  }
+}

@@ -1,0 +1,38 @@
+# --- Rust ---
+/target/
+**/*.rs.bk
+*.pdb
+
+# --- Node / Bun / Vite ---
+node_modules/
+.vite/
+.turbo/
+dist/
+.wrangler/
+.cache/
+
+# --- Pipeline intermediates ---
+# Raw upstream downloads + parsed caches live here. The published snapshots
+# land under src/data/ and ARE committed.
+/data/raw/
+/data/cache/
+/data/tmp/
+
+# --- Python (ml/ training scripts) ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# --- Editor / OS ---
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# --- Secrets ---
+.env
+.env.local
+.env.*.local

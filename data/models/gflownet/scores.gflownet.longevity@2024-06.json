@@ -1,0 +1,4100 @@
+{
+  "architecture": "gflownet-mlp-v1",
+  "architectureDescription": "MLP forward/backward policies over bag-of-symbols state + TB loss.",
+  "config": {
+    "epochs": 1000,
+    "k_max": 8,
+    "lr": 0.001,
+    "policy_hidden": 64,
+    "reward_weights": [
+      1.0,
+      0.5,
+      0.5
+    ],
+    "trajectories": 64
+  },
+  "evidence": {
+    "AKT1": {
+      "AMPK": {
+        "flow": 4.236201108823344,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "DEPTOR",
+          "MTOR",
+          "RAGA",
+          "RHEB"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.9853267287884253,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "ATG12",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "RPTOR",
+          "S6K1"
+        ]
+      },
+      "ATM": {
+        "flow": 3.838187540599945,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BCL2L11",
+          "FOXO3",
+          "SIRT1"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.9995854818657524,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "TSC2"
+        ]
+      },
+      "BMAL1": {
+        "flow": 4.026338455906644,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.886465984004796,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "FOXO3",
+          "MTOR",
+          "PTEN"
+        ]
+      },
+      "CAT": {
+        "flow": 4.026338455906644,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 4.416017720170391,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "PI3K"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.7747478971223924,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "IRS1",
+          "KU70",
+          "SIRT1"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 4.236201108823344,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "DEPTOR",
+          "MTOR",
+          "RAGA",
+          "RHEB"
+        ]
+      },
+      "EIF4E": {
+        "flow": 3.7891553105702602,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "EIF4E",
+          "EIF4EBP1",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "SIRT1"
+        ]
+      },
+      "EIF4EBP1": {
+        "flow": 5.383471999484999,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "FOXO3": {
+        "flow": 5.383471999484999,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "GADD45A": {
+        "flow": 4.187664148143233,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "PRKAA1",
+          "SOD2"
+        ]
+      },
+      "HIF1A": {
+        "flow": 4.006829377237861,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "IGF1R": {
+        "flow": 4.416017720170391,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "PI3K"
+        ]
+      },
+      "IRS1": {
+        "flow": 4.416017720170391,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "PI3K"
+        ]
+      },
+      "KU70": {
+        "flow": 3.7835659235791073,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "PTEN",
+          "SIRT1"
+        ]
+      },
+      "LKB1": {
+        "flow": 3.7460972048550363,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "DEPTOR",
+          "LKB1",
+          "MLST8",
+          "MTOR",
+          "RHEB",
+          "TSC2"
+        ]
+      },
+      "MLST8": {
+        "flow": 4.114527700970544,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PI3K",
+          "PTEN"
+        ]
+      },
+      "MTOR": {
+        "flow": 5.383471999484999,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.6824257275851107,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "FOXO3",
+          "MTOR",
+          "NCOR1",
+          "RPTOR",
+          "S6K1",
+          "SIRT1"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.9252919512359505,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "FOXO3",
+          "IRS1",
+          "NFKB1",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "PI3K": {
+        "flow": 4.416017720170391,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "PI3K"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.7835659235791073,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "PTEN",
+          "SIRT1"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 4.187664148143233,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "PRKAA1",
+          "SOD2"
+        ]
+      },
+      "PTEN": {
+        "flow": 4.114527700970544,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PI3K",
+          "PTEN"
+        ]
+      },
+      "RAGA": {
+        "flow": 4.236201108823344,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "DEPTOR",
+          "MTOR",
+          "RAGA",
+          "RHEB"
+        ]
+      },
+      "RHEB": {
+        "flow": 5.019516089562711,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "S6K1"
+        ]
+      },
+      "RICTOR": {
+        "flow": 4.039012565364785,
+        "subgraph": [
+          "AKT1",
+          "IRS1",
+          "MTOR",
+          "RICTOR",
+          "TSC2"
+        ]
+      },
+      "RPTOR": {
+        "flow": 3.9853267287884253,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "ATG12",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "RPTOR",
+          "S6K1"
+        ]
+      },
+      "S6K1": {
+        "flow": 5.019516089562711,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "S6K1"
+        ]
+      },
+      "SIRT1": {
+        "flow": 4.026338455906644,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1"
+        ]
+      },
+      "SIRT3": {
+        "flow": 4.006829377237861,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "SOD2": {
+        "flow": 4.187664148143233,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "PRKAA1",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.7801442463070956,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PPARGC",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "TSC2": {
+        "flow": 4.039012565364785,
+        "subgraph": [
+          "AKT1",
+          "IRS1",
+          "MTOR",
+          "RICTOR",
+          "TSC2"
+        ]
+      },
+      "ULK1": {
+        "flow": 3.928798240374273,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "DEPTOR",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "RICTOR",
+          "ULK1"
+        ]
+      }
+    },
+    "BRCA1": {
+      "AKT1": {
+        "flow": 3.523072989626737,
+        "subgraph": [
+          "AKT1",
+          "BRCA1",
+          "FOXO3",
+          "IRS1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.3646825859122638,
+        "subgraph": [
+          "ATG12",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "ATM": {
+        "flow": 3.5915063371119906,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.247409010326859,
+        "subgraph": [
+          "ATM",
+          "BCL2L11",
+          "BRCA1",
+          "CAT",
+          "FOXO3",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.347901166492527,
+        "subgraph": [
+          "BMAL1",
+          "BRCA1",
+          "CLOCK",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.0714297896982794,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "BNIP3",
+          "BRCA1",
+          "FOXO3",
+          "GADD45A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "CAT": {
+        "flow": 3.500747356499857,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "CAT",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.267574364469888,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.3502933780138564,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "CLOCK",
+          "KU70",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 3.195255264501656,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BCL2L11",
+          "BRCA1",
+          "CDKN1B",
+          "DEPTOR",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "EP300": {
+        "flow": 3.4144983831667726,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "EP300",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.301986022247403,
+        "subgraph": [
+          "AKT1",
+          "BRCA1",
+          "CAT",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.5915063371119906,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.2484143160002885,
+        "subgraph": [
+          "ATG12",
+          "ATM",
+          "BRCA1",
+          "CAT",
+          "FOXO3",
+          "GADD45A"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.500747356499857,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "CAT",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.523072989626737,
+        "subgraph": [
+          "AKT1",
+          "BRCA1",
+          "FOXO3",
+          "IRS1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "KU70": {
+        "flow": 3.5226955378488403,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "KU70",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.2567005862869367,
+        "subgraph": [
+          "AKT1",
+          "BRCA1",
+          "FOXO3",
+          "MTOR",
+          "NCOR1",
+          "SIRT1",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.5915063371119906,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.5226955378488403,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "KU70",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.3471041422928662,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "BRCA1",
+          "NCOR1",
+          "PGC1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.2852565583284883,
+        "subgraph": [
+          "BRCA1",
+          "HIF1A",
+          "PGC1A",
+          "PPARGC",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.2427731681306544,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "MTOR",
+          "PTEN",
+          "RHEB",
+          "SIRT1"
+        ]
+      },
+      "RHEB": {
+        "flow": 3.2427731681306544,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "MTOR",
+          "PTEN",
+          "RHEB",
+          "SIRT1"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.5915063371119906,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.3736402690737344,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "HIF1A",
+          "NFKB1",
+          "SIRT1",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.227368103736299,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NFKB1",
+          "PPARGC",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.2013472631623188,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BRCA1",
+          "FOXO3",
+          "GADD45A",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "TP53": {
+        "flow": 3.5915063371119906,
+        "subgraph": [
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.179129627893814,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "GADD45A",
+          "SIRT3",
+          "TP53",
+          "TSC2"
+        ]
+      }
+    },
+    "CDKN1B": {
+      "AKT1": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.4053830735200923,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "CDKN1B",
+          "FOXO3",
+          "IRS1",
+          "PI3K",
+          "TSC1",
+          "TSC2"
+        ]
+      },
+      "ATM": {
+        "flow": 3.288434315328688,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "PTEN",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.4996361848359605,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "S6K1",
+          "TSC2"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.2691307223182835,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.1899342761161846,
+        "subgraph": [
+          "ATM",
+          "BCL2L11",
+          "BNIP3",
+          "CDKN1B",
+          "FOXO3"
+        ]
+      },
+      "BRCA1": {
+        "flow": 3.288434315328688,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "PTEN",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CAT": {
+        "flow": 3.4355153988210705,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "PTEN"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.1008212295374564,
+        "subgraph": [
+          "CDKN1B",
+          "CLOCK",
+          "FOXO3",
+          "GADD45A",
+          "KU70",
+          "NFKB1",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 3.3102513121105117,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "DEPTOR",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "EIF4EBP1": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      },
+      "EP300": {
+        "flow": 3.1096933843790007,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EP300",
+          "FOXO3",
+          "NFKB1",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.1710029770918737,
+        "subgraph": [
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO1",
+          "FOXO3",
+          "GADD45A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.5352289385958517,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "RHEB",
+          "TSC2"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.243931507881917,
+        "subgraph": [
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PPARGC",
+          "SIRT1",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "IGF1R": {
+        "flow": 3.2691307223182835,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CDKN1B",
+          "FOXO3",
+          "IGF1R",
+          "IRS1",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.5352289385958517,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "RHEB",
+          "TSC2"
+        ]
+      },
+      "KU70": {
+        "flow": 3.304660139976554,
+        "subgraph": [
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "KU70",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "MLST8": {
+        "flow": 3.33517152343041,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PTEN",
+          "S6K1",
+          "SIRT3"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.241229358510628,
+        "subgraph": [
+          "BMAL1",
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.2089785974865364,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "HIF1A",
+          "NFKB1",
+          "SIRT1",
+          "SOD2",
+          "TSC2"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.1761411386345912,
+        "subgraph": [
+          "ATG12",
+          "CDKN1B",
+          "FOXO3",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.3112760719832033,
+        "subgraph": [
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.4355153988210705,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "PTEN"
+        ]
+      },
+      "RHEB": {
+        "flow": 3.5352289385958517,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "IRS1",
+          "MTOR",
+          "RHEB",
+          "TSC2"
+        ]
+      },
+      "RPTOR": {
+        "flow": 3.109558768574845,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RPTOR",
+          "SIRT1"
+        ]
+      },
+      "S6K1": {
+        "flow": 3.4996361848359605,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "S6K1",
+          "TSC2"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.3112760719832033,
+        "subgraph": [
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.33517152343041,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PTEN",
+          "S6K1",
+          "SIRT3"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.2972722685556315,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "PTEN",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.304660139976554,
+        "subgraph": [
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "KU70",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "TP53": {
+        "flow": 3.288434315328688,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "PTEN",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "TSC1": {
+        "flow": 3.4053830735200923,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "CDKN1B",
+          "FOXO3",
+          "IRS1",
+          "PI3K",
+          "TSC1",
+          "TSC2"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.6052143561400856,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EIF4EBP1",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "TSC2"
+        ]
+      }
+    },
+    "FOXO3": {
+      "AKT1": {
+        "flow": 4.664591270988126,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "ATG12": {
+        "flow": 4.664591270988126,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "ATM": {
+        "flow": 3.7882532383663152,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 4.099371122843112,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BNIP3",
+          "FOXO3",
+          "GADD45A"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.74275396883888,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BMAL1",
+          "CLOCK",
+          "FOXO3",
+          "KU70",
+          "MTOR",
+          "SIRT1"
+        ]
+      },
+      "BNIP3": {
+        "flow": 4.099371122843112,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BNIP3",
+          "FOXO3",
+          "GADD45A"
+        ]
+      },
+      "BRCA1": {
+        "flow": 3.5532313335979535,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RHEB"
+        ]
+      },
+      "CAT": {
+        "flow": 3.973956335003683,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "S6K1"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.7824850594460275,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "CAT",
+          "CDKN1B",
+          "FOXO3",
+          "SOD2"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.74275396883888,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BMAL1",
+          "CLOCK",
+          "FOXO3",
+          "KU70",
+          "MTOR",
+          "SIRT1"
+        ]
+      },
+      "EP300": {
+        "flow": 3.220459721566987,
+        "subgraph": [
+          "ATM",
+          "CAT",
+          "EP300",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.2593380295350225,
+        "subgraph": [
+          "BCL2L11",
+          "CAT",
+          "FOXO1",
+          "FOXO3",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "GADD45A": {
+        "flow": 4.099371122843112,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BNIP3",
+          "FOXO3",
+          "GADD45A"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.844589851945049,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.677168876618986,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CDKN1B",
+          "FOXO3",
+          "IRS1",
+          "PPARGC",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "KU70": {
+        "flow": 3.896194301795215,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "KU70",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "MLST8": {
+        "flow": 3.5532313335979535,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RHEB"
+        ]
+      },
+      "MTOR": {
+        "flow": 4.664591270988126,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MTOR"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.6660229720155257,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "IRS1",
+          "NCOR1",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.5846718856328685,
+        "subgraph": [
+          "CLOCK",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.6660229720155257,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "IRS1",
+          "NCOR1",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.973956335003683,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "S6K1"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.677168876618986,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CDKN1B",
+          "FOXO3",
+          "IRS1",
+          "PPARGC",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.2766399341495385,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BNIP3",
+          "FOXO3",
+          "PPARGC",
+          "PTEN",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "RHEB": {
+        "flow": 3.5532313335979535,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RHEB"
+        ]
+      },
+      "RICTOR": {
+        "flow": 3.973956335003683,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "S6K1"
+        ]
+      },
+      "RPTOR": {
+        "flow": 3.9353516954704726,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MTOR",
+          "RPTOR",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "S6K1": {
+        "flow": 3.973956335003683,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "S6K1"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.9353516954704726,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MTOR",
+          "RPTOR",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.844589851945049,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.844589851945049,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "HIF1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.472935799336826,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1",
+          "SIRT3",
+          "SREBF1"
+        ]
+      },
+      "TP53": {
+        "flow": 3.507449636175733,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "ATM",
+          "CAT",
+          "FOXO3",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.9353516954704726,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MTOR",
+          "RPTOR",
+          "SIRT1",
+          "TSC2"
+        ]
+      }
+    },
+    "MTOR": {
+      "AKT1": {
+        "flow": 4.395876287799826,
+        "subgraph": [
+          "AKT1",
+          "DEPTOR",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "AMPK": {
+        "flow": 4.284484465602117,
+        "subgraph": [
+          "AMPK",
+          "LKB1",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.698241414395964,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "ATG12",
+          "FOXO3",
+          "LKB1",
+          "MTOR",
+          "RHEB"
+        ]
+      },
+      "ATG13": {
+        "flow": 4.032094477022679,
+        "subgraph": [
+          "ATG13",
+          "DEPTOR",
+          "MTOR",
+          "RAGA",
+          "RHEB",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.3006104817456383,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "RPTOR",
+          "SIRT3",
+          "TSC2"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.235254035110772,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "S6K1",
+          "SIRT3",
+          "TSC2"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 4.437096519003664,
+        "subgraph": [
+          "DEPTOR",
+          "EIF4EBP1",
+          "MTOR",
+          "RICTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "EIF4E": {
+        "flow": 3.7879525953571984,
+        "subgraph": [
+          "EIF4E",
+          "EIF4EBP1",
+          "MLST8",
+          "MTOR",
+          "RHEB",
+          "RPTOR",
+          "S6K1",
+          "TSC2"
+        ]
+      },
+      "EIF4EBP1": {
+        "flow": 4.437096519003664,
+        "subgraph": [
+          "DEPTOR",
+          "EIF4EBP1",
+          "MTOR",
+          "RICTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "FOXO3": {
+        "flow": 4.002443348469365,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RHEB",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.235254035110772,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "S6K1",
+          "SIRT3",
+          "TSC2"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.783746097627197,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "IRS1",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "RPTOR",
+          "TSC2"
+        ]
+      },
+      "LKB1": {
+        "flow": 4.284484465602117,
+        "subgraph": [
+          "AMPK",
+          "LKB1",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "MLST8": {
+        "flow": 4.284484465602117,
+        "subgraph": [
+          "AMPK",
+          "LKB1",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.940039426537081,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "EIF4EBP1",
+          "MTOR",
+          "PI3K",
+          "RAGA",
+          "RICTOR"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 4.060031460576217,
+        "subgraph": [
+          "AMPK",
+          "EIF4EBP1",
+          "MTOR",
+          "PRKAA1",
+          "RHEB",
+          "RICTOR",
+          "ULK1"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.5633979370685642,
+        "subgraph": [
+          "AKT1",
+          "DEPTOR",
+          "MTOR",
+          "PI3K",
+          "PTEN",
+          "RHEB",
+          "RICTOR",
+          "RPTOR"
+        ]
+      },
+      "RAGA": {
+        "flow": 4.284484465602117,
+        "subgraph": [
+          "AMPK",
+          "LKB1",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "RHEB": {
+        "flow": 4.178700191923246,
+        "subgraph": [
+          "DEPTOR",
+          "MLST8",
+          "MTOR",
+          "RHEB",
+          "RICTOR"
+        ]
+      },
+      "RICTOR": {
+        "flow": 4.519193526625106,
+        "subgraph": [
+          "MTOR",
+          "RICTOR",
+          "TSC2"
+        ]
+      },
+      "RPTOR": {
+        "flow": 4.395876287799826,
+        "subgraph": [
+          "AKT1",
+          "DEPTOR",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "S6K1": {
+        "flow": 4.437096519003664,
+        "subgraph": [
+          "DEPTOR",
+          "EIF4EBP1",
+          "MTOR",
+          "RICTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.529201748916139,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MTOR",
+          "PRKAA1",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "SIRT1"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.3006104817456383,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "RPTOR",
+          "SIRT3",
+          "TSC2"
+        ]
+      },
+      "TSC1": {
+        "flow": 3.8096599951194094,
+        "subgraph": [
+          "AKT1",
+          "DEPTOR",
+          "MTOR",
+          "PRKAA1",
+          "RICTOR",
+          "TSC1",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "TSC2": {
+        "flow": 4.519193526625106,
+        "subgraph": [
+          "MTOR",
+          "RICTOR",
+          "TSC2"
+        ]
+      },
+      "ULK1": {
+        "flow": 4.437096519003664,
+        "subgraph": [
+          "DEPTOR",
+          "EIF4EBP1",
+          "MTOR",
+          "RICTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      }
+    },
+    "PGC1A": {
+      "AKT1": {
+        "flow": 3.3630807380082652,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "EP300",
+          "FOXO1",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.3618798525584292,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BMAL1",
+          "FOXO3",
+          "MTOR",
+          "PGC1A",
+          "RAGA",
+          "SIRT1"
+        ]
+      },
+      "ATM": {
+        "flow": 3.4798886194379945,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "PGC1A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.261874055551378,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "IRS1",
+          "PGC1A",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.5906513185855893,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO1",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.3771228042391312,
+        "subgraph": [
+          "BNIP3",
+          "EP300",
+          "FOXO1",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "BRCA1": {
+        "flow": 3.256442128322208,
+        "subgraph": [
+          "BMAL1",
+          "BRCA1",
+          "CLOCK",
+          "FOXO1",
+          "PGC1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CAT": {
+        "flow": 3.389878044900221,
+        "subgraph": [
+          "BMAL1",
+          "CAT",
+          "CLOCK",
+          "FOXO3",
+          "HIF1A",
+          "PGC1A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.0934471064306353,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "EP300",
+          "FOXO3",
+          "HIF1A",
+          "MTOR",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.5906513185855893,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO1",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "EP300": {
+        "flow": 3.4527359864079328,
+        "subgraph": [
+          "EP300",
+          "NFKB1",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.5906513185855893,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO1",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.7559212684306362,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.7559212684306362,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.5906513185855893,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO1",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.261874055551378,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "IRS1",
+          "PGC1A",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "KU70": {
+        "flow": 3.5224858598906366,
+        "subgraph": [
+          "FOXO1",
+          "KU70",
+          "NFKB1",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.3618798525584292,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BMAL1",
+          "FOXO3",
+          "MTOR",
+          "PGC1A",
+          "RAGA",
+          "SIRT1"
+        ]
+      },
+      "NCOR1": {
+        "flow": 4.034975572632203,
+        "subgraph": [
+          "NCOR1",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.5224858598906366,
+        "subgraph": [
+          "FOXO1",
+          "KU70",
+          "NFKB1",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.4798886194379945,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "PGC1A",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 3.091840538766713,
+        "subgraph": [
+          "AKT1",
+          "EP300",
+          "FOXO3",
+          "PGC1A",
+          "PRKAA1",
+          "RHEB",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "RAGA": {
+        "flow": 3.3618798525584292,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BMAL1",
+          "FOXO3",
+          "MTOR",
+          "PGC1A",
+          "RAGA",
+          "SIRT1"
+        ]
+      },
+      "RHEB": {
+        "flow": 3.091840538766713,
+        "subgraph": [
+          "AKT1",
+          "EP300",
+          "FOXO3",
+          "PGC1A",
+          "PRKAA1",
+          "RHEB",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "SIRT1": {
+        "flow": 4.034975572632203,
+        "subgraph": [
+          "NCOR1",
+          "PGC1A",
+          "SIRT1"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.338985325786284,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SOD2",
+          "SREBF1"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.4527359864079328,
+        "subgraph": [
+          "EP300",
+          "NFKB1",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "TP53": {
+        "flow": 3.387188733621335,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "PGC1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.131239369236253,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1",
+          "TP53",
+          "TSC2"
+        ]
+      }
+    },
+    "SIRT1": {
+      "AKT1": {
+        "flow": 3.6114430154796597,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.606244564264564,
+        "subgraph": [
+          "ATG12",
+          "BCL2L11",
+          "CAT",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "ATM": {
+        "flow": 3.5419129020135625,
+        "subgraph": [
+          "ATM",
+          "CAT",
+          "CLOCK",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.606244564264564,
+        "subgraph": [
+          "ATG12",
+          "BCL2L11",
+          "CAT",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.7601714383177467,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.6644085322103415,
+        "subgraph": [
+          "BNIP3",
+          "CAT",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "BRCA1": {
+        "flow": 3.797283632756355,
+        "subgraph": [
+          "BRCA1",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "CAT": {
+        "flow": 3.6644085322103415,
+        "subgraph": [
+          "BNIP3",
+          "CAT",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.377524866480961,
+        "subgraph": [
+          "ATG12",
+          "BCL2L11",
+          "CDKN1B",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.7601714383177467,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SREBF1"
+        ]
+      },
+      "EP300": {
+        "flow": 3.4903439574618407,
+        "subgraph": [
+          "ATM",
+          "EP300",
+          "FOXO3",
+          "KU70",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.6114430154796597,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.8215913832348742,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.8215913832348742,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.8215913832348742,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.5829653058576185,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "IRS1",
+          "SIRT1",
+          "SIRT3",
+          "SREBF1"
+        ]
+      },
+      "KU70": {
+        "flow": 3.6644085322103415,
+        "subgraph": [
+          "BNIP3",
+          "CAT",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.497414899486988,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1",
+          "ULK1"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.5608535623555198,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.6114430154796597,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CAT",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.8215913832348742,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.579895509410451,
+        "subgraph": [
+          "AKT1",
+          "CAT",
+          "FOXO3",
+          "PI3K",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.6644085322103415,
+        "subgraph": [
+          "BNIP3",
+          "CAT",
+          "FOXO3",
+          "KU70",
+          "PPARGC",
+          "SIRT1"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.157988838886315,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "EP300",
+          "FOXO3",
+          "NFKB1",
+          "PTEN",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "RICTOR": {
+        "flow": 3.492837950179962,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "FOXO3",
+          "MTOR",
+          "PPARGC",
+          "RICTOR",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.8215913832348742,
+        "subgraph": [
+          "FOXO3",
+          "GADD45A",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.492837950179962,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "FOXO3",
+          "MTOR",
+          "PPARGC",
+          "RICTOR",
+          "SIRT1",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.797283632756355,
+        "subgraph": [
+          "BRCA1",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "TP53": {
+        "flow": 3.797283632756355,
+        "subgraph": [
+          "BRCA1",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.157988838886315,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "EP300",
+          "FOXO3",
+          "NFKB1",
+          "PTEN",
+          "SIRT1",
+          "TSC2"
+        ]
+      },
+      "ULK1": {
+        "flow": 3.497414899486988,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "FOXO3",
+          "MTOR",
+          "PI3K",
+          "SIRT1",
+          "ULK1"
+        ]
+      }
+    },
+    "SIRT3": {
+      "AKT1": {
+        "flow": 3.4942242716343523,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "FOXO3",
+          "SIRT3"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.4441149297528653,
+        "subgraph": [
+          "ATG12",
+          "FOXO3",
+          "GADD45A",
+          "SIRT3"
+        ]
+      },
+      "ATM": {
+        "flow": 3.2366023380856808,
+        "subgraph": [
+          "ATG12",
+          "ATM",
+          "BMAL1",
+          "CLOCK",
+          "EP300",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.595784484714959,
+        "subgraph": [
+          "BCL2L11",
+          "FOXO3",
+          "SIRT3"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.2366023380856808,
+        "subgraph": [
+          "ATG12",
+          "ATM",
+          "BMAL1",
+          "CLOCK",
+          "EP300",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.731409268530186,
+        "subgraph": [
+          "BNIP3",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "BRCA1": {
+        "flow": 2.983366268396916,
+        "subgraph": [
+          "BNIP3",
+          "BRCA1",
+          "CDKN1B",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "CAT": {
+        "flow": 3.247151289759531,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "CAT",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.175788253779819,
+        "subgraph": [
+          "AKT1",
+          "CDKN1B",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.399307460372169,
+        "subgraph": [
+          "BNIP3",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "KU70",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 3.058294690203228,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BCL2L11",
+          "DEPTOR",
+          "FOXO3",
+          "MTOR",
+          "RPTOR",
+          "SIRT3"
+        ]
+      },
+      "EIF4EBP1": {
+        "flow": 3.0484802421547332,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PRKAA1",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "EP300": {
+        "flow": 3.2753635702362582,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BNIP3",
+          "EP300",
+          "FOXO3",
+          "PI3K",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.399307460372169,
+        "subgraph": [
+          "BNIP3",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "KU70",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.731409268530186,
+        "subgraph": [
+          "BNIP3",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.4441149297528653,
+        "subgraph": [
+          "ATG12",
+          "FOXO3",
+          "GADD45A",
+          "SIRT3"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.096886179013179,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "EP300",
+          "FOXO3",
+          "HIF1A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.2596096522716067,
+        "subgraph": [
+          "AKT1",
+          "FOXO1",
+          "FOXO3",
+          "IRS1",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "KU70": {
+        "flow": 3.399307460372169,
+        "subgraph": [
+          "BNIP3",
+          "CLOCK",
+          "FOXO1",
+          "FOXO3",
+          "KU70",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "MLST8": {
+        "flow": 3.0484802421547332,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PRKAA1",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.238143943837961,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MTOR",
+          "SIRT3",
+          "TSC2"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.0890310527822273,
+        "subgraph": [
+          "BCL2L11",
+          "BNIP3",
+          "CLOCK",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.176670539439871,
+        "subgraph": [
+          "FOXO3",
+          "NFKB1",
+          "PPARGC",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.731409268530186,
+        "subgraph": [
+          "BNIP3",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.2753635702362582,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BNIP3",
+          "EP300",
+          "FOXO3",
+          "PI3K",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.176670539439871,
+        "subgraph": [
+          "FOXO3",
+          "NFKB1",
+          "PPARGC",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 3.0484802421547332,
+        "subgraph": [
+          "AKT1",
+          "EIF4EBP1",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "PRKAA1",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "RHEB": {
+        "flow": 2.9674373929029922,
+        "subgraph": [
+          "AKT1",
+          "BCL2L11",
+          "BMAL1",
+          "FOXO3",
+          "MTOR",
+          "RHEB",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "RPTOR": {
+        "flow": 3.058294690203228,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "BCL2L11",
+          "DEPTOR",
+          "FOXO3",
+          "MTOR",
+          "RPTOR",
+          "SIRT3"
+        ]
+      },
+      "S6K1": {
+        "flow": 3.044424901375576,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "MTOR",
+          "S6K1",
+          "SIRT1",
+          "SIRT3",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.731409268530186,
+        "subgraph": [
+          "BNIP3",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.3145890032447394,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "GADD45A",
+          "SIRT3",
+          "SOD2"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.133476767046941,
+        "subgraph": [
+          "BCL2L11",
+          "CAT",
+          "FOXO3",
+          "GADD45A",
+          "PGC1A",
+          "SIRT1",
+          "SIRT3",
+          "SREBF1"
+        ]
+      },
+      "TP53": {
+        "flow": 3.1383299482984834,
+        "subgraph": [
+          "AKT1",
+          "EP300",
+          "FOXO1",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.238143943837961,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MTOR",
+          "SIRT3",
+          "TSC2"
+        ]
+      }
+    },
+    "TP53": {
+      "AKT1": {
+        "flow": 3.569766830704518,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.3646825859122638,
+        "subgraph": [
+          "ATG12",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "ATM": {
+        "flow": 3.569766830704518,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "BCL2L11": {
+        "flow": 3.2712070193093683,
+        "subgraph": [
+          "ATM",
+          "BCL2L11",
+          "BNIP3",
+          "BRCA1",
+          "FOXO3",
+          "GADD45A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BMAL1": {
+        "flow": 3.5448657254374525,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "HIF1A",
+          "KU70",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.3580617054931348,
+        "subgraph": [
+          "ATM",
+          "BNIP3",
+          "FOXO3",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "BRCA1": {
+        "flow": 3.569766830704518,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "CAT": {
+        "flow": 3.2162452142945868,
+        "subgraph": [
+          "BMAL1",
+          "CAT",
+          "CLOCK",
+          "FOXO3",
+          "HIF1A",
+          "PPARGC",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.238143943837961,
+        "subgraph": [
+          "AKT1",
+          "BMAL1",
+          "CDKN1B",
+          "FOXO1",
+          "FOXO3",
+          "IRS1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "CLOCK": {
+        "flow": 3.4159398713159628,
+        "subgraph": [
+          "ATM",
+          "CLOCK",
+          "FOXO3",
+          "KU70",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "EP300": {
+        "flow": 3.335648010396301,
+        "subgraph": [
+          "ATM",
+          "EP300",
+          "HIF1A",
+          "PPARGC",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "FOXO1": {
+        "flow": 3.5638221762414743,
+        "subgraph": [
+          "ATM",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "FOXO3": {
+        "flow": 3.569766830704518,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "GADD45A": {
+        "flow": 3.4441149297528653,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "GADD45A",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "HIF1A": {
+        "flow": 3.5448657254374525,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "HIF1A",
+          "KU70",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.284735130576495,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "IRS1",
+          "MTOR",
+          "NCOR1",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "KU70": {
+        "flow": 3.5448657254374525,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "HIF1A",
+          "KU70",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "MTOR": {
+        "flow": 3.372904039261262,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "FOXO3",
+          "MTOR",
+          "PPARGC",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "NCOR1": {
+        "flow": 3.4441149297528653,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "GADD45A",
+          "NCOR1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "NFKB1": {
+        "flow": 3.5638221762414743,
+        "subgraph": [
+          "ATM",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PGC1A": {
+        "flow": 3.4136362452132256,
+        "subgraph": [
+          "BMAL1",
+          "CLOCK",
+          "FOXO3",
+          "PGC1A",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "PI3K": {
+        "flow": 3.2644638712594105,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "GADD45A",
+          "NFKB1",
+          "PI3K",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "PPARGC": {
+        "flow": 3.516619941414067,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "PPARGC",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 3.2551501461418475,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "FOXO3",
+          "GADD45A",
+          "MTOR",
+          "PRKAA1",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.569766830704518,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "BRCA1",
+          "FOXO3",
+          "PTEN",
+          "TP53"
+        ]
+      },
+      "RHEB": {
+        "flow": 3.2728123337793678,
+        "subgraph": [
+          "AKT1",
+          "FOXO3",
+          "PGC1A",
+          "RHEB",
+          "SIRT1",
+          "SIRT3",
+          "TP53",
+          "TSC2"
+        ]
+      },
+      "SIRT1": {
+        "flow": 3.5638221762414743,
+        "subgraph": [
+          "ATM",
+          "FOXO1",
+          "FOXO3",
+          "NFKB1",
+          "SIRT1",
+          "TP53"
+        ]
+      },
+      "SIRT3": {
+        "flow": 3.430611025066656,
+        "subgraph": [
+          "ATM",
+          "BMAL1",
+          "FOXO3",
+          "PPARGC",
+          "SIRT1",
+          "SIRT3",
+          "TP53"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.372904039261262,
+        "subgraph": [
+          "AKT1",
+          "ATM",
+          "FOXO3",
+          "MTOR",
+          "PPARGC",
+          "SIRT1",
+          "SOD2",
+          "TP53"
+        ]
+      },
+      "SREBF1": {
+        "flow": 3.516619941414067,
+        "subgraph": [
+          "ATM",
+          "FOXO3",
+          "PPARGC",
+          "SIRT1",
+          "SREBF1",
+          "TP53"
+        ]
+      },
+      "TSC2": {
+        "flow": 3.2923692638559365,
+        "subgraph": [
+          "AKT1",
+          "CLOCK",
+          "FOXO3",
+          "SIRT1",
+          "SIRT3",
+          "SOD2",
+          "TP53",
+          "TSC2"
+        ]
+      }
+    },
+    "ULK1": {
+      "AKT1": {
+        "flow": 4.484678859203884,
+        "subgraph": [
+          "AKT1",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "AMPK": {
+        "flow": 4.629737708192122,
+        "subgraph": [
+          "AMPK",
+          "MLST8",
+          "MTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "ATG12": {
+        "flow": 3.9569615412812187,
+        "subgraph": [
+          "AKT1",
+          "ATG12",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "ATG13": {
+        "flow": 4.309037312443245,
+        "subgraph": [
+          "AKT1",
+          "ATG13",
+          "MLST8",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "BNIP3": {
+        "flow": 3.366685968756287,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "FOXO3",
+          "MTOR",
+          "PRKAA1",
+          "RAGA",
+          "SOD2",
+          "ULK1"
+        ]
+      },
+      "CDKN1B": {
+        "flow": 3.453147050754898,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "CDKN1B",
+          "DEPTOR",
+          "FOXO3",
+          "MTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "DEPTOR": {
+        "flow": 4.205649789051043,
+        "subgraph": [
+          "AMPK",
+          "DEPTOR",
+          "EIF4EBP1",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "EIF4E": {
+        "flow": 4.368955822827233,
+        "subgraph": [
+          "EIF4E",
+          "EIF4EBP1",
+          "MLST8",
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "ULK1"
+        ]
+      },
+      "EIF4EBP1": {
+        "flow": 4.368955822827233,
+        "subgraph": [
+          "EIF4E",
+          "EIF4EBP1",
+          "MLST8",
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "ULK1"
+        ]
+      },
+      "FOXO3": {
+        "flow": 4.048447929327734,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "FOXO3",
+          "MLST8",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "IGF1R": {
+        "flow": 3.9945891246372542,
+        "subgraph": [
+          "AKT1",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "IRS1": {
+        "flow": 3.9945891246372542,
+        "subgraph": [
+          "AKT1",
+          "IGF1R",
+          "IRS1",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "LKB1": {
+        "flow": 4.080382447949657,
+        "subgraph": [
+          "AMPK",
+          "LKB1",
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "MLST8": {
+        "flow": 4.629737708192122,
+        "subgraph": [
+          "AMPK",
+          "MLST8",
+          "MTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "MTOR": {
+        "flow": 4.65294436001547,
+        "subgraph": [
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "PI3K": {
+        "flow": 4.2906095302717775,
+        "subgraph": [
+          "AKT1",
+          "ATG13",
+          "EIF4EBP1",
+          "MTOR",
+          "PI3K",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "PRKAA1": {
+        "flow": 4.3887649147607055,
+        "subgraph": [
+          "MTOR",
+          "PRKAA1",
+          "RHEB",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "PTEN": {
+        "flow": 3.833620989633176,
+        "subgraph": [
+          "AKT1",
+          "MTOR",
+          "PTEN",
+          "RAGA",
+          "TSC1",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "RAGA": {
+        "flow": 4.311089723127215,
+        "subgraph": [
+          "AKT1",
+          "AMPK",
+          "MLST8",
+          "MTOR",
+          "RAGA",
+          "RICTOR",
+          "ULK1"
+        ]
+      },
+      "RHEB": {
+        "flow": 4.65294436001547,
+        "subgraph": [
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "RICTOR": {
+        "flow": 4.65294436001547,
+        "subgraph": [
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "RPTOR": {
+        "flow": 4.65294436001547,
+        "subgraph": [
+          "MTOR",
+          "RHEB",
+          "RICTOR",
+          "RPTOR",
+          "ULK1"
+        ]
+      },
+      "S6K1": {
+        "flow": 4.484678859203884,
+        "subgraph": [
+          "AKT1",
+          "MTOR",
+          "RICTOR",
+          "RPTOR",
+          "S6K1",
+          "ULK1"
+        ]
+      },
+      "SOD2": {
+        "flow": 3.366685968756287,
+        "subgraph": [
+          "AKT1",
+          "BNIP3",
+          "FOXO3",
+          "MTOR",
+          "PRKAA1",
+          "RAGA",
+          "SOD2",
+          "ULK1"
+        ]
+      },
+      "TSC1": {
+        "flow": 3.9995854818657524,
+        "subgraph": [
+          "AKT1",
+          "ATG13",
+          "MTOR",
+          "PI3K",
+          "S6K1",
+          "TSC1",
+          "TSC2",
+          "ULK1"
+        ]
+      },
+      "TSC2": {
+        "flow": 4.3887649147607055,
+        "subgraph": [
+          "MTOR",
+          "PRKAA1",
+          "RHEB",
+          "TSC2",
+          "ULK1"
+        ]
+      }
+    }
+  },
+  "model": "gflownet",
+  "n_params": 11395,
+  "recall_at_k": {
+    "10": 0.25,
+    "25": 0.5,
+    "50": 0.6333333333333334,
+    "100": 0.6333333333333334
+  },
+  "scores": {
+    "AKT1__AMPK": 0.0447077928718024,
+    "AKT1__ATG12": 0.011986861881577588,
+    "AKT1__ATM": 0.004882322707741784,
+    "AKT1__BCL2L11": 0.024419343923417474,
+    "AKT1__BMAL1": 0.007680091911398999,
+    "AKT1__BNIP3": 0.016272112031911933,
+    "AKT1__CAT": 0.02423439209295863,
+    "AKT1__CDKN1B": 0.01671193919257112,
+    "AKT1__CLOCK": 0.0024711019132758,
+    "AKT1__DEPTOR": 0.029630447290830204,
+    "AKT1__EIF4E": 0.002480533586040893,
+    "AKT1__EIF4EBP1": 0.032573767450750093,
+    "AKT1__FOXO3": 0.12974398485556152,
+    "AKT1__GADD45A": 0.026909435083608373,
+    "AKT1__HIF1A": 0.012306457591019624,
+    "AKT1__IGF1R": 0.007505384014453243,
+    "AKT1__IRS1": 0.051992322872820504,
+    "AKT1__KU70": 0.009598045137759149,
+    "AKT1__LKB1": 0.004815838456481972,
+    "AKT1__MLST8": 0.012647501570584063,
+    "AKT1__MTOR": 0.1266576523396934,
+    "AKT1__NCOR1": 0.0024106641049773266,
+    "AKT1__NFKB1": 0.0048627487719139365,
+    "AKT1__PI3K": 0.020214654872868144,
+    "AKT1__PPARGC": 0.004951509128998502,
+    "AKT1__PRKAA1": 0.02477601807463321,
+    "AKT1__PTEN": 0.03596932828844379,
+    "AKT1__RAGA": 0.02004623141147799,
+    "AKT1__RHEB": 0.03842252818634988,
+    "AKT1__RICTOR": 0.019933808582718388,
+    "AKT1__RPTOR": 0.017235222956545216,
+    "AKT1__S6K1": 0.028795116181782446,
+    "AKT1__SIRT1": 0.05574854528274126,
+    "AKT1__SIRT3": 0.023939309869175477,
+    "AKT1__SOD2": 0.019684414788889302,
+    "AKT1__SREBF1": 0.007115121299421885,
+    "AKT1__TSC2": 0.06325817473730272,
+    "AKT1__ULK1": 0.012409274685501495,
+    "BRCA1__AKT1": 0.04257894054005604,
+    "BRCA1__ATG12": 0.012415412507955786,
+    "BRCA1__ATM": 0.07299663935668496,
+    "BRCA1__BCL2L11": 0.01485777055012672,
+    "BRCA1__BMAL1": 0.029520626989116897,
+    "BRCA1__BNIP3": 0.002379114235287099,
+    "BRCA1__CAT": 0.0250217538630473,
+    "BRCA1__CDKN1B": 0.01709480959115148,
+    "BRCA1__CLOCK": 0.038953036841006324,
+    "BRCA1__DEPTOR": 0.0024750288320602317,
+    "BRCA1__EP300": 0.012041956304695232,
+    "BRCA1__FOXO1": 0.029089727510893018,
+    "BRCA1__FOXO3": 0.12146089982996455,
+    "BRCA1__GADD45A": 0.02211096764554065,
+    "BRCA1__HIF1A": 0.04158315990426259,
+    "BRCA1__IRS1": 0.0027289548111076407,
+    "BRCA1__KU70": 0.012581905362222331,
+    "BRCA1__MTOR": 0.007509488868514062,
+    "BRCA1__NCOR1": 0.04437059389779753,
+    "BRCA1__NFKB1": 0.039704688020767424,
+    "BRCA1__PGC1A": 0.02210662017120674,
+    "BRCA1__PPARGC": 0.04366123802755138,
+    "BRCA1__PTEN": 0.0025118359638181924,
+    "BRCA1__RHEB": 0.004959905250822137,
+    "BRCA1__SIRT1": 0.14354077903214185,
+    "BRCA1__SIRT3": 0.01984693219545307,
+    "BRCA1__SOD2": 0.012360202193106306,
+    "BRCA1__SREBF1": 0.04048838180166225,
+    "BRCA1__TP53": 0.11174200947178534,
+    "BRCA1__TSC2": 0.007306620430194975,
+    "CDKN1B__AKT1": 0.09342515220805053,
+    "CDKN1B__ATG12": 0.03603342268109495,
+    "CDKN1B__ATM": 0.03519998512695911,
+    "CDKN1B__BCL2L11": 0.05571116925510757,
+    "CDKN1B__BMAL1": 0.0238130086015916,
+    "CDKN1B__BNIP3": 0.023583044341713443,
+    "CDKN1B__BRCA1": 0.004905597715234778,
+    "CDKN1B__CAT": 0.026769477941203868,
+    "CDKN1B__CLOCK": 0.002371220576337159,
+    "CDKN1B__DEPTOR": 0.0025313732856809663,
+    "CDKN1B__EIF4EBP1": 0.0027569336735548265,
+    "CDKN1B__EP300": 0.011703600339547666,
+    "CDKN1B__FOXO1": 0.007021775740246012,
+    "CDKN1B__FOXO3": 0.15523646119014683,
+    "CDKN1B__GADD45A": 0.050572335181973016,
+    "CDKN1B__HIF1A": 0.023559624670785637,
+    "CDKN1B__IGF1R": 0.0024999280712011246,
+    "CDKN1B__IRS1": 0.0251915733645352,
+    "CDKN1B__KU70": 0.01911455011893421,
+    "CDKN1B__MLST8": 0.004928332188833026,
+    "CDKN1B__MTOR": 0.025353247914338385,
+    "CDKN1B__NCOR1": 0.016394751781809394,
+    "CDKN1B__NFKB1": 0.026058809365727527,
+    "CDKN1B__PGC1A": 0.009643636128950512,
+    "CDKN1B__PI3K": 0.0148257156393453,
+    "CDKN1B__PPARGC": 0.031219562018115304,
+    "CDKN1B__PTEN": 0.022482818249817217,
+    "CDKN1B__RHEB": 0.007801616607796283,
+    "CDKN1B__RPTOR": 0.0023779022360712466,
+    "CDKN1B__S6K1": 0.005226627229834396,
+    "CDKN1B__SIRT1": 0.10500739365712539,
+    "CDKN1B__SIRT3": 0.03344352232221126,
+    "CDKN1B__SOD2": 0.03367694443597054,
+    "CDKN1B__SREBF1": 0.014189116611026733,
+    "CDKN1B__TP53": 0.007473939412864549,
+    "CDKN1B__TSC1": 0.0026041212364395607,
+    "CDKN1B__TSC2": 0.035291708879824996,
+    "FOXO3__AKT1": 0.10401634700743742,
+    "FOXO3__ATG12": 0.039571745445518614,
+    "FOXO3__ATM": 0.06930476285233458,
+    "FOXO3__BCL2L11": 0.046361597820169326,
+    "FOXO3__BMAL1": 0.028027671252317185,
+    "FOXO3__BNIP3": 0.05500317054989478,
+    "FOXO3__BRCA1": 0.020102263900065982,
+    "FOXO3__CAT": 0.04113532567357627,
+    "FOXO3__CDKN1B": 0.048408065568518066,
+    "FOXO3__CLOCK": 0.005571938620234859,
+    "FOXO3__EP300": 0.002448909651751575,
+    "FOXO3__FOXO1": 0.002478473587294407,
+    "FOXO3__GADD45A": 0.03973150144675099,
+    "FOXO3__HIF1A": 0.031155862296252685,
+    "FOXO3__IRS1": 0.016126789884951975,
+    "FOXO3__KU70": 0.028775870116890787,
+    "FOXO3__MLST8": 0.0027019566335455417,
+    "FOXO3__MTOR": 0.028654738753773557,
+    "FOXO3__NCOR1": 0.02912725990437476,
+    "FOXO3__NFKB1": 0.017477107210809573,
+    "FOXO3__PGC1A": 0.010291330348886685,
+    "FOXO3__PI3K": 0.021998435606399892,
+    "FOXO3__PPARGC": 0.03554893906247602,
+    "FOXO3__PTEN": 0.002491630342809907,
+    "FOXO3__RHEB": 0.0052648044335024775,
+    "FOXO3__RICTOR": 0.0030218853411694215,
+    "FOXO3__RPTOR": 0.002992529509229605,
+    "FOXO3__S6K1": 0.0030218853411694215,
+    "FOXO3__SIRT1": 0.126824959733736,
+    "FOXO3__SIRT3": 0.04366241660895821,
+    "FOXO3__SOD2": 0.04140168950143769,
+    "FOXO3__SREBF1": 0.007756499794582615,
+    "FOXO3__TP53": 0.012957281525025038,
+    "FOXO3__TSC2": 0.026584354674153682,
+    "MTOR__AKT1": 0.08008840844359616,
+    "MTOR__AMPK": 0.05042164621732154,
+    "MTOR__ATG12": 0.0024784149181427398,
+    "MTOR__ATG13": 0.018243962956972233,
+    "MTOR__BCL2L11": 0.0022119384162141765,
+    "MTOR__CDKN1B": 0.002168139114279446,
+    "MTOR__DEPTOR": 0.0729321948537397,
+    "MTOR__EIF4E": 0.0025385357983949124,
+    "MTOR__EIF4EBP1": 0.03808606985215217,
+    "MTOR__FOXO3": 0.01934256516407192,
+    "MTOR__GADD45A": 0.002168139114279446,
+    "MTOR__IRS1": 0.007193826261086903,
+    "MTOR__LKB1": 0.020465760406498733,
+    "MTOR__MLST8": 0.06174545193395948,
+    "MTOR__PI3K": 0.01015347573309402,
+    "MTOR__PRKAA1": 0.07965729192070334,
+    "MTOR__PTEN": 0.00923275794037796,
+    "MTOR__RAGA": 0.06593842592071904,
+    "MTOR__RHEB": 0.08799102874957909,
+    "MTOR__RICTOR": 0.07570395398830965,
+    "MTOR__RPTOR": 0.07903989093364559,
+    "MTOR__S6K1": 0.06646580073542739,
+    "MTOR__SIRT1": 0.004638877380618285,
+    "MTOR__SIRT3": 0.004380077530493623,
+    "MTOR__TSC1": 0.004967429957259036,
+    "MTOR__TSC2": 0.07824423498691163,
+    "MTOR__ULK1": 0.0535017007721517,
+    "PGC1A__AKT1": 0.032706658609826196,
+    "PGC1A__ATG12": 0.012735027194666612,
+    "PGC1A__ATM": 0.02018814049284002,
+    "PGC1A__BCL2L11": 0.012400861630003288,
+    "PGC1A__BMAL1": 0.05652679982534071,
+    "PGC1A__BNIP3": 0.012794370166109202,
+    "PGC1A__BRCA1": 0.002554452813441815,
+    "PGC1A__CAT": 0.010146534143693257,
+    "PGC1A__CDKN1B": 0.002426594532581636,
+    "PGC1A__CLOCK": 0.04730125982618682,
+    "PGC1A__EP300": 0.062367684980085304,
+    "PGC1A__FOXO1": 0.0528537905983217,
+    "PGC1A__FOXO3": 0.09600882179432685,
+    "PGC1A__GADD45A": 0.012793673997636288,
+    "PGC1A__HIF1A": 0.05277155364757808,
+    "PGC1A__IRS1": 0.0025587137833120556,
+    "PGC1A__KU70": 0.038506647786715545,
+    "PGC1A__MTOR": 0.005063755922041317,
+    "PGC1A__NCOR1": 0.05766085622844319,
+    "PGC1A__NFKB1": 0.04488056915894125,
+    "PGC1A__PPARGC": 0.07277931217712329,
+    "PGC1A__PRKAA1": 0.0024253342917643964,
+    "PGC1A__RAGA": 0.0026371613894596805,
+    "PGC1A__RHEB": 0.0024253342917643964,
+    "PGC1A__SIRT1": 0.16253171837605285,
+    "PGC1A__SOD2": 0.01530153694481424,
+    "PGC1A__SREBF1": 0.047653180516409065,
+    "PGC1A__TP53": 0.05411808064924128,
+    "PGC1A__TSC2": 0.0048815742312797285,
+    "SIRT1__AKT1": 0.05562869562947475,
+    "SIRT1__ATG12": 0.017124485929234316,
+    "SIRT1__ATM": 0.051789605287475594,
+    "SIRT1__BCL2L11": 0.03723751764920263,
+    "SIRT1__BMAL1": 0.043083852035967554,
+    "SIRT1__BNIP3": 0.009960143142404624,
+    "SIRT1__BRCA1": 0.012629609810393998,
+    "SIRT1__CAT": 0.03357515363244512,
+    "SIRT1__CDKN1B": 0.007131445409386303,
+    "SIRT1__CLOCK": 0.03330413705861592,
+    "SIRT1__EP300": 0.029732677273805568,
+    "SIRT1__FOXO1": 0.02759411594989686,
+    "SIRT1__FOXO3": 0.1415973301422036,
+    "SIRT1__GADD45A": 0.02806621063790223,
+    "SIRT1__HIF1A": 0.05813537319467395,
+    "SIRT1__IRS1": 0.00532542182387449,
+    "SIRT1__KU70": 0.04779188477963822,
+    "SIRT1__MTOR": 0.005194865412059411,
+    "SIRT1__NCOR1": 0.05414638556405086,
+    "SIRT1__NFKB1": 0.055747135293434134,
+    "SIRT1__PGC1A": 0.04089430330324788,
+    "SIRT1__PI3K": 0.010265682356546284,
+    "SIRT1__PPARGC": 0.048072866808529215,
+    "SIRT1__PTEN": 0.0023468860631531813,
+    "SIRT1__RICTOR": 0.0025957320067732433,
+    "SIRT1__SIRT3": 0.0127185157685941,
+    "SIRT1__SOD2": 0.015146948766553989,
+    "SIRT1__SREBF1": 0.050233044129003916,
+    "SIRT1__TP53": 0.05798395567301871,
+    "SIRT1__TSC2": 0.0023468860631531813,
+    "SIRT1__ULK1": 0.002599133405286167,
+    "SIRT3__AKT1": 0.09028820001442296,
+    "SIRT3__ATG12": 0.03391257756330164,
+    "SIRT3__ATM": 0.04771083916510802,
+    "SIRT3__BCL2L11": 0.05897506132404471,
+    "SIRT3__BMAL1": 0.020479115001591743,
+    "SIRT3__BNIP3": 0.06534736165156374,
+    "SIRT3__BRCA1": 0.004986631790738987,
+    "SIRT3__CAT": 0.03332896805853991,
+    "SIRT3__CDKN1B": 0.03304392639792111,
+    "SIRT3__CLOCK": 0.023134340075116926,
+    "SIRT3__DEPTOR": 0.0025663026517701395,
+    "SIRT3__EIF4EBP1": 0.002558067067366454,
+    "SIRT3__EP300": 0.018483661105848412,
+    "SIRT3__FOXO1": 0.01592446990979416,
+    "SIRT3__FOXO3": 0.1660911437069042,
+    "SIRT3__GADD45A": 0.051213360399528965,
+    "SIRT3__HIF1A": 0.010011013852658724,
+    "SIRT3__IRS1": 0.012911042077194458,
+    "SIRT3__KU70": 0.015325240246797723,
+    "SIRT3__MLST8": 0.002558067067366454,
+    "SIRT3__MTOR": 0.02785762180223821,
+    "SIRT3__NCOR1": 0.01501881439206739,
+    "SIRT3__NFKB1": 0.01267233088069202,
+    "SIRT3__PGC1A": 0.016538990777740462,
+    "SIRT3__PI3K": 0.005356434851097698,
+    "SIRT3__PPARGC": 0.015216427541101873,
+    "SIRT3__PRKAA1": 0.002558067067366454,
+    "SIRT3__RHEB": 0.0024900616918190994,
+    "SIRT3__RPTOR": 0.0025663026517701395,
+    "SIRT3__S6K1": 0.0025546641147900654,
+    "SIRT3__SIRT1": 0.11346080902031007,
+    "SIRT3__SOD2": 0.0339100702943194,
+    "SIRT3__SREBF1": 0.00781728454998656,
+    "SIRT3__TP53": 0.022869405149107663,
+    "SIRT3__TSC2": 0.010263326088013657,
+    "TP53__AKT1": 0.03752653702401311,
+    "TP53__ATG12": 0.01690858657428199,
+    "TP53__ATM": 0.07377406170958659,
+    "TP53__BCL2L11": 0.01209890829116888,
+    "TP53__BMAL1": 0.04414153659795979,
+    "TP53__BNIP3": 0.007517549276160851,
+    "TP53__BRCA1": 0.03735413670171629,
+    "TP53__CAT": 0.007233520104207349,
+    "TP53__CDKN1B": 0.004897228956694123,
+    "TP53__CLOCK": 0.04150769219735322,
+    "TP53__EP300": 0.02396228967770987,
+    "TP53__FOXO1": 0.031870432586418425,
+    "TP53__FOXO3": 0.12611347632751918,
+    "TP53__GADD45A": 0.036439584182136296,
+    "TP53__HIF1A": 0.03166241276370974,
+    "TP53__IRS1": 0.007451315996287142,
+    "TP53__KU70": 0.03399411998789357,
+    "TP53__MTOR": 0.0100486802237637,
+    "TP53__NCOR1": 0.04368774029688741,
+    "TP53__NFKB1": 0.0443678904739953,
+    "TP53__PGC1A": 0.01729140535421268,
+    "TP53__PI3K": 0.0024805656534224005,
+    "TP53__PPARGC": 0.046622129311548965,
+    "TP53__PRKAA1": 0.002473488440274034,
+    "TP53__PTEN": 0.007632431231461388,
+    "TP53__RHEB": 0.002486909393222437,
+    "TP53__SIRT1": 0.1478795565786105,
+    "TP53__SIRT3": 0.031999952537553056,
+    "TP53__SOD2": 0.027007138175010666,
+    "TP53__SREBF1": 0.03412474492341977,
+    "TP53__TSC2": 0.007443978451801348,
+    "ULK1__AKT1": 0.08170883109614595,
+    "ULK1__AMPK": 0.05077641294810543,
+    "ULK1__ATG12": 0.0072018730480258725,
+    "ULK1__ATG13": 0.05995962575970653,
+    "ULK1__BNIP3": 0.002102226219941201,
+    "ULK1__CDKN1B": 0.0021562142530600465,
+    "ULK1__DEPTOR": 0.03652317811745439,
+    "ULK1__EIF4E": 0.01000514175484245,
+    "ULK1__EIF4EBP1": 0.052500096310807924,
+    "ULK1__FOXO3": 0.013988245578273148,
+    "ULK1__IGF1R": 0.0048704879494909014,
+    "ULK1__IRS1": 0.007172744427261336,
+    "ULK1__LKB1": 0.002547872610951135,
+    "ULK1__MLST8": 0.04148561604695326,
+    "ULK1__MTOR": 0.16075078007884006,
+    "ULK1__PI3K": 0.005176563981516649,
+    "ULK1__PRKAA1": 0.0561786030490597,
+    "ULK1__PTEN": 0.007019376530606283,
+    "ULK1__RAGA": 0.04410749892225893,
+    "ULK1__RHEB": 0.056096249244720335,
+    "ULK1__RICTOR": 0.06648315838595949,
+    "ULK1__RPTOR": 0.06991956185894534,
+    "ULK1__S6K1": 0.07473619748360846,
+    "ULK1__SOD2": 0.002102226219941201,
+    "ULK1__TSC1": 0.007382396785718996,
+    "ULK1__TSC2": 0.07704882133780502
+  },
+  "version": "longevity@2024-06"
+}

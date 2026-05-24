@@ -1,0 +1,753 @@
+{
+  "domain": "longevity",
+  "description": "Seed extracted from src/data/networks.ts longevity subnetworks (sirt1+foxo3+mtor), deduplicated + lex-sorted. Edge scores l3/af3/esm are hand-curated mock values carried over from the prior in-memory synthesis.",
+  "symbols": [
+    "AKT1",
+    "AMPK",
+    "ATG12",
+    "ATG13",
+    "ATM",
+    "BCL2L11",
+    "BMAL1",
+    "BNIP3",
+    "BRCA1",
+    "CAT",
+    "CDKN1B",
+    "CLOCK",
+    "DEPTOR",
+    "EIF4E",
+    "EIF4EBP1",
+    "EP300",
+    "FOXO1",
+    "FOXO3",
+    "GADD45A",
+    "HDAC1",
+    "HIF1A",
+    "IGF1R",
+    "IRS1",
+    "KAT2B",
+    "KU70",
+    "LKB1",
+    "MLST8",
+    "MTOR",
+    "MYC",
+    "NCOR1",
+    "NFKB1",
+    "PGC1A",
+    "PI3K",
+    "PPARGC",
+    "PRKAA1",
+    "PTEN",
+    "RAGA",
+    "RHEB",
+    "RICTOR",
+    "RPTOR",
+    "S6K1",
+    "SIRT1",
+    "SIRT3",
+    "SOD2",
+    "SREBF1",
+    "TP53",
+    "TSC1",
+    "TSC2",
+    "ULK1"
+  ],
+  "uniprot": {
+    "AKT1": "P31749",
+    "ATG12": "O94817",
+    "ATG13": "O75143",
+    "ATM": "Q13315",
+    "BCL2L11": "O43521",
+    "BNIP3": "Q12983",
+    "BRCA1": "P38398",
+    "CAT": "P04040",
+    "CDKN1B": "P46527",
+    "CLOCK": "O15516",
+    "DEPTOR": "Q8TB45",
+    "EIF4E": "P06730",
+    "EIF4EBP1": "Q13541",
+    "EP300": "Q09472",
+    "FOXO1": "Q12778",
+    "FOXO3": "O43524",
+    "GADD45A": "P24522",
+    "HDAC1": "Q13547",
+    "HIF1A": "Q16665",
+    "IGF1R": "P08069",
+    "IRS1": "P35568",
+    "KAT2B": "Q92831",
+    "LKB1": "Q15831",
+    "MLST8": "Q9BVC4",
+    "MTOR": "P42345",
+    "MYC": "P01106",
+    "NCOR1": "O75376",
+    "NFKB1": "P19838",
+    "PGC1A": "Q9UBK2",
+    "PRKAA1": "Q13131",
+    "PTEN": "P60484",
+    "RHEB": "Q15382",
+    "RICTOR": "Q6R327",
+    "RPTOR": "Q8N122",
+    "SIRT1": "Q96EB6",
+    "SIRT3": "Q9NTG7",
+    "SOD2": "P04179",
+    "SREBF1": "P36956",
+    "TP53": "P04637",
+    "TSC1": "Q92574",
+    "TSC2": "P49815",
+    "ULK1": "O75385"
+  },
+  "attributes": {
+    "AKT1": [
+      "kinase",
+      "signaling"
+    ],
+    "ATG12": [
+      "autophagy"
+    ],
+    "ATG13": [
+      "autophagy"
+    ],
+    "ATM": [
+      "kinase",
+      "ddr"
+    ],
+    "BCL2L11": [
+      "apoptosis"
+    ],
+    "BNIP3": [
+      "autophagy",
+      "apoptosis"
+    ],
+    "BRCA1": [
+      "ddr",
+      "tumor-suppressor",
+      "cgc-tier1"
+    ],
+    "CAT": [
+      "metabolic"
+    ],
+    "CDKN1B": [
+      "senescence"
+    ],
+    "CLOCK": [
+      "transcription-factor"
+    ],
+    "EP300": [
+      "acetyltransferase",
+      "coactivator"
+    ],
+    "FOXO1": [
+      "transcription-factor"
+    ],
+    "FOXO3": [
+      "transcription-factor",
+      "longevity-associated"
+    ],
+    "HDAC1": [
+      "deacetylase",
+      "corepressor"
+    ],
+    "KAT2B": [
+      "acetyltransferase"
+    ],
+    "MTOR": [
+      "kinase",
+      "signaling",
+      "longevity-associated"
+    ],
+    "MYC": [
+      "transcription-factor",
+      "oncogene",
+      "cgc-tier1"
+    ],
+    "NCOR1": [
+      "corepressor"
+    ],
+    "PGC1A": [
+      "coactivator",
+      "metabolic"
+    ],
+    "PRKAA1": [
+      "kinase",
+      "metabolic",
+      "signaling"
+    ],
+    "PTEN": [
+      "phosphatase",
+      "tumor-suppressor"
+    ],
+    "RHEB": [
+      "signaling"
+    ],
+    "RICTOR": [
+      "scaffold",
+      "signaling"
+    ],
+    "RPTOR": [
+      "scaffold",
+      "signaling"
+    ],
+    "SIRT1": [
+      "deacetylase",
+      "longevity-associated",
+      "metabolic"
+    ],
+    "SIRT3": [
+      "deacetylase",
+      "metabolic"
+    ],
+    "SOD2": [
+      "metabolic"
+    ],
+    "TP53": [
+      "transcription-factor",
+      "tumor-suppressor",
+      "ddr",
+      "cgc-tier1"
+    ],
+    "TSC1": [
+      "scaffold",
+      "signaling",
+      "tumor-suppressor"
+    ],
+    "TSC2": [
+      "scaffold",
+      "signaling",
+      "tumor-suppressor"
+    ],
+    "ULK1": [
+      "kinase",
+      "autophagy"
+    ]
+  },
+  "edges": [
+    {
+      "a": "AKT1",
+      "b": "FOXO3",
+      "l3": 0.97,
+      "af3": 0.88,
+      "esm": 0.79,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "IRS1",
+      "l3": 0.88,
+      "af3": 0.71,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "MTOR",
+      "l3": 0.91,
+      "af3": 0.77,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "PI3K",
+      "l3": 0.96,
+      "af3": 0.91,
+      "esm": 0.85,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "PTEN",
+      "l3": 0.91,
+      "af3": 0.74,
+      "esm": 0.68,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "TSC2",
+      "l3": 0.84,
+      "af3": 0.64,
+      "esm": 0.59,
+      "experimental": true
+    },
+    {
+      "a": "AMPK",
+      "b": "FOXO3",
+      "l3": 0.71,
+      "af3": 0.42,
+      "esm": 0.48,
+      "experimental": false
+    },
+    {
+      "a": "AMPK",
+      "b": "LKB1",
+      "l3": 0.95,
+      "af3": 0.82,
+      "esm": 0.77,
+      "experimental": true
+    },
+    {
+      "a": "AMPK",
+      "b": "MTOR",
+      "l3": 0.93,
+      "af3": 0.58,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "ATG12",
+      "b": "FOXO3",
+      "l3": 0.79,
+      "af3": 0.25,
+      "esm": 0.51,
+      "experimental": false
+    },
+    {
+      "a": "ATG13",
+      "b": "ULK1",
+      "l3": 0.92,
+      "af3": 0.79,
+      "esm": 0.69,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "BRCA1",
+      "l3": 0.86,
+      "af3": 0.74,
+      "esm": 0.68,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "FOXO3",
+      "l3": 0.78,
+      "af3": 0.61,
+      "esm": 0.55,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "TP53",
+      "l3": 0.91,
+      "af3": 0.79,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "BCL2L11",
+      "b": "FOXO3",
+      "l3": 0.89,
+      "af3": 0.71,
+      "esm": 0.62,
+      "experimental": true
+    },
+    {
+      "a": "BMAL1",
+      "b": "CLOCK",
+      "l3": 0.98,
+      "af3": 0.91,
+      "esm": 0.86,
+      "experimental": true
+    },
+    {
+      "a": "BMAL1",
+      "b": "SIRT1",
+      "l3": 0.84,
+      "af3": 0.33,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "BNIP3",
+      "b": "FOXO3",
+      "l3": 0.84,
+      "af3": 0.28,
+      "esm": 0.58,
+      "experimental": false
+    },
+    {
+      "a": "BRCA1",
+      "b": "TP53",
+      "l3": 0.88,
+      "af3": 0.72,
+      "esm": 0.65,
+      "experimental": true
+    },
+    {
+      "a": "CAT",
+      "b": "FOXO3",
+      "l3": 0.88,
+      "af3": 0.31,
+      "esm": 0.61,
+      "experimental": true
+    },
+    {
+      "a": "CDKN1B",
+      "b": "FOXO3",
+      "l3": 0.83,
+      "af3": 0.58,
+      "esm": 0.49,
+      "experimental": true
+    },
+    {
+      "a": "CLOCK",
+      "b": "SIRT1",
+      "l3": 0.81,
+      "af3": 0.29,
+      "esm": 0.63,
+      "experimental": false
+    },
+    {
+      "a": "DEPTOR",
+      "b": "MTOR",
+      "l3": 0.85,
+      "af3": 0.71,
+      "esm": 0.61,
+      "experimental": true
+    },
+    {
+      "a": "EIF4E",
+      "b": "EIF4EBP1",
+      "l3": 0.94,
+      "af3": 0.83,
+      "esm": 0.76,
+      "experimental": true
+    },
+    {
+      "a": "EIF4EBP1",
+      "b": "MTOR",
+      "l3": 0.92,
+      "af3": 0.81,
+      "esm": 0.73,
+      "experimental": true
+    },
+    {
+      "a": "EIF4EBP1",
+      "b": "S6K1",
+      "l3": 0.79,
+      "af3": 0.61,
+      "esm": 0.55,
+      "experimental": false
+    },
+    {
+      "a": "EP300",
+      "b": "FOXO3",
+      "l3": 0.77,
+      "af3": 0.52,
+      "esm": 0.64,
+      "experimental": false
+    },
+    {
+      "a": "EP300",
+      "b": "HDAC1",
+      "l3": 0.69,
+      "af3": 0.41,
+      "esm": 0.58,
+      "experimental": false
+    },
+    {
+      "a": "EP300",
+      "b": "MYC",
+      "l3": 0.74,
+      "af3": 0.48,
+      "esm": 0.56,
+      "experimental": false
+    },
+    {
+      "a": "EP300",
+      "b": "SIRT1",
+      "l3": 0.92,
+      "af3": 0.61,
+      "esm": 0.69,
+      "experimental": true
+    },
+    {
+      "a": "FOXO1",
+      "b": "SIRT1",
+      "l3": 0.88,
+      "af3": 0.49,
+      "esm": 0.74,
+      "experimental": true
+    },
+    {
+      "a": "FOXO3",
+      "b": "GADD45A",
+      "l3": 0.81,
+      "af3": 0.46,
+      "esm": 0.53,
+      "experimental": true
+    },
+    {
+      "a": "FOXO3",
+      "b": "PRKAA1",
+      "l3": 0.71,
+      "af3": 0.42,
+      "esm": 0.48,
+      "experimental": false
+    },
+    {
+      "a": "FOXO3",
+      "b": "SIRT1",
+      "l3": 0.94,
+      "af3": 0.55,
+      "esm": 0.81,
+      "experimental": true
+    },
+    {
+      "a": "FOXO3",
+      "b": "SIRT3",
+      "l3": 0.86,
+      "af3": 0.42,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "FOXO3",
+      "b": "SOD2",
+      "l3": 0.92,
+      "af3": 0.34,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "HDAC1",
+      "b": "SIRT1",
+      "l3": 0.71,
+      "af3": 0.38,
+      "esm": 0.55,
+      "experimental": false
+    },
+    {
+      "a": "HIF1A",
+      "b": "SIRT1",
+      "l3": 0.79,
+      "af3": 0.34,
+      "esm": 0.58,
+      "experimental": false
+    },
+    {
+      "a": "IGF1R",
+      "b": "IRS1",
+      "l3": 0.95,
+      "af3": 0.86,
+      "esm": 0.79,
+      "experimental": true
+    },
+    {
+      "a": "IRS1",
+      "b": "PI3K",
+      "l3": 0.93,
+      "af3": 0.78,
+      "esm": 0.72,
+      "experimental": true
+    },
+    {
+      "a": "KAT2B",
+      "b": "SIRT1",
+      "l3": 0.69,
+      "af3": 0.44,
+      "esm": 0.52,
+      "experimental": false
+    },
+    {
+      "a": "KU70",
+      "b": "SIRT1",
+      "l3": 0.89,
+      "af3": 0.43,
+      "esm": 0.51,
+      "experimental": true
+    },
+    {
+      "a": "LKB1",
+      "b": "SIRT1",
+      "l3": 0.74,
+      "af3": 0.22,
+      "esm": 0.49,
+      "experimental": false
+    },
+    {
+      "a": "MLST8",
+      "b": "MTOR",
+      "l3": 0.96,
+      "af3": 0.92,
+      "esm": 0.86,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "PRKAA1",
+      "l3": 0.93,
+      "af3": 0.58,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "RAGA",
+      "l3": 0.88,
+      "af3": 0.66,
+      "esm": 0.59,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "RHEB",
+      "l3": 0.94,
+      "af3": 0.83,
+      "esm": 0.74,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "RICTOR",
+      "l3": 0.97,
+      "af3": 0.91,
+      "esm": 0.84,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "RPTOR",
+      "l3": 0.98,
+      "af3": 0.94,
+      "esm": 0.87,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "S6K1",
+      "l3": 0.95,
+      "af3": 0.86,
+      "esm": 0.79,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "SIRT1",
+      "l3": 0.72,
+      "af3": 0.31,
+      "esm": 0.55,
+      "experimental": false
+    },
+    {
+      "a": "MTOR",
+      "b": "TSC2",
+      "l3": 0.88,
+      "af3": 0.69,
+      "esm": 0.61,
+      "experimental": true
+    },
+    {
+      "a": "MTOR",
+      "b": "ULK1",
+      "l3": 0.86,
+      "af3": 0.59,
+      "esm": 0.64,
+      "experimental": true
+    },
+    {
+      "a": "MYC",
+      "b": "SIRT1",
+      "l3": 0.66,
+      "af3": 0.31,
+      "esm": 0.72,
+      "experimental": false
+    },
+    {
+      "a": "NCOR1",
+      "b": "SIRT1",
+      "l3": 0.82,
+      "af3": 0.27,
+      "esm": 0.46,
+      "experimental": false
+    },
+    {
+      "a": "NFKB1",
+      "b": "SIRT1",
+      "l3": 0.83,
+      "af3": 0.41,
+      "esm": 0.65,
+      "experimental": false
+    },
+    {
+      "a": "NFKB1",
+      "b": "TP53",
+      "l3": 0.72,
+      "af3": 0.46,
+      "esm": 0.51,
+      "experimental": false
+    },
+    {
+      "a": "PGC1A",
+      "b": "PPARGC",
+      "l3": 0.81,
+      "af3": 0.55,
+      "esm": 0.52,
+      "experimental": false
+    },
+    {
+      "a": "PGC1A",
+      "b": "SIRT1",
+      "l3": 0.97,
+      "af3": 0.68,
+      "esm": 0.59,
+      "experimental": true
+    },
+    {
+      "a": "PPARGC",
+      "b": "SIRT1",
+      "l3": 0.86,
+      "af3": 0.52,
+      "esm": 0.61,
+      "experimental": false
+    },
+    {
+      "a": "PRKAA1",
+      "b": "TSC2",
+      "l3": 0.82,
+      "af3": 0.51,
+      "esm": 0.58,
+      "experimental": true
+    },
+    {
+      "a": "RHEB",
+      "b": "TSC2",
+      "l3": 0.93,
+      "af3": 0.78,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "SIRT1",
+      "b": "SREBF1",
+      "l3": 0.77,
+      "af3": 0.18,
+      "esm": 0.39,
+      "experimental": false
+    },
+    {
+      "a": "SIRT1",
+      "b": "TP53",
+      "l3": 0.96,
+      "af3": 0.71,
+      "esm": 0.62,
+      "experimental": true
+    },
+    {
+      "a": "SIRT3",
+      "b": "SOD2",
+      "l3": 0.89,
+      "af3": 0.44,
+      "esm": 0.62,
+      "experimental": true
+    },
+    {
+      "a": "TSC1",
+      "b": "TSC2",
+      "l3": 0.96,
+      "af3": 0.92,
+      "esm": 0.84,
+      "experimental": true
+    }
+  ]
+}

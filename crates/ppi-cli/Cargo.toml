@@ -1,0 +1,29 @@
+[package]
+name = "ppi-cli"
+description = "Pipeline driver. `ppi aggregate --domain longevity --snapshot 2026-05` orchestrates sources → ids → topology → recipes → invariants → emit."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "ppi"
+path = "src/main.rs"
+
+[dependencies]
+ppi-schema = { workspace = true }
+ppi-ids = { workspace = true }
+ppi-sources = { workspace = true }
+ppi-topology = { workspace = true }
+ppi-recipes = { workspace = true }
+ppi-invariants = { workspace = true }
+clap = { workspace = true }
+tokio = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+chrono = { workspace = true }

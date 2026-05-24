@@ -1,0 +1,333 @@
+{
+  "architecture": "gflownet-mlp-v1",
+  "architectureDescription": "MLP forward/backward policies over bag-of-symbols state + TB loss.",
+  "config": {
+    "epochs": 500,
+    "k_max": 8,
+    "lr": 0.001,
+    "policy_hidden": 64,
+    "reward_weights": [
+      1.0,
+      0.5,
+      0.5
+    ],
+    "trajectories": 96
+  },
+  "evidence": {
+    "BBS1": {
+      "BBS2": {
+        "flow": 6.958751970637272,
+        "subgraph": [
+          "BBS1",
+          "BBS2"
+        ]
+      },
+      "CEP290": {
+        "flow": 6.069847602488212,
+        "subgraph": [
+          "BBS1",
+          "BBS2",
+          "CEP290"
+        ]
+      },
+      "IFT88": {
+        "flow": 5.044676513653225,
+        "subgraph": [
+          "BBS1",
+          "BBS2",
+          "CEP290",
+          "IFT88"
+        ]
+      }
+    },
+    "BLM": {
+      "FANCA": {
+        "flow": 5.603175618816253,
+        "subgraph": [
+          "BLM",
+          "FANCA",
+          "FANCD2"
+        ]
+      },
+      "FANCD2": {
+        "flow": 6.233887658524718,
+        "subgraph": [
+          "BLM",
+          "FANCD2"
+        ]
+      },
+      "WRN": {
+        "flow": 5.929857418591146,
+        "subgraph": [
+          "BLM",
+          "WRN"
+        ]
+      }
+    },
+    "CEP290": {
+      "BBS1": {
+        "flow": 6.069847602488212,
+        "subgraph": [
+          "BBS1",
+          "BBS2",
+          "CEP290"
+        ]
+      },
+      "BBS2": {
+        "flow": 6.069847602488212,
+        "subgraph": [
+          "BBS1",
+          "BBS2",
+          "CEP290"
+        ]
+      },
+      "IFT80": {
+        "flow": 4.199646008787925,
+        "subgraph": [
+          "BBS1",
+          "BBS2",
+          "CEP290",
+          "IFT80",
+          "IFT88"
+        ]
+      },
+      "IFT88": {
+        "flow": 5.640654908428321,
+        "subgraph": [
+          "CEP290",
+          "IFT88"
+        ]
+      }
+    },
+    "CFTR": {},
+    "FANCD2": {
+      "BLM": {
+        "flow": 6.233887658524718,
+        "subgraph": [
+          "BLM",
+          "FANCD2"
+        ]
+      },
+      "FANCA": {
+        "flow": 7.028688580589293,
+        "subgraph": [
+          "FANCA",
+          "FANCD2"
+        ]
+      },
+      "WRN": {
+        "flow": 5.146585719029181,
+        "subgraph": [
+          "BLM",
+          "FANCD2",
+          "WRN"
+        ]
+      }
+    },
+    "GBA1": {
+      "ARSA": {
+        "flow": 4.298789906309526,
+        "subgraph": [
+          "ARSA",
+          "GBA1",
+          "HEXA",
+          "LAMP1"
+        ]
+      },
+      "GLA": {
+        "flow": 3.928798240374273,
+        "subgraph": [
+          "GBA1",
+          "GLA",
+          "LAMP1"
+        ]
+      },
+      "HEXA": {
+        "flow": 5.086891126188654,
+        "subgraph": [
+          "GBA1",
+          "HEXA",
+          "LAMP1"
+        ]
+      },
+      "IDS": {
+        "flow": 4.298789906309526,
+        "subgraph": [
+          "GBA1",
+          "IDS",
+          "LAMP1"
+        ]
+      },
+      "LAMP1": {
+        "flow": 5.259311844446899,
+        "subgraph": [
+          "GBA1",
+          "LAMP1"
+        ]
+      },
+      "LAMP2": {
+        "flow": 5.069963054894321,
+        "subgraph": [
+          "GBA1",
+          "LAMP1",
+          "LAMP2"
+        ]
+      }
+    },
+    "HEXA": {
+      "ARSA": {
+        "flow": 4.459337552847826,
+        "subgraph": [
+          "ARSA",
+          "HEXA"
+        ]
+      },
+      "GBA1": {
+        "flow": 5.086891126188654,
+        "subgraph": [
+          "GBA1",
+          "HEXA",
+          "LAMP1"
+        ]
+      },
+      "GLA": {
+        "flow": 3.3759169046610737,
+        "subgraph": [
+          "ARSA",
+          "GBA1",
+          "GLA",
+          "HEXA",
+          "IDS",
+          "LAMP1"
+        ]
+      },
+      "IDS": {
+        "flow": 4.33476282618521,
+        "subgraph": [
+          "HEXA",
+          "IDS",
+          "LAMP1",
+          "LAMP2"
+        ]
+      },
+      "LAMP1": {
+        "flow": 5.155170512234682,
+        "subgraph": [
+          "HEXA",
+          "LAMP1"
+        ]
+      },
+      "LAMP2": {
+        "flow": 5.019516089562712,
+        "subgraph": [
+          "HEXA",
+          "LAMP1",
+          "LAMP2"
+        ]
+      }
+    },
+    "OPA1": {
+      "MFN2": {
+        "flow": 5.54742309982659,
+        "subgraph": [
+          "MFN2",
+          "OPA1"
+        ]
+      },
+      "POLG": {
+        "flow": 4.610487271501833,
+        "subgraph": [
+          "OPA1",
+          "POLG",
+          "TFAM"
+        ]
+      },
+      "TFAM": {
+        "flow": 4.610487271501833,
+        "subgraph": [
+          "OPA1",
+          "POLG",
+          "TFAM"
+        ]
+      }
+    },
+    "POLG": {
+      "MFN2": {
+        "flow": 4.5116678122514395,
+        "subgraph": [
+          "MFN2",
+          "OPA1",
+          "POLG",
+          "TFAM"
+        ]
+      },
+      "OPA1": {
+        "flow": 4.610487271501833,
+        "subgraph": [
+          "OPA1",
+          "POLG",
+          "TFAM"
+        ]
+      },
+      "TFAM": {
+        "flow": 6.359820522601832,
+        "subgraph": [
+          "POLG",
+          "TFAM"
+        ]
+      }
+    },
+    "SCN1A": {
+      "SCN5A": {
+        "flow": 4.526731794314252,
+        "subgraph": [
+          "SCN1A",
+          "SCN5A"
+        ]
+      }
+    }
+  },
+  "model": "gflownet",
+  "n_params": 10371,
+  "recall_at_k": {
+    "10": null,
+    "25": null,
+    "50": null,
+    "100": null
+  },
+  "scores": {
+    "BBS1__BBS2": 0.46934122766028524,
+    "BBS1__CEP290": 0.44224601244204353,
+    "BBS1__IFT88": 0.08841275989767128,
+    "BLM__FANCA": 0.12405638654530673,
+    "BLM__FANCD2": 0.4703540069576283,
+    "BLM__WRN": 0.4055896064970649,
+    "CEP290__BBS1": 0.30596556016813203,
+    "CEP290__BBS2": 0.3526331086496811,
+    "CEP290__IFT80": 0.010318824239274976,
+    "CEP290__IFT88": 0.3310825069429118,
+    "FANCD2__BLM": 0.4376164066365109,
+    "FANCD2__FANCA": 0.4872762140598871,
+    "FANCD2__WRN": 0.07510737930360203,
+    "GBA1__ARSA": 0.0864916545293236,
+    "GBA1__GLA": 0.015053601937227217,
+    "GBA1__HEXA": 0.34594320627992586,
+    "GBA1__IDS": 0.09779182459425921,
+    "GBA1__LAMP1": 0.436366608679725,
+    "GBA1__LAMP2": 0.01835310397953916,
+    "HEXA__ARSA": 0.31190423102170944,
+    "HEXA__GBA1": 0.23134300752318696,
+    "HEXA__GLA": 0.004412385194590286,
+    "HEXA__IDS": 0.06825526758922168,
+    "HEXA__LAMP1": 0.359575740745105,
+    "HEXA__LAMP2": 0.024509367926186666,
+    "OPA1__MFN2": 0.3775314177833037,
+    "OPA1__POLG": 0.4722446987029931,
+    "OPA1__TFAM": 0.15022388351370317,
+    "POLG__MFN2": 0.11389199528693061,
+    "POLG__OPA1": 0.3618579144064056,
+    "POLG__TFAM": 0.5242500903066639,
+    "SCN1A__SCN5A": 1.0
+  },
+  "version": "rare-disease@2024-06"
+}

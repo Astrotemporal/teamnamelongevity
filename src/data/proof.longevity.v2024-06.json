@@ -1,0 +1,89 @@
+{
+  "bundleSchema": "v1",
+  "version": "longevity@2024-06",
+  "domain": "longevity",
+  "snapshotDate": "2024-06-15",
+  "generatedAt": "2026-05-24T18:45:20.787061+00:00",
+  "generator": {
+    "tool": "ppi-cli",
+    "version": "0.1.0",
+    "rustVersion": "rustc 1.95.0 (59807616e 2026-04-14) (Homebrew)"
+  },
+  "inputs": [
+    {
+      "source": "seed",
+      "kind": "synthesis-port",
+      "localPath": "data/seed/longevity-seed.json",
+      "sha256": "f9150f533d19df3a72d926cfd9faed8724ee09e48e09bcce76691629eca90973",
+      "bytes": 12780,
+      "extractionScript": "scripts/extract-longevity-seed.mjs",
+      "extractionScriptSha256": "48bcbe9b8b67aa1e41323708c311b5f78a8ed31c6c73fcb5eecd05ce569438fd"
+    },
+    {
+      "source": "hgnc",
+      "kind": "upstream-download",
+      "localPath": "data/cache/hgnc/2026-05/hgnc_complete_set.txt",
+      "sha256": "fd691bb739d2f6558f0f768e1dc315b673d36e4b7540d2fcdd060be36ffa5692",
+      "bytes": 16735022,
+      "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "downloadedAt": "2026-05-24T03:35:34.039580814+00:00"
+    },
+    {
+      "source": "huri",
+      "kind": "upstream-download",
+      "localPath": "data/cache/huri/HI-union/HI-union.tsv",
+      "sha256": "01ae99dac8deacfd34be74f37574062506068914b85ad2b83320028610c3c3fd",
+      "bytes": 2112198,
+      "url": "https://www.interactome-atlas.org/data/HI-union.tsv",
+      "downloadedAt": "2026-05-24T03:36:05.141191190+00:00"
+    },
+    {
+      "source": "rlm",
+      "kind": "local-reference",
+      "localPath": "data/models/rlm/scores.rlm.longevity@2024-06.json",
+      "sha256": "0d59710ede4a60a17358ae19fc9a82c346dd9d992fbf82bcb69892bcee5d485a",
+      "bytes": 91258
+    },
+    {
+      "source": "gflownet",
+      "kind": "local-reference",
+      "localPath": "data/models/gflownet/scores.gflownet.longevity@2024-06.json",
+      "sha256": "e446700b0f550d0f865e26c5891030d6c94155a6d877cf6e9f615cd53c97cfca",
+      "bytes": 81810
+    },
+    {
+      "source": "ensemble",
+      "kind": "local-reference",
+      "localPath": "data/models/ensemble/weights.ensemble.longevity@2024-06.json",
+      "sha256": "da84246884a66e7a612507f3a0bb124aa2aabe6448d1c683be9076ceadcad658",
+      "bytes": 179231
+    }
+  ],
+  "outputs": [
+    {
+      "path": "src/data/proteins.longevity.v2024-06-train.json",
+      "schemaName": "ProteinDataset",
+      "sha256": "64aef66e6186842ec8210aebaa48dce7da1430170262b2f9f1c19fe6960e0987",
+      "bytes": 59393
+    },
+    {
+      "path": "src/data/proteins.longevity.v2024-12-eval.json",
+      "schemaName": "ProteinDataset",
+      "sha256": "65b930b4393d752afbd050bed8cb4714590a14e33ba4e1f3ef8fe05726258e8a",
+      "bytes": 63331
+    },
+    {
+      "path": "src/data/idmap.longevity.v2024-06.json",
+      "schemaName": "IdMap",
+      "sha256": "e93ec7ea4e002317ab957c1fb28311795a4f92863cd764daae3bebaa6feefaf8",
+      "bytes": 7900
+    },
+    {
+      "path": "src/data/predictions.longevity.v2024-06.json",
+      "schemaName": "PredictionsFile",
+      "sha256": "9a0ece2739cf835ec96214613016938e887115aea9ed794983ff132b16aea384",
+      "bytes": 296285
+    }
+  ],
+  "invariantsPassed": true
+}

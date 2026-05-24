@@ -1,0 +1,23 @@
+[package]
+name = "ppi-invariants"
+description = "Pre-publish gates (substrate-as-test): edge endpoints exist, every protein has ≥1 source, no silent symbol merges, idmap roundtrip identity, attribute-vocab closure, determinism hash."
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[dependencies]
+ppi-schema = { workspace = true }
+ppi-ids = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+hex = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+indexmap = { workspace = true }
+
+[dev-dependencies]
+indexmap = { workspace = true }

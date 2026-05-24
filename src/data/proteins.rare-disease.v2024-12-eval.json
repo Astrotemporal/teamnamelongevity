@@ -1,0 +1,1629 @@
+{
+  "domain": "rare-disease",
+  "datasetVersion": {
+    "label": "rare-disease@2024-12",
+    "snapshotDate": "2024-12-01",
+    "sources": [
+      "huri",
+      "biogrid",
+      "intact",
+      "uniprot",
+      "alphafold"
+    ]
+  },
+  "proteins": [
+    {
+      "symbol": "ARSA",
+      "uniprot": "P15289",
+      "name": "ARSA",
+      "aliases": [],
+      "orfIds": [
+        "hORF11612"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P15289"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BBS1",
+      "uniprot": "Q8NFJ9",
+      "name": "BBS1",
+      "aliases": [],
+      "orfIds": [
+        "hORF30109"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "scaffold",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q8NFJ9"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BBS2",
+      "uniprot": "Q9BXC9",
+      "name": "BBS2",
+      "aliases": [],
+      "orfIds": [
+        "hORF30110"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "scaffold",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q9BXC9"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "BLM",
+      "uniprot": "P54132",
+      "name": "BLM",
+      "aliases": [],
+      "orfIds": [
+        "hORF51456"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ddr",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P54132"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CACNA1A",
+      "uniprot": "O00555",
+      "name": "CACNA1A",
+      "aliases": [],
+      "orfIds": [
+        "hORF10125"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O00555"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CEP290",
+      "uniprot": "O15078",
+      "name": "CEP290",
+      "aliases": [],
+      "orfIds": [
+        "hORF27480"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "scaffold",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O15078"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "CFTR",
+      "uniprot": "P13569",
+      "name": "CFTR",
+      "aliases": [],
+      "orfIds": [
+        "hORF70468"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P13569"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FANCA",
+      "uniprot": "O15360",
+      "name": "FANCA",
+      "aliases": [],
+      "orfIds": [
+        "hORF89822"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ddr",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O15360"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "FANCD2",
+      "uniprot": "Q9BXW9",
+      "name": "FANCD2",
+      "aliases": [],
+      "orfIds": [
+        "hORF46979"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ddr",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q9BXW9"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "GBA1",
+      "uniprot": "P04062",
+      "name": "GBA1",
+      "aliases": [],
+      "orfIds": [
+        "hORF29200"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "metabolic",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P04062"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "GLA",
+      "uniprot": "P06280",
+      "name": "GLA",
+      "aliases": [],
+      "orfIds": [
+        "hORF56889"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "metabolic",
+        "mendelian",
+        "ultra-rare"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P06280"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "HEXA",
+      "uniprot": "P06865",
+      "name": "HEXA",
+      "aliases": [],
+      "orfIds": [
+        "hORF69179"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "metabolic",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P06865"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "IDS",
+      "uniprot": "P22304",
+      "name": "IDS",
+      "aliases": [],
+      "orfIds": [
+        "hORF58821"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "metabolic",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P22304"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "IFT80",
+      "uniprot": "Q9P2H3",
+      "name": "IFT80",
+      "aliases": [],
+      "orfIds": [
+        "hORF53424"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "scaffold",
+        "mendelian",
+        "ultra-rare"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q9P2H3"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "IFT88",
+      "uniprot": "Q13099",
+      "name": "IFT88",
+      "aliases": [],
+      "orfIds": [
+        "hORF53432"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "scaffold",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q13099"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "KCNQ1",
+      "uniprot": "P51787",
+      "name": "KCNQ1",
+      "aliases": [],
+      "orfIds": [
+        "hORF61747"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P51787"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "LAMP1",
+      "uniprot": "P11279",
+      "name": "LAMP1",
+      "aliases": [],
+      "orfIds": [
+        "hORF94672"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "scaffold"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P11279"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "LAMP2",
+      "uniprot": "P13473",
+      "name": "LAMP2",
+      "aliases": [],
+      "orfIds": [
+        "hORF94673"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "lysosomal",
+        "scaffold",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P13473"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "MFN2",
+      "uniprot": "O95140",
+      "name": "MFN2",
+      "aliases": [],
+      "orfIds": [
+        "hORF69608"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "mitochondrial-disease",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O95140"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "OPA1",
+      "uniprot": "O60313",
+      "name": "OPA1",
+      "aliases": [],
+      "orfIds": [
+        "hORF61942"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "mitochondrial-disease",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/O60313"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "PKD1",
+      "uniprot": "P98161",
+      "name": "PKD1",
+      "aliases": [],
+      "orfIds": [
+        "hORF92533"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P98161"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "PKD2",
+      "uniprot": "Q13563",
+      "name": "PKD2",
+      "aliases": [],
+      "orfIds": [
+        "hORF92534"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ciliopathy",
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q13563"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "POLG",
+      "uniprot": "P54098",
+      "name": "POLG",
+      "aliases": [],
+      "orfIds": [
+        "hORF97175"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "mitochondrial-disease",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P54098"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "SCN1A",
+      "uniprot": "P35498",
+      "name": "SCN1A",
+      "aliases": [],
+      "orfIds": [
+        "hORF98075"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/P35498"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "SCN5A",
+      "uniprot": "Q14524",
+      "name": "SCN5A",
+      "aliases": [],
+      "orfIds": [
+        "hORF98207"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "channelopathy",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q14524"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "TFAM",
+      "uniprot": "Q00059",
+      "name": "TFAM",
+      "aliases": [],
+      "orfIds": [
+        "hORF50765"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "mitochondrial-disease",
+        "transcription-factor"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q00059"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    },
+    {
+      "symbol": "WRN",
+      "uniprot": "Q14191",
+      "name": "WRN",
+      "aliases": [],
+      "orfIds": [
+        "hORF74524"
+      ],
+      "organism": "Homo sapiens",
+      "attributes": [
+        "ddr",
+        "mendelian"
+      ],
+      "structure": {
+        "alphafoldUrl": "https://alphafold.ebi.ac.uk/entry/Q14191"
+      },
+      "scores": {},
+      "sources": [
+        {
+          "id": "huri",
+          "status": "ok"
+        },
+        {
+          "id": "biogrid",
+          "status": "ok"
+        },
+        {
+          "id": "intact",
+          "status": "ok"
+        },
+        {
+          "id": "uniprot",
+          "status": "ok"
+        },
+        {
+          "id": "alphafold",
+          "status": "ok"
+        }
+      ],
+      "firstSeen": "2024-06-15"
+    }
+  ],
+  "edges": [
+    {
+      "a": "ARSA",
+      "b": "HEXA",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF11612",
+          "hORF69179"
+        ]
+      ],
+      "scores": {
+        "l3": 0.62,
+        "af3": 0.31,
+        "esm": 0.44,
+        "gflownet": 0.31190423102170944
+      }
+    },
+    {
+      "a": "BBS1",
+      "b": "BBS2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF30109",
+          "hORF30110"
+        ]
+      ],
+      "scores": {
+        "l3": 0.94,
+        "af3": 0.81,
+        "esm": 0.72,
+        "gflownet": 0.4693412276602853
+      }
+    },
+    {
+      "a": "BBS1",
+      "b": "CEP290",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF30109",
+          "hORF27480"
+        ]
+      ],
+      "scores": {
+        "l3": 0.76,
+        "af3": 0.58,
+        "esm": 0.55,
+        "gflownet": 0.30596556016813203
+      }
+    },
+    {
+      "a": "BBS2",
+      "b": "CEP290",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF30110",
+          "hORF27480"
+        ]
+      ],
+      "scores": {
+        "l3": 0.71,
+        "af3": 0.52,
+        "esm": 0.49,
+        "gflownet": 0.3526331086496811
+      }
+    },
+    {
+      "a": "BLM",
+      "b": "FANCD2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF51456",
+          "hORF46979"
+        ]
+      ],
+      "scores": {
+        "l3": 0.83,
+        "af3": 0.55,
+        "esm": 0.61,
+        "gflownet": 0.4376164066365109
+      }
+    },
+    {
+      "a": "BLM",
+      "b": "WRN",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF51456",
+          "hORF74524"
+        ]
+      ],
+      "scores": {
+        "l3": 0.78,
+        "af3": 0.62,
+        "esm": 0.66,
+        "gflownet": 0.4055896064970649
+      }
+    },
+    {
+      "a": "CEP290",
+      "b": "IFT88",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF27480",
+          "hORF53432"
+        ]
+      ],
+      "scores": {
+        "l3": 0.73,
+        "af3": 0.51,
+        "esm": 0.55,
+        "gflownet": 0.3310825069429118
+      }
+    },
+    {
+      "a": "CFTR",
+      "b": "KCNQ1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF70468",
+          "hORF61747"
+        ]
+      ],
+      "scores": {
+        "l3": 0.41,
+        "af3": 0.22,
+        "esm": 0.33
+      }
+    },
+    {
+      "a": "FANCA",
+      "b": "FANCD2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF89822",
+          "hORF46979"
+        ]
+      ],
+      "scores": {
+        "l3": 0.95,
+        "af3": 0.83,
+        "esm": 0.78,
+        "gflownet": 0.4872762140598871
+      }
+    },
+    {
+      "a": "GBA1",
+      "b": "HEXA",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF29200",
+          "hORF69179"
+        ]
+      ],
+      "scores": {
+        "l3": 0.58,
+        "af3": 0.27,
+        "esm": 0.41,
+        "gflownet": 0.23134300752318696
+      }
+    },
+    {
+      "a": "GBA1",
+      "b": "LAMP1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF29200",
+          "hORF94672"
+        ]
+      ],
+      "scores": {
+        "l3": 0.66,
+        "af3": 0.35,
+        "esm": 0.48,
+        "gflownet": 0.436366608679725
+      }
+    },
+    {
+      "a": "GLA",
+      "b": "LAMP1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF56889",
+          "hORF94672"
+        ]
+      ],
+      "scores": {
+        "l3": 0.61,
+        "af3": 0.31,
+        "esm": 0.44
+      }
+    },
+    {
+      "a": "HEXA",
+      "b": "LAMP1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF69179",
+          "hORF94672"
+        ]
+      ],
+      "scores": {
+        "l3": 0.64,
+        "af3": 0.33,
+        "esm": 0.46,
+        "gflownet": 0.359575740745105
+      }
+    },
+    {
+      "a": "IDS",
+      "b": "LAMP1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF58821",
+          "hORF94672"
+        ]
+      ],
+      "scores": {
+        "l3": 0.59,
+        "af3": 0.29,
+        "esm": 0.43
+      }
+    },
+    {
+      "a": "IFT80",
+      "b": "IFT88",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF53424",
+          "hORF53432"
+        ]
+      ],
+      "scores": {
+        "l3": 0.91,
+        "af3": 0.74,
+        "esm": 0.69
+      }
+    },
+    {
+      "a": "KCNQ1",
+      "b": "SCN5A",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF61747",
+          "hORF98207"
+        ]
+      ],
+      "scores": {
+        "l3": 0.46,
+        "af3": 0.24,
+        "esm": 0.35
+      }
+    },
+    {
+      "a": "LAMP1",
+      "b": "LAMP2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF94672",
+          "hORF94673"
+        ]
+      ],
+      "scores": {
+        "l3": 0.92,
+        "af3": 0.78,
+        "esm": 0.71
+      }
+    },
+    {
+      "a": "MFN2",
+      "b": "OPA1",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF69608",
+          "hORF61942"
+        ]
+      ],
+      "scores": {
+        "l3": 0.88,
+        "af3": 0.69,
+        "esm": 0.64,
+        "gflownet": 0.3775314177833037
+      }
+    },
+    {
+      "a": "OPA1",
+      "b": "POLG",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF61942",
+          "hORF97175"
+        ]
+      ],
+      "scores": {
+        "l3": 0.54,
+        "af3": 0.31,
+        "esm": 0.43,
+        "gflownet": 0.3618579144064056
+      }
+    },
+    {
+      "a": "PKD1",
+      "b": "PKD2",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF92533",
+          "hORF92534"
+        ]
+      ],
+      "scores": {
+        "l3": 0.96,
+        "af3": 0.84,
+        "esm": 0.77
+      }
+    },
+    {
+      "a": "POLG",
+      "b": "TFAM",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF97175",
+          "hORF50765"
+        ]
+      ],
+      "scores": {
+        "l3": 0.85,
+        "af3": 0.61,
+        "esm": 0.62,
+        "gflownet": 0.5242500903066639
+      }
+    },
+    {
+      "a": "SCN1A",
+      "b": "SCN5A",
+      "sources": [
+        "huri",
+        "biogrid",
+        "intact"
+      ],
+      "firstSeen": "2024-12-01",
+      "orfPairs": [
+        [
+          "hORF98075",
+          "hORF98207"
+        ]
+      ],
+      "scores": {
+        "l3": 0.51,
+        "af3": 0.28,
+        "esm": 0.39,
+        "gflownet": 1.0
+      }
+    }
+  ],
+  "attributesVocabulary": [
+    "channelopathy",
+    "ciliopathy",
+    "ddr",
+    "lysosomal",
+    "mendelian",
+    "metabolic",
+    "mitochondrial-disease",
+    "scaffold",
+    "transcription-factor",
+    "ultra-rare"
+  ],
+  "proteinCount": 27,
+  "generatedAt": "2026-05-24T18:45:22.427987+00:00"
+}

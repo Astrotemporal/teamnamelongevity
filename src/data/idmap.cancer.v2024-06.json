@@ -1,0 +1,388 @@
+{
+  "version": "cancer@2024-06",
+  "snapshotDate": "2024-06-15",
+  "domain": "cancer",
+  "bySymbol": {
+    "AKT1": {
+      "uniprot": "P31749",
+      "orfIds": [
+        "hORF94006"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000142208"
+    },
+    "ATM": {
+      "uniprot": "Q13315",
+      "orfIds": [
+        "hORF50631"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000149311"
+    },
+    "ATR": {
+      "uniprot": "Q13535",
+      "orfIds": [
+        "hORF50636"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000175054"
+    },
+    "BAX": {
+      "uniprot": "Q07812",
+      "orfIds": [
+        "hORF51104"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000087088"
+    },
+    "BBC3": {
+      "uniprot": "Q9BXH1",
+      "orfIds": [
+        "hORF29583"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000105327"
+    },
+    "BRCA1": {
+      "uniprot": "P38398",
+      "orfIds": [
+        "hORF85006"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000012048"
+    },
+    "CCND1": {
+      "uniprot": "P24385",
+      "orfIds": [
+        "hORF23950"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000110092"
+    },
+    "CDKN1A": {
+      "uniprot": "P38936",
+      "orfIds": [
+        "hORF42119"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000124762"
+    },
+    "CHEK1": {
+      "uniprot": "O14757",
+      "orfIds": [
+        "hORF14065"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000149554"
+    },
+    "CHEK2": {
+      "uniprot": "O96017",
+      "orfIds": [
+        "hORF14066"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000183765"
+    },
+    "EP300": {
+      "uniprot": "Q09472",
+      "orfIds": [
+        "hORF42909"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000100393"
+    },
+    "FGF1": {
+      "uniprot": "P05230",
+      "orfIds": [
+        "hORF88873"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000113578"
+    },
+    "FGF2": {
+      "uniprot": "P09038",
+      "orfIds": [
+        "hORF88874"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000138685"
+    },
+    "FGF9": {
+      "uniprot": "P31371",
+      "orfIds": [
+        "hORF88881"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000102678"
+    },
+    "FGFR3": {
+      "uniprot": "P22607",
+      "orfIds": [
+        "hORF27213"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000068078"
+    },
+    "FRS2": {
+      "uniprot": "Q8WU20",
+      "orfIds": [
+        "hORF11282"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000166225"
+    },
+    "GRB2": {
+      "uniprot": "P62993",
+      "orfIds": [
+        "hORF46658"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000177885"
+    },
+    "HRAS": {
+      "uniprot": "P01112",
+      "orfIds": [
+        "hORF82595"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000174775"
+    },
+    "MAP2K1": {
+      "uniprot": "Q02750",
+      "orfIds": [
+        "hORF88321"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000169032"
+    },
+    "MAPK1": {
+      "uniprot": "P28482",
+      "orfIds": [
+        "hORF23695"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000100030"
+    },
+    "MDM2": {
+      "uniprot": "Q00987",
+      "orfIds": [
+        "hORF67397"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000135679"
+    },
+    "MDM4": {
+      "uniprot": "O15151",
+      "orfIds": [
+        "hORF67399"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000198625"
+    },
+    "MTOR": {
+      "uniprot": "P42345",
+      "orfIds": [
+        "hORF84919"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000198793"
+    },
+    "MYC": {
+      "uniprot": "P01106",
+      "orfIds": [
+        "hORF63854"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000136997"
+    },
+    "PIK3CA": {
+      "uniprot": "P42336",
+      "orfIds": [
+        "hORF83024"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000121879"
+    },
+    "PLCG1": {
+      "uniprot": "P19174",
+      "orfIds": [
+        "hORF92476"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000124181"
+    },
+    "RB1": {
+      "uniprot": "P06400",
+      "orfIds": [
+        "hORF68522"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000139687"
+    },
+    "SIRT1": {
+      "uniprot": "Q96EB6",
+      "orfIds": [
+        "hORF49192"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000096717"
+    },
+    "SOS1": {
+      "uniprot": "Q07889",
+      "orfIds": [
+        "hORF25195"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000115904"
+    },
+    "STAT1": {
+      "uniprot": "P42224",
+      "orfIds": [
+        "hORF65986"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000115415"
+    },
+    "STAT3": {
+      "uniprot": "P40763",
+      "orfIds": [
+        "hORF65988"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000168610"
+    },
+    "TACC3": {
+      "uniprot": "Q9Y6A5",
+      "orfIds": [
+        "hORF30723"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000013810"
+    },
+    "TP53": {
+      "uniprot": "P04637",
+      "orfIds": [
+        "hORF61233"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000141510"
+    },
+    "USP7": {
+      "uniprot": "Q93009",
+      "orfIds": [
+        "hORF11332"
+      ],
+      "aliases": [],
+      "ensg": "ENSG00000187555"
+    }
+  },
+  "byOrf": {
+    "hORF94006": "AKT1",
+    "hORF50631": "ATM",
+    "hORF50636": "ATR",
+    "hORF51104": "BAX",
+    "hORF29583": "BBC3",
+    "hORF85006": "BRCA1",
+    "hORF23950": "CCND1",
+    "hORF42119": "CDKN1A",
+    "hORF14065": "CHEK1",
+    "hORF14066": "CHEK2",
+    "hORF42909": "EP300",
+    "hORF88873": "FGF1",
+    "hORF88874": "FGF2",
+    "hORF88881": "FGF9",
+    "hORF27213": "FGFR3",
+    "hORF11282": "FRS2",
+    "hORF46658": "GRB2",
+    "hORF82595": "HRAS",
+    "hORF88321": "MAP2K1",
+    "hORF23695": "MAPK1",
+    "hORF67397": "MDM2",
+    "hORF67399": "MDM4",
+    "hORF84919": "MTOR",
+    "hORF63854": "MYC",
+    "hORF83024": "PIK3CA",
+    "hORF92476": "PLCG1",
+    "hORF68522": "RB1",
+    "hORF49192": "SIRT1",
+    "hORF25195": "SOS1",
+    "hORF65986": "STAT1",
+    "hORF65988": "STAT3",
+    "hORF30723": "TACC3",
+    "hORF61233": "TP53",
+    "hORF11332": "USP7"
+  },
+  "byUniprot": {
+    "P31749": "AKT1",
+    "Q13315": "ATM",
+    "Q13535": "ATR",
+    "Q07812": "BAX",
+    "Q9BXH1": "BBC3",
+    "P38398": "BRCA1",
+    "P24385": "CCND1",
+    "P38936": "CDKN1A",
+    "O14757": "CHEK1",
+    "O96017": "CHEK2",
+    "Q09472": "EP300",
+    "P05230": "FGF1",
+    "P09038": "FGF2",
+    "P31371": "FGF9",
+    "P22607": "FGFR3",
+    "Q8WU20": "FRS2",
+    "P62993": "GRB2",
+    "P01112": "HRAS",
+    "Q02750": "MAP2K1",
+    "P28482": "MAPK1",
+    "Q00987": "MDM2",
+    "O15151": "MDM4",
+    "P42345": "MTOR",
+    "P01106": "MYC",
+    "P42336": "PIK3CA",
+    "P19174": "PLCG1",
+    "P06400": "RB1",
+    "Q96EB6": "SIRT1",
+    "Q07889": "SOS1",
+    "P42224": "STAT1",
+    "P40763": "STAT3",
+    "Q9Y6A5": "TACC3",
+    "P04637": "TP53",
+    "Q93009": "USP7"
+  },
+  "byEnsembl": {
+    "ENSG00000142208": "AKT1",
+    "ENSG00000149311": "ATM",
+    "ENSG00000175054": "ATR",
+    "ENSG00000087088": "BAX",
+    "ENSG00000105327": "BBC3",
+    "ENSG00000012048": "BRCA1",
+    "ENSG00000110092": "CCND1",
+    "ENSG00000124762": "CDKN1A",
+    "ENSG00000149554": "CHEK1",
+    "ENSG00000183765": "CHEK2",
+    "ENSG00000100393": "EP300",
+    "ENSG00000113578": "FGF1",
+    "ENSG00000138685": "FGF2",
+    "ENSG00000102678": "FGF9",
+    "ENSG00000068078": "FGFR3",
+    "ENSG00000166225": "FRS2",
+    "ENSG00000177885": "GRB2",
+    "ENSG00000174775": "HRAS",
+    "ENSG00000169032": "MAP2K1",
+    "ENSG00000100030": "MAPK1",
+    "ENSG00000135679": "MDM2",
+    "ENSG00000198625": "MDM4",
+    "ENSG00000198793": "MTOR",
+    "ENSG00000136997": "MYC",
+    "ENSG00000121879": "PIK3CA",
+    "ENSG00000124181": "PLCG1",
+    "ENSG00000139687": "RB1",
+    "ENSG00000096717": "SIRT1",
+    "ENSG00000115904": "SOS1",
+    "ENSG00000115415": "STAT1",
+    "ENSG00000168610": "STAT3",
+    "ENSG00000013810": "TACC3",
+    "ENSG00000141510": "TP53",
+    "ENSG00000187555": "USP7"
+  },
+  "aliases": {}
+}

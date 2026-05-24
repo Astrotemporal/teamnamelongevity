@@ -1,0 +1,566 @@
+{
+  "domain": "cancer",
+  "description": "Seed extracted from src/data/networks.ts cancer subnetworks (fgfr3 RTK-MAPK + tp53 DDR positive-control). Edge scores l3/af3/esm carried over from the seed; protein attributes will gain CGC-tier / driver labels once COSMIC overlays land.",
+  "symbols": [
+    "AKT1",
+    "ATM",
+    "ATR",
+    "BAX",
+    "BBC3",
+    "BRCA1",
+    "CCND1",
+    "CDKN1A",
+    "CHEK1",
+    "CHEK2",
+    "EP300",
+    "FGF1",
+    "FGF2",
+    "FGF9",
+    "FGFR3",
+    "FRS2",
+    "GRB2",
+    "HRAS",
+    "MAP2K1",
+    "MAPK1",
+    "MDM2",
+    "MDM4",
+    "MTOR",
+    "MYC",
+    "PIK3CA",
+    "PLCG1",
+    "RB1",
+    "SIRT1",
+    "SOS1",
+    "STAT1",
+    "STAT3",
+    "TACC3",
+    "TP53",
+    "USP7"
+  ],
+  "uniprot": {
+    "AKT1": "P31749",
+    "ATM": "Q13315",
+    "ATR": "Q13535",
+    "BAX": "Q07812",
+    "BBC3": "Q9BXH1",
+    "BRCA1": "P38398",
+    "CCND1": "P24385",
+    "CDKN1A": "P38936",
+    "CHEK1": "O14757",
+    "CHEK2": "O96017",
+    "EP300": "Q09472",
+    "FGF1": "P05230",
+    "FGF2": "P09038",
+    "FGF9": "P31371",
+    "FGFR3": "P22607",
+    "FRS2": "Q8WU20",
+    "GRB2": "P62993",
+    "HRAS": "P01112",
+    "MAP2K1": "Q02750",
+    "MAPK1": "P28482",
+    "MDM2": "Q00987",
+    "MDM4": "O15151",
+    "MTOR": "P42345",
+    "MYC": "P01106",
+    "PIK3CA": "P42336",
+    "PLCG1": "P19174",
+    "RB1": "P06400",
+    "SIRT1": "Q96EB6",
+    "SOS1": "Q07889",
+    "STAT1": "P42224",
+    "STAT3": "P40763",
+    "TACC3": "Q9Y6A5",
+    "TP53": "P04637",
+    "USP7": "Q93009"
+  },
+  "attributes": {
+    "AKT1": [
+      "kinase",
+      "signaling"
+    ],
+    "ATM": [
+      "kinase",
+      "ddr"
+    ],
+    "ATR": [
+      "kinase",
+      "ddr"
+    ],
+    "BAX": [
+      "apoptosis"
+    ],
+    "BBC3": [
+      "apoptosis"
+    ],
+    "BRCA1": [
+      "ddr",
+      "tumor-suppressor",
+      "cgc-tier1"
+    ],
+    "CCND1": [
+      "oncogene",
+      "senescence"
+    ],
+    "CDKN1A": [
+      "senescence"
+    ],
+    "CHEK1": [
+      "kinase",
+      "ddr"
+    ],
+    "CHEK2": [
+      "kinase",
+      "ddr"
+    ],
+    "EP300": [
+      "acetyltransferase",
+      "coactivator"
+    ],
+    "FGF1": [
+      "signaling"
+    ],
+    "FGF2": [
+      "signaling"
+    ],
+    "FGF9": [
+      "signaling"
+    ],
+    "FGFR3": [
+      "receptor",
+      "kinase",
+      "driver",
+      "oncogene"
+    ],
+    "FRS2": [
+      "signaling"
+    ],
+    "GRB2": [
+      "signaling"
+    ],
+    "HRAS": [
+      "signaling",
+      "oncogene"
+    ],
+    "MAP2K1": [
+      "kinase",
+      "signaling"
+    ],
+    "MAPK1": [
+      "kinase",
+      "signaling"
+    ],
+    "MDM2": [
+      "e3-ligase",
+      "oncogene"
+    ],
+    "MDM4": [
+      "e3-ligase"
+    ],
+    "MTOR": [
+      "kinase",
+      "signaling",
+      "longevity-associated"
+    ],
+    "MYC": [
+      "transcription-factor",
+      "oncogene",
+      "cgc-tier1"
+    ],
+    "PIK3CA": [
+      "kinase",
+      "signaling",
+      "driver",
+      "oncogene"
+    ],
+    "PLCG1": [
+      "signaling"
+    ],
+    "RB1": [
+      "tumor-suppressor",
+      "cgc-tier1"
+    ],
+    "SIRT1": [
+      "deacetylase",
+      "longevity-associated",
+      "metabolic"
+    ],
+    "SOS1": [
+      "signaling"
+    ],
+    "STAT1": [
+      "transcription-factor",
+      "signaling"
+    ],
+    "STAT3": [
+      "transcription-factor",
+      "signaling",
+      "oncogene"
+    ],
+    "TACC3": [
+      "scaffold"
+    ],
+    "TP53": [
+      "transcription-factor",
+      "tumor-suppressor",
+      "ddr",
+      "cgc-tier1"
+    ],
+    "USP7": [
+      "e3-ligase"
+    ]
+  },
+  "edges": [
+    {
+      "a": "AKT1",
+      "b": "MTOR",
+      "l3": 0.91,
+      "af3": 0.77,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "AKT1",
+      "b": "PIK3CA",
+      "l3": 0.96,
+      "af3": 0.91,
+      "esm": 0.85,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "BRCA1",
+      "l3": 0.86,
+      "af3": 0.74,
+      "esm": 0.68,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "CHEK2",
+      "l3": 0.93,
+      "af3": 0.81,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "ATM",
+      "b": "TP53",
+      "l3": 0.91,
+      "af3": 0.79,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "ATR",
+      "b": "CHEK1",
+      "l3": 0.94,
+      "af3": 0.83,
+      "esm": 0.73,
+      "experimental": true
+    },
+    {
+      "a": "ATR",
+      "b": "TP53",
+      "l3": 0.86,
+      "af3": 0.71,
+      "esm": 0.64,
+      "experimental": true
+    },
+    {
+      "a": "BAX",
+      "b": "TP53",
+      "l3": 0.93,
+      "af3": 0.71,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "BBC3",
+      "b": "TP53",
+      "l3": 0.91,
+      "af3": 0.68,
+      "esm": 0.62,
+      "experimental": true
+    },
+    {
+      "a": "BRCA1",
+      "b": "TP53",
+      "l3": 0.88,
+      "af3": 0.72,
+      "esm": 0.65,
+      "experimental": true
+    },
+    {
+      "a": "CCND1",
+      "b": "MAPK1",
+      "l3": 0.81,
+      "af3": 0.59,
+      "esm": 0.55,
+      "experimental": false
+    },
+    {
+      "a": "CCND1",
+      "b": "RB1",
+      "l3": 0.89,
+      "af3": 0.76,
+      "esm": 0.68,
+      "experimental": true
+    },
+    {
+      "a": "CCND1",
+      "b": "TACC3",
+      "l3": 0.66,
+      "af3": 0.14,
+      "esm": 0.31,
+      "experimental": false
+    },
+    {
+      "a": "CDKN1A",
+      "b": "TP53",
+      "l3": 0.97,
+      "af3": 0.81,
+      "esm": 0.74,
+      "experimental": true
+    },
+    {
+      "a": "CHEK2",
+      "b": "TP53",
+      "l3": 0.88,
+      "af3": 0.74,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "EP300",
+      "b": "MYC",
+      "l3": 0.74,
+      "af3": 0.48,
+      "esm": 0.56,
+      "experimental": false
+    },
+    {
+      "a": "EP300",
+      "b": "TP53",
+      "l3": 0.92,
+      "af3": 0.81,
+      "esm": 0.71,
+      "experimental": true
+    },
+    {
+      "a": "FGF1",
+      "b": "FGFR3",
+      "l3": 0.94,
+      "af3": 0.91,
+      "esm": 0.86,
+      "experimental": true
+    },
+    {
+      "a": "FGF2",
+      "b": "FGFR3",
+      "l3": 0.95,
+      "af3": 0.89,
+      "esm": 0.84,
+      "experimental": true
+    },
+    {
+      "a": "FGF9",
+      "b": "FGFR3",
+      "l3": 0.91,
+      "af3": 0.82,
+      "esm": 0.78,
+      "experimental": true
+    },
+    {
+      "a": "FGFR3",
+      "b": "FRS2",
+      "l3": 0.93,
+      "af3": 0.74,
+      "esm": 0.69,
+      "experimental": true
+    },
+    {
+      "a": "FGFR3",
+      "b": "GRB2",
+      "l3": 0.85,
+      "af3": 0.61,
+      "esm": 0.56,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "MTOR",
+      "l3": 0.72,
+      "af3": 0.18,
+      "esm": 0.34,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "MYC",
+      "l3": 0.68,
+      "af3": 0.21,
+      "esm": 0.39,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "PIK3CA",
+      "l3": 0.83,
+      "af3": 0.51,
+      "esm": 0.66,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "PLCG1",
+      "l3": 0.78,
+      "af3": 0.52,
+      "esm": 0.61,
+      "experimental": true
+    },
+    {
+      "a": "FGFR3",
+      "b": "STAT1",
+      "l3": 0.74,
+      "af3": 0.39,
+      "esm": 0.55,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "STAT3",
+      "l3": 0.81,
+      "af3": 0.44,
+      "esm": 0.62,
+      "experimental": false
+    },
+    {
+      "a": "FGFR3",
+      "b": "TACC3",
+      "l3": 0.97,
+      "af3": 0.83,
+      "esm": 0.78,
+      "experimental": true
+    },
+    {
+      "a": "FRS2",
+      "b": "GRB2",
+      "l3": 0.94,
+      "af3": 0.82,
+      "esm": 0.74,
+      "experimental": true
+    },
+    {
+      "a": "GRB2",
+      "b": "SOS1",
+      "l3": 0.96,
+      "af3": 0.89,
+      "esm": 0.81,
+      "experimental": true
+    },
+    {
+      "a": "HRAS",
+      "b": "MAP2K1",
+      "l3": 0.91,
+      "af3": 0.78,
+      "esm": 0.72,
+      "experimental": true
+    },
+    {
+      "a": "HRAS",
+      "b": "SOS1",
+      "l3": 0.95,
+      "af3": 0.87,
+      "esm": 0.79,
+      "experimental": true
+    },
+    {
+      "a": "MAP2K1",
+      "b": "MAPK1",
+      "l3": 0.97,
+      "af3": 0.91,
+      "esm": 0.85,
+      "experimental": true
+    },
+    {
+      "a": "MAPK1",
+      "b": "MYC",
+      "l3": 0.83,
+      "af3": 0.62,
+      "esm": 0.58,
+      "experimental": false
+    },
+    {
+      "a": "MDM2",
+      "b": "MDM4",
+      "l3": 0.94,
+      "af3": 0.86,
+      "esm": 0.78,
+      "experimental": true
+    },
+    {
+      "a": "MDM2",
+      "b": "TP53",
+      "l3": 0.99,
+      "af3": 0.96,
+      "esm": 0.91,
+      "experimental": true
+    },
+    {
+      "a": "MDM2",
+      "b": "USP7",
+      "l3": 0.91,
+      "af3": 0.74,
+      "esm": 0.66,
+      "experimental": true
+    },
+    {
+      "a": "MDM4",
+      "b": "TP53",
+      "l3": 0.94,
+      "af3": 0.88,
+      "esm": 0.79,
+      "experimental": true
+    },
+    {
+      "a": "MYC",
+      "b": "STAT3",
+      "l3": 0.78,
+      "af3": 0.49,
+      "esm": 0.61,
+      "experimental": false
+    },
+    {
+      "a": "MYC",
+      "b": "TP53",
+      "l3": 0.74,
+      "af3": 0.51,
+      "esm": 0.58,
+      "experimental": false
+    },
+    {
+      "a": "RB1",
+      "b": "TP53",
+      "l3": 0.86,
+      "af3": 0.72,
+      "esm": 0.65,
+      "experimental": true
+    },
+    {
+      "a": "SIRT1",
+      "b": "TP53",
+      "l3": 0.96,
+      "af3": 0.71,
+      "esm": 0.62,
+      "experimental": true
+    },
+    {
+      "a": "TP53",
+      "b": "USP7",
+      "l3": 0.89,
+      "af3": 0.66,
+      "esm": 0.58,
+      "experimental": true
+    }
+  ]
+}
