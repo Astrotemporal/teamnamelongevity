@@ -1,0 +1,1 @@
+import{b as a}from"./utils-C3PRIVCM.js";import{e}from"./index-Daoso9hv.js";a({method:"POST"}).handler(e("4a80b1a960ada24d4c7813868566679f6ece0855318cd581cac562c8e4b540a9"));const t=a({method:"POST"}).handler(e("aa124efc7651ac2bfba9984ca322d7d0f61192082a0341c0ba18373a2db88fa5"));export{t as e};
